@@ -1,0 +1,7501 @@
+1
+00:00:56,865 --> 00:00:59,965
+BASADA EN UNA HISTORIA REAL
+
+2
+00:01:04,752 --> 00:01:07,486
+MANCHESTER, INGLATERRA
+
+3
+00:01:37,246 --> 00:01:39,328
+<i>¿Estás prestando atención?</i>
+
+4
+00:01:42,416 --> 00:01:43,878
+<i>Bien.</i>
+
+5
+00:01:44,753 --> 00:01:48,882
+<i>Si no escuchas con atención,
+te perderás cosas...</i>
+
+6
+00:01:49,893 --> 00:01:51,872
+<i>...cosas importantes.</i>
+
+7
+00:01:52,777 --> 00:01:57,981
+<i>No me detendré.
+No repetiré. Y no me interrumpirás.</i>
+
+8
+00:02:00,371 --> 00:02:03,464
+<i>Crees que por estar
+sentado donde estás...</i>
+
+9
+00:02:03,584 --> 00:02:05,232
+<i>...y que yo esté
+sentado donde estoy...</i>
+
+10
+00:02:05,352 --> 00:02:08,302
+<i>...estás en control
+de lo que está por suceder.</i>
+
+11
+00:02:09,756 --> 00:02:11,038
+<i>Estás equivocado.</i>
+
+12
+00:02:11,158 --> 00:02:13,194
+<i>Yo estoy en control.</i>
+
+13
+00:02:13,627 --> 00:02:17,153
+<i>Porque sé cosas que tú no sabes.</i>
+
+14
+00:02:20,701 --> 00:02:23,772
+Departamento de policía de Manchester.
+Aguarde, por favor.
+
+15
+00:02:24,388 --> 00:02:26,486
+SERVICIO DE INTELIGENCIA SECRETO (M16)
+CUARTEL GENERAL
+
+16
+00:02:26,673 --> 00:02:29,002
+<i>Ventanas rotas.
+Saquearon la casa.</i>
+
+17
+00:02:29,418 --> 00:02:31,214
+<i>Envíen a un detective, ¿sí?</i>
+
+18
+00:02:31,933 --> 00:02:35,359
+<i>Lo que necesitaré de ti ahora
+es un compromiso.</i>
+
+19
+00:02:36,417 --> 00:02:38,279
+<i>Escucharás atentamente...</i>
+
+20
+00:02:38,282 --> 00:02:41,569
+<i>...y no me juzgarás
+hasta que acabe.</i>
+
+21
+00:02:41,689 --> 00:02:45,306
+<i>Si no puedes comprometerte
+entonces, por favor, sal de la sala.</i>
+
+22
+00:02:45,726 --> 00:02:46,940
+<i>Entre.</i>
+
+23
+00:02:46,960 --> 00:02:50,297
+<i>Pero si escoges permanecer,
+recuerda que escoges estar aquí.</i>
+
+24
+00:02:50,999 --> 00:02:55,165
+<i>Lo que ocurra de ahora en adelante
+no es mi responsabilidad.</i>
+
+25
+00:02:55,436 --> 00:02:56,569
+<i>Es tuya.</i>
+
+26
+00:02:56,689 --> 00:02:58,060
+LE ROBARON A ALAN TURING
+
+27
+00:02:58,180 --> 00:02:59,950
+INVESTIGACIÓN EN TRÁMITE
+DE LA POLICÍA DE MANCHESTER
+
+28
+00:03:00,140 --> 00:03:02,164
+<i>Presta atención.</i>
+
+29
+00:03:14,776 --> 00:03:19,069
+<i>- ¿Qué es todo esto entonces?
+- Turing, Alan. Un profesor de King.</i>
+
+30
+00:03:19,948 --> 00:03:22,823
+- Parece que hubo un robo.
+- ¿De qué?
+
+31
+00:03:22,943 --> 00:03:24,996
+Bueno, de eso se trata.
+No falta nada en realidad.
+
+32
+00:03:26,270 --> 00:03:31,455
+- ¿Qué está haciendo en Manchester?
+- Algo con unas máquinas.
+
+33
+00:03:38,646 --> 00:03:40,507
+El proyecto
+del Laboratorio Nacional de Física.
+
+34
+00:03:40,627 --> 00:03:43,466
+Me fijé,
+pero no quiere decir en qué anda.
+
+35
+00:03:45,550 --> 00:03:46,801
+¿Profesor Turing?
+
+36
+00:03:47,170 --> 00:03:49,024
+Detective Nock,
+policía de Manchester.
+
+37
+00:03:53,928 --> 00:03:56,844
+El sargento Staehl me comenta
+que usted sufrió un robo anoche.
+
+38
+00:03:56,964 --> 00:03:59,246
+¿Profesor Turing?
+
+39
+00:03:59,366 --> 00:04:02,738
+Den un paso atrás
+y no aspiren profundamente.
+
+40
+00:04:03,303 --> 00:04:05,552
+- ¿Aspirar?
+- Cianuro sin diluir.
+
+41
+00:04:05,672 --> 00:04:08,711
+No se necesitaría
+más que unas gotas para matarlos.
+
+42
+00:04:12,513 --> 00:04:14,094
+<i>Qué decepcionante.</i>
+
+43
+00:04:14,214 --> 00:04:15,429
+¿Disculpe?
+
+44
+00:04:15,549 --> 00:04:18,210
+Esperaba algo más.
+
+45
+00:04:18,330 --> 00:04:21,329
+Sgto. Staehl, ¿soy solo yo
+o le parece que nos están insultando?
+
+46
+00:04:21,598 --> 00:04:23,637
+Anoche entraron en su casa.
+
+47
+00:04:23,657 --> 00:04:26,306
+Su vecino, el Sr. Springborn,
+llamó para denunciar ruidos.
+
+48
+00:04:26,426 --> 00:04:28,342
+Dijo que había un tremendo alboroto.
+
+49
+00:04:28,462 --> 00:04:29,810
+Solo que usted dice
+que no se llevaron nada.
+
+50
+00:04:29,930 --> 00:04:31,879
+<i>Es extraño.
+Entonces ¿qué le parece si nos cuenta...</i>
+
+51
+00:04:31,999 --> 00:04:34,081
+...qué ocurrió así podremos
+hallar al tipo que hizo esto?
+
+52
+00:04:34,201 --> 00:04:38,752
+Caballeros, no creo que puedan
+hallar al tipo que hizo esto...
+
+53
+00:04:38,872 --> 00:04:41,288
+...aunque caminara hacia ustedes
+y les escupiera en la cara.
+
+54
+00:04:41,408 --> 00:04:43,023
+<i>Lo que ahora me vendría bien...</i>
+
+55
+00:04:43,143 --> 00:04:46,360
+...no es un policía,
+sino una señora que limpie muy bien.
+
+56
+00:04:46,480 --> 00:04:48,949
+Así que a menos que alguno de ustedes
+tenga un delantal en el auto...
+
+57
+00:04:49,069 --> 00:04:53,087
+...les sugiero que llenen
+sus informes y me dejen en paz.
+
+58
+00:04:54,154 --> 00:04:56,143
+Como usted diga, profesor Turing.
+
+59
+00:05:00,260 --> 00:05:02,810
+Mucha suerte con su cianuro.
+
+60
+00:05:03,757 --> 00:05:05,962
+<i>Te daré una libra si me nombras
+a un maldito más insufrible.</i>
+
+61
+00:05:06,417 --> 00:05:09,683
+- Aunque pareció un poco forzado, ¿no?
+- No sé de qué hablas.
+
+62
+00:05:09,803 --> 00:05:12,699
+Si no querías unos policías
+escudriñando tus asuntos personales...
+
+63
+00:05:12,819 --> 00:05:15,428
+...ese hubiera sido un soberbio modo
+de asegurarse de que no lo hicieran.
+
+64
+00:05:16,476 --> 00:05:19,827
+- Dime que no piensas que es sospechoso.
+- No creo que esto sea sospechoso.
+
+65
+00:05:19,947 --> 00:05:24,519
+¿Un profesor misterioso que no quiere
+admitir que le robaron algo de la casa?
+
+66
+00:05:25,385 --> 00:05:27,984
+Creo que Alan Turing
+está ocultando algo.
+
+67
+00:05:33,534 --> 00:05:37,264
+Kinesis.TV
+
+68
+00:05:38,666 --> 00:05:42,069
+¡Guerra declarada!
+¡800.000 niños evacuados!
+
+69
+00:05:42,402 --> 00:05:44,652
+¡Bombas alemanas en camino!
+¡Compren su periódico!
+
+70
+00:05:44,772 --> 00:05:45,962
+¡Recién salidos de prensa!
+
+71
+00:05:46,082 --> 00:05:47,741
+<i>¡Guerra declarada!</i>
+
+72
+00:05:47,774 --> 00:05:50,124
+<i>1939, LONDRES
+¡800.000 niños evacuados!</i>
+
+73
+00:05:50,244 --> 00:05:52,346
+<i>¡Bombas alemanas en camino!</i>
+
+74
+00:06:17,723 --> 00:06:21,150
+<i>Esta mañana,
+el embajador británico en Berlín...</i>
+
+75
+00:06:21,417 --> 00:06:23,494
+<i>...le entregó al gobierno alemán...</i>
+
+76
+00:06:23,614 --> 00:06:26,111
+<i>...una nota definitiva
+manifestando que...</i>
+
+77
+00:06:26,231 --> 00:06:30,497
+<i>...a menos que tengamos
+noticias de ellos para las 11:00...</i>
+
+78
+00:06:30,617 --> 00:06:33,378
+<i>...habrá un estado bélico
+entre nosotros.</i>
+
+79
+00:06:34,393 --> 00:06:39,199
+<i>Debo decirles que no se ha recibido
+tal gestión hasta el momento.</i>
+
+80
+00:06:40,163 --> 00:06:45,518
+<i>Y que, en consecuencia,
+este país está en guerra con Alemania.</i>
+
+81
+00:07:12,403 --> 00:07:15,845
+<i>Por segunda vez
+en la vida de la mayoría de nosotros...</i>
+
+82
+00:07:16,520 --> 00:07:18,095
+<i>...estamos...</i>
+
+83
+00:07:18,965 --> 00:07:20,981
+<i>...en guerra.</i>
+
+84
+00:07:21,101 --> 00:07:23,044
+<i>...para hallar...</i>
+
+85
+00:07:23,164 --> 00:07:25,975
+<i>...una salida pacífica...</i>
+
+86
+00:07:28,834 --> 00:07:30,957
+Documentos, por favor.
+
+87
+00:07:47,364 --> 00:07:53,364
+FÁBRICA DE RADIOS BLETCHLEY
+
+88
+00:08:07,193 --> 00:08:08,929
+¿Qué está haciendo aquí?
+
+89
+00:08:09,454 --> 00:08:12,552
+- La señora me dijo que espere.
+<i>- ¿En mi oficina?</i>
+
+90
+00:08:13,697 --> 00:08:16,470
+¿Le dijo que se sirviera un té
+mientras estaba aquí?
+
+91
+00:08:16,590 --> 00:08:18,576
+No, no lo hizo.
+
+92
+00:08:18,999 --> 00:08:22,276
+Entonces obviamente no le dijo que ambas
+cosas son una falta de respeto, supongo.
+
+93
+00:08:22,396 --> 00:08:23,903
+¿Debía hacerlo?
+
+94
+00:08:25,699 --> 00:08:26,796
+¿Quién es usted?
+
+95
+00:08:26,962 --> 00:08:28,510
+Alan Turing.
+
+96
+00:08:30,413 --> 00:08:33,695
+- Turing. El matemático.
+- Correcto.
+
+97
+00:08:33,815 --> 00:08:35,870
+- ¿Cómo pude haber adivinado?
+- No lo hizo.
+
+98
+00:08:35,990 --> 00:08:38,346
+Simplemente lo leyó en ese papel.
+
+99
+00:08:39,780 --> 00:08:41,244
+"King's College, Cambridge."
+
+100
+00:08:41,551 --> 00:08:44,435
+Aquí dice que usted fue un prodigio
+en el departamento de Matemáticas.
+
+101
+00:08:44,555 --> 00:08:47,617
+No estoy seguro
+de poder evaluar eso, ¿señor...
+
+102
+00:08:47,737 --> 00:08:50,064
+- ¿Cuántos años tiene, Sr. Turing?
+- 27.
+
+103
+00:08:50,184 --> 00:08:52,606
+¿Y cuántos años tenía
+cuando se hizo miembro de Cambridge?
+
+104
+00:08:52,726 --> 00:08:54,363
+- 24.
+- ¿Y cuántos años tenía...
+
+105
+00:08:54,483 --> 00:08:56,260
+...cuando publicó este artículo
+que tiene un título...
+
+106
+00:08:56,380 --> 00:08:57,811
+...que apenas puedo entender?
+
+107
+00:08:57,931 --> 00:09:00,447
+- 23.
+- ¿Y no cree...
+
+108
+00:09:00,567 --> 00:09:02,749
+...que eso lo califica como prodigio?
+
+109
+00:09:02,869 --> 00:09:05,303
+Bueno, Newton descubrió
+el teorema del binomio a los 22 años.
+
+110
+00:09:05,423 --> 00:09:09,489
+Einstein escribió cuatro artículos
+que cambiaron el mundo a los 26 años.
+
+111
+00:09:09,609 --> 00:09:13,275
+Hasta donde puedo decir,
+apenas me acerco.
+
+112
+00:09:13,514 --> 00:09:16,176
+<i>- Dios mío, habla en serio.</i>
+- ¿Preferiría que hiciera una broma?
+
+113
+00:09:16,519 --> 00:09:18,451
+No, no creo que sepa qué son.
+
+114
+00:09:18,571 --> 00:09:21,640
+No parece justo que eso sea un requisito
+para obtener el trabajo, ¿señor...
+
+115
+00:09:21,760 --> 00:09:23,608
+<i>Comandante Denniston,
+de la Marina Real.</i>
+
+116
+00:09:23,728 --> 00:09:25,439
+Muy bien, Sr. Turing,
+empezaré con las preguntas.
+
+117
+00:09:25,559 --> 00:09:28,141
+¿Por qué quiere trabajar
+para el gobierno de Su Majestad?
+
+118
+00:09:28,261 --> 00:09:29,610
+No quiero, en realidad.
+
+119
+00:09:30,630 --> 00:09:32,913
+¿Es usted un maldito pacifista?
+
+120
+00:09:33,033 --> 00:09:35,482
+Soy agnóstico
+en cuanto a la violencia.
+
+121
+00:09:35,602 --> 00:09:38,365
+¿Acaso sabe que a 965 km de Londres...
+
+122
+00:09:38,485 --> 00:09:40,250
+...hay un tipito desagradable
+llamado Hitler...
+
+123
+00:09:40,370 --> 00:09:42,630
+...que quiere
+sepultar a Europa en la tiranía?
+
+124
+00:09:42,750 --> 00:09:45,125
+La política no es realmente
+mi área de especialización.
+
+125
+00:09:45,245 --> 00:09:46,493
+¿En serio?
+
+126
+00:09:46,613 --> 00:09:48,606
+Bueno, creo que
+ha impuesto una nueva marca...
+
+127
+00:09:48,726 --> 00:09:50,042
+...para la entrevista laboral
+más corta...
+
+128
+00:09:50,162 --> 00:09:52,053
+...en la historia
+de la milicia británica.
+
+129
+00:09:53,220 --> 00:09:55,168
+Mi madre dice que a veces
+puedo ser un poco chocante...
+
+130
+00:09:55,172 --> 00:09:57,437
+...debido a ser uno de los mejores
+matemáticos del mundo.
+
+131
+00:09:57,557 --> 00:09:59,737
+- ¿Del mundo?
+- Sí, claro.
+
+132
+00:10:01,027 --> 00:10:03,443
+¿Sabe a cuánta gente rechacé
+para este programa?
+
+133
+00:10:03,563 --> 00:10:05,246
+- No.
+- Bueno, claro...
+
+134
+00:10:05,266 --> 00:10:07,247
+...porque somos
+un programa ultrasecreto.
+
+135
+00:10:07,367 --> 00:10:09,205
+Pero le diré,
+solo porque somos amigos...
+
+136
+00:10:09,325 --> 00:10:10,640
+...que solo la semana pasada...
+
+137
+00:10:10,660 --> 00:10:13,844
+...rechacé a uno de los mejores
+lingüistas de esta gran nación.
+
+138
+00:10:13,964 --> 00:10:17,232
+- Sabe alemán mejor que Bertolt Brecht.
+- No hablo alemán.
+
+139
+00:10:17,611 --> 00:10:18,830
+¿Qué?
+
+140
+00:10:19,622 --> 00:10:22,271
+No hablo alemán.
+
+141
+00:10:22,466 --> 00:10:26,220
+¿Y cómo diablos iba a descifrar
+las comunicaciones alemanas si no...
+
+142
+00:10:26,253 --> 00:10:27,988
+...no sé, habla alemán?
+
+143
+00:10:28,021 --> 00:10:30,428
+Soy muy bueno con las palabras cruzadas.
+
+144
+00:10:30,491 --> 00:10:31,627
+¡Margaret!
+
+145
+00:10:31,707 --> 00:10:33,507
+Los códigos alemanes
+son un rompecabezas.
+
+146
+00:10:33,760 --> 00:10:35,429
+Un juego como cualquier otro.
+
+147
+00:10:35,462 --> 00:10:37,498
+- Margaret, ¿dónde está?
+- Soy muy bueno con esos juegos.
+
+148
+00:10:37,531 --> 00:10:38,632
+Crucigramas.
+
+149
+00:10:38,665 --> 00:10:41,348
+Y este es el crucigrama
+más difícil del planeta.
+
+150
+00:10:41,401 --> 00:10:42,804
+¡Margaret!
+
+151
+00:10:43,137 --> 00:10:44,505
+Por amor a Dios.
+
+152
+00:10:44,938 --> 00:10:46,293
+Esto es una broma, evidentemente.
+
+153
+00:10:46,506 --> 00:10:48,989
+Temo que no sé lo que son...
+
+154
+00:10:49,042 --> 00:10:50,978
+...comandante Denniston.
+
+155
+00:10:51,011 --> 00:10:53,260
+Que tenga un agradable viaje
+de regreso a Cambridge, profesor.
+
+156
+00:10:53,313 --> 00:10:54,648
+Enigma.
+
+157
+00:10:54,681 --> 00:10:56,951
+¿Me llamó?
+
+158
+00:11:04,558 --> 00:11:06,326
+Eso es lo que Ud. hace aquí.
+
+159
+00:11:06,359 --> 00:11:08,996
+El programa ultrasecreto en Bletchley.
+
+160
+00:11:09,029 --> 00:11:12,733
+Está intentando desentrañar
+la máquina Enigma de los alemanes.
+
+161
+00:11:12,766 --> 00:11:15,102
+¿Qué le hace pensar eso?
+
+162
+00:11:15,135 --> 00:11:17,271
+Es el mejor aparato criptográfico
+de la historia...
+
+163
+00:11:17,304 --> 00:11:20,941
+...y los alemanes lo utilizan para todas
+las comunicaciones más importantes.
+
+164
+00:11:20,974 --> 00:11:23,524
+Si los aliados decodifican Enigma...
+
+165
+00:11:23,577 --> 00:11:25,346
+...bueno...
+
+166
+00:11:25,579 --> 00:11:27,681
+...se lograría una guerra muy corta,
+por cierto.
+
+167
+00:11:28,814 --> 00:11:31,430
+Por supuesto que eso es
+en lo que Uds. están trabajando.
+
+168
+00:11:31,583 --> 00:11:33,200
+Pero no han llegado muy lejos con eso.
+Si así fuera...
+
+169
+00:11:33,204 --> 00:11:35,770
+...no estarían contratando
+criptógrafos de la universidad.
+
+170
+00:11:35,823 --> 00:11:38,592
+Ustedes me necesitan
+más de lo que yo a ustedes.
+
+171
+00:11:38,925 --> 00:11:40,961
+<i>Me gusta resolver problemas...</i>
+
+172
+00:11:40,994 --> 00:11:42,530
+...comandante.
+
+173
+00:11:42,963 --> 00:11:46,633
+Y Enigma es el problema
+más difícil del planeta.
+
+174
+00:11:46,866 --> 00:11:49,269
+No, Enigma no es difícil;
+es imposible.
+
+175
+00:11:49,302 --> 00:11:51,772
+<i>Los estadounidenses,
+los rusos, los franceses...</i>
+
+176
+00:11:51,805 --> 00:11:53,721
+...los alemanes,
+todos creen que Enigma...
+
+177
+00:11:53,774 --> 00:11:55,209
+...es impenetrable.
+
+178
+00:11:55,442 --> 00:11:56,557
+Bien.
+
+179
+00:11:56,610 --> 00:11:58,392
+Permítame intentarlo
+y lo sabremos con certeza...
+
+180
+00:11:58,445 --> 00:11:59,947
+...¿no es así?
+
+181
+00:12:01,548 --> 00:12:04,185
+<i>Bienvenidos a Enigma.</i>
+
+182
+00:12:05,885 --> 00:12:08,822
+<i>Los detalles
+de cada ataque sorpresivo...</i>
+
+183
+00:12:09,355 --> 00:12:12,326
+<i>...de cada convoy secreto...</i>
+
+184
+00:12:12,359 --> 00:12:14,861
+<i>...y de cada submarino alemán
+en el maldito Atlántico...</i>
+
+185
+00:12:14,894 --> 00:12:16,830
+<i>...entran en esa cosa...</i>
+
+186
+00:12:16,863 --> 00:12:20,300
+<i>...y salen incomprensibles.</i>
+
+187
+00:12:20,333 --> 00:12:22,403
+Es hermosa.
+
+188
+00:12:22,436 --> 00:12:25,672
+<i>Es la tortuosa mano
+de la muerte misma.</i>
+
+189
+00:12:25,705 --> 00:12:30,143
+Nuestro servicio femenino intercepta
+miles de mensajes radiales por día...
+
+190
+00:12:30,176 --> 00:12:32,212
+...y para las adorables jóvenes...
+
+191
+00:12:32,245 --> 00:12:34,281
+...de la Real Armada Femenina
+no son más que tonterías.
+
+192
+00:12:35,114 --> 00:12:37,398
+<i>Es solo cuando se los reintroduce en
+la Enigma...</i>
+
+193
+00:12:37,451 --> 00:12:38,700
+...que adquieren algún sentido.
+
+194
+00:12:38,753 --> 00:12:40,438
+Pero tenemos una máquina de Enigma.
+
+195
+00:12:40,821 --> 00:12:42,256
+Sí, la inteligencia polaca...
+
+196
+00:12:42,289 --> 00:12:44,240
+- ...la trajo de contrabando de Berlín.
+<i>- Entonces, ¿cuál es el problema?</i>
+
+197
+00:12:44,291 --> 00:12:47,207
+Simplemente ponga los mensajes
+interceptados en Enigma y--
+
+198
+00:12:47,260 --> 00:12:50,164
+No es tan sencillo. ¿Verdad?
+
+199
+00:12:50,297 --> 00:12:52,299
+El hecho de tener una máquina Enigma...
+
+200
+00:12:52,304 --> 00:12:54,501
+...no ayuda a decodificar los mensajes.
+
+201
+00:12:54,534 --> 00:12:56,541
+<i>Muy bien, Sr. Turing.</i>
+
+202
+00:12:56,604 --> 00:13:00,040
+Para decodificar un mensaje hay que
+conocer la configuración de la máquina.
+
+203
+00:13:00,173 --> 00:13:02,876
+Los alemanes cambian la configuración...
+
+204
+00:13:02,909 --> 00:13:04,882
+...cada día sin demora, a medianoche.
+
+205
+00:13:04,886 --> 00:13:06,080
+Generalmente interceptamos...
+
+206
+00:13:06,084 --> 00:13:08,649
+...nuestro primer mensaje
+alrededor de las 6:00 a.m...
+
+207
+00:13:08,682 --> 00:13:09,953
+...lo que les da exactamente...
+
+208
+00:13:09,957 --> 00:13:13,988
+<i>...18 horas cada día
+para desentrañar el código...</i>
+
+209
+00:13:14,021 --> 00:13:16,823
+<i>...antes de que cambie,
+y tengan que comenzar de nuevo.</i>
+
+210
+00:13:16,856 --> 00:13:18,458
+Cinco rotores.
+
+211
+00:13:18,491 --> 00:13:20,360
+Diez cables en el panel de conexiones.
+
+212
+00:13:20,393 --> 00:13:21,995
+- Eso es un millón--
+- Mil millones--
+
+213
+00:13:22,028 --> 00:13:23,364
+No, no. Son-- Lo tengo.
+
+214
+00:13:23,397 --> 00:13:25,894
+<i>- Son un millón de millones.
+- Son millones, obviamente.</i>
+
+215
+00:13:25,899 --> 00:13:29,083
+Son más de 150 millones de millones
+de millones de posibles configuraciones.
+
+216
+00:13:29,136 --> 00:13:30,504
+Muy bien.
+
+217
+00:13:30,737 --> 00:13:32,606
+159.
+
+218
+00:13:33,039 --> 00:13:35,576
+Si quieren ser precisos.
+1-5-9...
+
+219
+00:13:35,809 --> 00:13:37,725
+<i>...con 18 ceros detrás...</i>
+
+220
+00:13:37,878 --> 00:13:39,580
+...de posibilidades.
+
+221
+00:13:39,813 --> 00:13:41,515
+...cada día.
+
+222
+00:13:41,548 --> 00:13:44,284
+<i>Caballeros,
+les presento a Hugh Alexander.</i>
+
+223
+00:13:44,317 --> 00:13:45,586
+Lo escogí personalmente...
+
+224
+00:13:45,589 --> 00:13:47,602
+- ...para dirigir esta unidad.
+- ¿Usted no es--
+
+225
+00:13:47,655 --> 00:13:50,791
+<i>El Sr. Alexander</i> ganó el campeonato
+nacional británico de ajedrez.
+
+226
+00:13:50,824 --> 00:13:52,259
+Dos veces.
+
+227
+00:13:52,292 --> 00:13:53,293
+<i>Usted no es el único...</i>
+
+228
+00:13:53,296 --> 00:13:55,728
+...bueno para los juegos
+por aquí, Turing.
+
+229
+00:13:55,761 --> 00:13:57,711
+Entonces, ¿vamos a trabajar juntos?
+
+230
+00:13:57,764 --> 00:13:59,847
+Yo prefiero tener mi propia oficina.
+
+231
+00:13:59,900 --> 00:14:01,335
+Son un equipo y trabajarán como tal.
+
+232
+00:14:01,339 --> 00:14:04,171
+No tengo tiempo de dar explicaciones
+mientras voy avanzando...
+
+233
+00:14:04,174 --> 00:14:07,842
+...y temo que estos hombres
+me retrasarían.
+
+234
+00:14:07,942 --> 00:14:11,445
+Si no pueden trabajar juntos, temo
+que no podemos permitírselo a usted.
+
+235
+00:14:11,478 --> 00:14:13,547
+Él es Stewart Menzies, MI6.
+
+236
+00:14:13,580 --> 00:14:16,083
+Sólo existen cinco divisiones
+de inteligencia militar.
+
+237
+00:14:16,116 --> 00:14:18,318
+<i>No hay MI6.</i>
+
+238
+00:14:18,351 --> 00:14:22,089
+<i>Exactamente.</i> Ese es el espíritu.
+
+239
+00:14:22,122 --> 00:14:24,291
+Sr. Turing,
+¿sabe cuántos soldados británicos...
+
+240
+00:14:24,324 --> 00:14:25,492
+...han muerto a causa de la Enigma?
+
+241
+00:14:25,525 --> 00:14:27,561
+No, no lo sé.
+
+242
+00:14:27,594 --> 00:14:29,262
+Tres...
+
+243
+00:14:29,295 --> 00:14:32,733
+...mientras tenemos esta conversación.
+
+244
+00:14:33,633 --> 00:14:36,303
+Mire, otro más.
+
+245
+00:14:36,336 --> 00:14:38,538
+Espero que no tenga familia.
+
+246
+00:14:39,071 --> 00:14:42,142
+La guerra de la que le habló
+el comandante Denniston...
+
+247
+00:14:42,175 --> 00:14:44,077
+...no la estamos ganando.
+
+248
+00:14:44,110 --> 00:14:45,812
+Descifrando el código...
+
+249
+00:14:45,845 --> 00:14:47,915
+...al menos tendremos una oportunidad.
+
+250
+00:14:49,648 --> 00:14:53,553
+¿Dejamos a los niños solos
+con su juguete nuevo?
+
+251
+00:14:58,124 --> 00:15:01,895
+De acuerdo, caballeros...
+
+252
+00:15:03,028 --> 00:15:04,632
+...juguemos.
+
+253
+00:15:07,867 --> 00:15:11,271
+<i>El juego fue bastante simple.</i>
+
+254
+00:15:13,306 --> 00:15:16,443
+<i>Cada mensaje alemán,
+cada ataque sorpresa...</i>
+
+255
+00:15:16,476 --> 00:15:17,911
+<i>...cada bombardeo...</i>
+
+256
+00:15:17,944 --> 00:15:21,047
+<i>...cada ataque inminente
+de un submarino alemán...</i>
+
+257
+00:15:26,753 --> 00:15:29,656
+<i>...todos flotaron por el aire.</i>
+
+258
+00:15:38,532 --> 00:15:40,934
+<i>Señales de radio...</i>
+
+259
+00:15:40,967 --> 00:15:44,104
+<i>...que cualquier niño de primaria
+con un kit para armar una radio AM...</i>
+
+260
+00:15:44,137 --> 00:15:45,872
+<i>...podría interceptar.</i>
+
+261
+00:15:48,207 --> 00:15:51,478
+<i>El truco era
+que estaban encriptados.</i>
+
+262
+00:16:00,921 --> 00:16:04,225
+<i>Había 159 millones
+de millones de millones...</i>
+
+263
+00:16:04,228 --> 00:16:07,127
+<i>...de combinaciones posibles
+de la Enigma.</i>
+
+264
+00:16:07,160 --> 00:16:09,730
+<i>Todo lo que teníamos que hacer,
+era probar una por una.</i>
+
+265
+00:16:12,366 --> 00:16:16,536
+<i>Pero si tuviéramos 10 hombres chequeando
+una combinación por minuto...</i>
+
+266
+00:16:16,569 --> 00:16:20,340
+<i>...durante 24 horas, todos los días,
+los siete días de la semana...</i>
+
+267
+00:16:20,373 --> 00:16:24,144
+<i>...¿cuántos días creen que tomaría...</i>
+
+268
+00:16:24,177 --> 00:16:25,178
+<i>...comprobar...</i>
+
+269
+00:16:25,211 --> 00:16:27,848
+<i>...cada una de las combinaciones?</i>
+
+270
+00:16:29,315 --> 00:16:32,819
+<i>Bueno, no son días, son años.</i>
+
+271
+00:16:32,852 --> 00:16:34,354
+Buenos días.
+
+272
+00:16:34,387 --> 00:16:38,291
+<i>Son 20 millones de años.</i>
+
+273
+00:16:38,324 --> 00:16:40,227
+<i>- Para detener un ataque...</i>
+- Gracias.
+
+274
+00:16:40,260 --> 00:16:44,845
+<i>...tendríamos que verificar
+20 millones de años de combinaciones...</i>
+
+275
+00:16:44,865 --> 00:16:46,565
+<i>...en 20 minutos.</i>
+
+276
+00:17:14,193 --> 00:17:15,529
+Me muero de hambre.
+
+277
+00:17:15,562 --> 00:17:17,364
+¿Almorzamos?
+
+278
+00:17:17,397 --> 00:17:21,301
+<i>Dios mío. ¿Qué es eso</i>
+de mujeres con sombreritos?
+
+279
+00:17:27,640 --> 00:17:31,678
+Los chicos... iremos a comer algo.
+
+280
+00:17:34,814 --> 00:17:36,183
+¿Alan?
+
+281
+00:17:36,216 --> 00:17:37,351
+¿Sí?
+
+282
+00:17:37,354 --> 00:17:39,887
+Dije que nos vamos a almorzar.
+
+283
+00:17:42,822 --> 00:17:43,890
+¿Alan?
+
+284
+00:17:43,923 --> 00:17:45,058
+¿Sí?
+
+285
+00:17:45,091 --> 00:17:47,326
+<i>- ¿Puedes oírme?
+- Sí.</i>
+
+286
+00:17:47,359 --> 00:17:49,863
+<i>Dije que vamos a salir a almorzar.</i>
+
+287
+00:17:49,896 --> 00:17:51,732
+Esto se está poniendo
+un poco repetitivo.
+
+288
+00:17:51,765 --> 00:17:53,267
+- ¿Qué cosa?
+<i>- Pregunté...</i>
+
+289
+00:17:53,269 --> 00:17:54,935
+...si querías venir
+a almorzar con nosotros.
+
+290
+00:17:54,968 --> 00:17:56,070
+No, no fue así.
+
+291
+00:17:56,074 --> 00:17:59,239
+Dijiste que se iban a almorzar.
+
+292
+00:17:59,272 --> 00:18:01,041
+¿Te ofendí de alguna manera?
+
+293
+00:18:01,074 --> 00:18:02,909
+¿Por qué piensas eso?
+
+294
+00:18:02,942 --> 00:18:04,878
+¿Quieres venir a almorzar con nosotros?
+
+295
+00:18:04,882 --> 00:18:08,048
+- ¿A qué hora es el almuerzo?
+- Cielos, Alan. Es un maldito sándwich.
+
+296
+00:18:08,081 --> 00:18:10,250
+- ¿Qué cosa?
+- El almuerzo.
+
+297
+00:18:10,283 --> 00:18:13,853
+- No me gustan los sándwiches.
+- Olvídalo.
+
+298
+00:18:14,186 --> 00:18:15,355
+Sabes...
+
+299
+00:18:15,388 --> 00:18:17,957
+...para llevar a cabo esta rutina
+de genio irascible...
+
+300
+00:18:17,964 --> 00:18:19,993
+...uno tiene que ser un genio, Alan.
+
+301
+00:18:20,026 --> 00:18:22,596
+<i>Y sin embargo nosotros somos
+los que avanzamos aquí, ¿o no?</i>
+
+302
+00:18:22,629 --> 00:18:23,863
+¿En serio?
+
+303
+00:18:24,296 --> 00:18:25,765
+Sí, en serio.
+
+304
+00:18:26,298 --> 00:18:29,369
+Hemos descifrado
+numerosos mensajes alemanes...
+
+305
+00:18:29,372 --> 00:18:32,906
+...analizando la frecuencia
+de distribución de la correspondencia.
+
+306
+00:18:32,939 --> 00:18:35,208
+Hasta un reloj descompuesto
+da la hora dos veces al día.
+
+307
+00:18:35,241 --> 00:18:37,444
+Eso no es progreso,
+solo es pura suerte.
+
+308
+00:18:37,477 --> 00:18:39,179
+<i>Estoy diseñando una máquina...</i>
+
+309
+00:18:39,182 --> 00:18:41,948
+...que nos va a permitir
+descifrar todos los mensajes...
+
+310
+00:18:41,981 --> 00:18:45,486
+...a diario, instantáneamente.
+
+311
+00:18:46,886 --> 00:18:48,622
+¿Quién tiene hambre?
+
+312
+00:18:48,624 --> 00:18:50,057
+Vamos.
+
+313
+00:18:50,390 --> 00:18:51,725
+Yo tengo hambre.
+
+314
+00:18:53,326 --> 00:18:54,561
+¿Qué?
+
+315
+00:18:54,594 --> 00:18:56,263
+<i>Peter preguntó quién tenía hambre.</i>
+
+316
+00:18:56,266 --> 00:18:58,298
+¿Me pueden traer una sopa, por favor?
+
+317
+00:20:25,284 --> 00:20:27,687
+¿A qué se refiere con "reservado"?
+
+318
+00:20:28,020 --> 00:20:30,690
+No, estoy al tanto del significado
+literal de la palabra "reservado".
+
+319
+00:20:30,723 --> 00:20:31,759
+Lo estoy preguntando es por qué...
+
+320
+00:20:31,762 --> 00:20:35,729
+...los antecedentes militares de un
+profesor de matemáticas son reservados.
+
+321
+00:20:36,763 --> 00:20:39,433
+Sí, bien, iré personalmente.
+
+322
+00:20:59,352 --> 00:21:02,088
+Disculpe, me gustaría ver
+unos documentos, si fuera posible.
+
+323
+00:21:02,121 --> 00:21:04,824
+El legajo de servicio
+de un tal Sr. Turing.
+
+324
+00:21:04,826 --> 00:21:06,526
+Alan.
+
+325
+00:21:06,559 --> 00:21:09,429
+Me envía el Ministerio
+de Asuntos Exteriores.
+
+326
+00:21:14,934 --> 00:21:16,904
+Esto es inaceptable.
+
+327
+00:21:17,337 --> 00:21:18,839
+Si quiere hablar de la queja...
+
+328
+00:21:18,972 --> 00:21:20,541
+...le sugiero que solicite
+la cita correspondiente.
+
+329
+00:21:20,674 --> 00:21:21,708
+Alexan--
+
+330
+00:21:21,841 --> 00:21:22,943
+¿Queja?
+
+331
+00:21:23,076 --> 00:21:24,444
+No, no. Hugh Alexander...
+
+332
+00:21:24,477 --> 00:21:27,180
+...ha denegado mi solicitud
+de las piezas y las herramientas...
+
+333
+00:21:27,213 --> 00:21:28,949
+...que necesito para construir
+la máquina que he diseñado.
+
+334
+00:21:28,982 --> 00:21:31,235
+Sus compañeros de trabajo
+se rehúsan a trabajar con usted...
+
+335
+00:21:31,238 --> 00:21:33,153
+...y han presentado una queja formal.
+
+336
+00:21:33,286 --> 00:21:35,288
+Está basada en una vieja máquina
+decodificadora polaca.
+
+337
+00:21:35,321 --> 00:21:37,424
+Solo que esta
+es infinitamente más avanzada.
+
+338
+00:21:37,427 --> 00:21:38,792
+Si no responde a la queja...
+
+339
+00:21:38,794 --> 00:21:41,061
+...deberé elevarla
+al Ministerio del Interior.
+
+340
+00:21:41,294 --> 00:21:42,596
+<i>Ponga esos documentos en mi escritorio.</i>
+
+341
+00:21:42,829 --> 00:21:44,097
+Bien, mi respuesta
+es que son unos idiotas.
+
+342
+00:21:44,130 --> 00:21:46,366
+Despídalos y utilice esos ahorros
+para construir mi máquina.
+
+343
+00:21:46,399 --> 00:21:49,603
+Solo necesito unas 100.000 libras.
+
+344
+00:21:50,170 --> 00:21:51,439
+100.000...
+
+345
+00:21:53,106 --> 00:21:54,874
+¿Por qué está construyendo una máquina?
+
+346
+00:21:55,907 --> 00:21:58,378
+Los datos son muy técnicos.
+Usted no lo entendería.
+
+347
+00:21:58,411 --> 00:22:01,481
+Le sugiero que haga el esfuerzo
+de intentarlo.
+
+348
+00:22:02,214 --> 00:22:04,384
+Enigma es...
+
+349
+00:22:04,417 --> 00:22:06,219
+...una máquina
+extremadamente bien diseñada.
+
+350
+00:22:06,252 --> 00:22:09,255
+Nuestro problema es que solamente
+usamos personas para intentar vencerla.
+
+351
+00:22:09,258 --> 00:22:11,524
+¿Qué tal si solamente una máquina...
+
+352
+00:22:11,557 --> 00:22:13,960
+...pudiera derrotar a otra máquina?
+
+353
+00:22:13,993 --> 00:22:15,462
+Eso no es muy técnico.
+
+354
+00:22:15,695 --> 00:22:16,996
+Hugh Alexander está a cargo...
+
+355
+00:22:17,029 --> 00:22:19,599
+...de su unidad;
+si él dijo no, fin de la discusión.
+
+356
+00:22:19,632 --> 00:22:21,367
+No tengo tiempo para esto.
+
+357
+00:22:21,500 --> 00:22:24,370
+¿Alguna vez ganó una guerra, Turing?
+
+358
+00:22:24,803 --> 00:22:26,306
+Yo sí.
+
+359
+00:22:26,339 --> 00:22:27,874
+¿Sabe cómo se logra?
+
+360
+00:22:27,907 --> 00:22:29,173
+Orden, disciplina...
+
+361
+00:22:29,175 --> 00:22:30,910
+...cadena de mando.
+
+362
+00:22:31,043 --> 00:22:32,646
+Ya no está en la universidad.
+
+363
+00:22:32,649 --> 00:22:36,016
+Usted es un subalterno en
+un gran sistema.
+
+364
+00:22:36,049 --> 00:22:39,119
+Y hará lo que su oficial superior
+le indique.
+
+365
+00:22:40,252 --> 00:22:41,287
+Sí.
+
+366
+00:22:42,955 --> 00:22:46,426
+¿Quién es su oficial superior?
+
+367
+00:22:46,759 --> 00:22:48,228
+Winston Churchill.
+
+368
+00:22:48,261 --> 00:22:51,097
+Su dirección es Downing 10, Londres;
+código postal SW1.
+
+369
+00:22:51,100 --> 00:22:52,799
+Si tiene algún problema
+con mi decisión...
+
+370
+00:22:52,832 --> 00:22:54,902
+...puede recurrir a él.
+
+371
+00:23:00,706 --> 00:23:02,208
+<i>¡Sr. Menzies!</i>
+
+372
+00:23:02,241 --> 00:23:03,578
+<i>¡Sr. Menzies!</i>
+
+373
+00:23:05,811 --> 00:23:09,349
+¿Irá a Londres?
+
+374
+00:23:09,582 --> 00:23:11,284
+Posiblemente.
+
+375
+00:23:11,917 --> 00:23:14,421
+¿Me haría el favor
+de entregar una carta?
+
+376
+00:23:20,192 --> 00:23:21,328
+<i>Mire, disculpe...</i>
+
+377
+00:23:21,361 --> 00:23:23,263
+<i>...pero, ¿está bromeando?</i>
+
+378
+00:23:23,296 --> 00:23:25,131
+¿Churchill puso a Alan a cargo?
+
+379
+00:23:25,164 --> 00:23:27,901
+- Es una idea espantosa.
+- No, no, no, no, no.
+
+380
+00:23:27,934 --> 00:23:30,603
+Entonces, ¿ahora puedo
+darle órdenes a estos hombres?
+
+381
+00:23:30,636 --> 00:23:32,405
+Odio decirlo, pero sí.
+
+382
+00:23:32,438 --> 00:23:34,708
+Excelente. Keith y Charles,
+ambos están despedidos.
+
+383
+00:23:35,741 --> 00:23:37,177
+- ¿Disculpa?
+- ¿Qué?
+
+384
+00:23:37,210 --> 00:23:38,278
+<i>Son lingüistas mediocres...</i>
+
+385
+00:23:38,282 --> 00:23:40,014
+...y con seguridad
+malos descifradores de códigos.
+
+386
+00:23:40,019 --> 00:23:42,515
+<i>Alan,</i> no puedes despedir
+a Keith y a Charles.
+
+387
+00:23:42,548 --> 00:23:43,664
+Él acaba de decirme que podía hacerlo.
+
+388
+00:23:43,667 --> 00:23:45,485
+No, no dije tal cosa.
+
+389
+00:23:45,518 --> 00:23:47,554
+Pero Churchill sí lo hizo.
+
+390
+00:23:57,029 --> 00:23:59,132
+Vete al infierno.
+
+391
+00:24:03,436 --> 00:24:05,205
+Bien...
+
+392
+00:24:05,238 --> 00:24:07,473
+...esto es inhumano.
+
+393
+00:24:07,506 --> 00:24:09,276
+Hasta para ti.
+
+394
+00:24:13,279 --> 00:24:16,182
+Eras popular en el colegio, ¿no es así?
+
+395
+00:24:21,054 --> 00:24:22,923
+<i>COLEGIO SHERBORNE
+El problema comenzó, por supuesto...</i>
+
+396
+00:24:22,956 --> 00:24:25,158
+<i>...con las zanahorias.</i>
+
+397
+00:24:25,191 --> 00:24:27,193
+<i>Las zanahorias son anaranjadas.</i>
+
+398
+00:24:27,226 --> 00:24:28,795
+<i>Y las arvejas...</i>
+
+399
+00:24:28,828 --> 00:24:30,096
+<i>...son verdes.</i>
+
+400
+00:24:30,129 --> 00:24:32,332
+<i>No deben tocarse.</i>
+
+401
+00:24:50,984 --> 00:24:52,353
+<i>Yo me encargo.</i>
+
+402
+00:24:56,322 --> 00:24:57,490
+<i>¿Saben por qué a la gente...</i>
+
+403
+00:24:57,493 --> 00:24:58,925
+<i>...le gusta la violencia?</i>
+
+404
+00:24:59,758 --> 00:25:02,161
+<i>Es porque la hace sentirse...</i>
+
+405
+00:25:02,194 --> 00:25:03,296
+<i>...bien.</i>
+
+406
+00:25:03,829 --> 00:25:07,734
+<i>Los humanos encuentran la violencia
+extremadamente satisfactoria.</i>
+
+407
+00:25:08,267 --> 00:25:12,137
+<i>Pero se elimina la satisfacción...</i>
+
+408
+00:25:12,270 --> 00:25:15,207
+<i>...y el acto se convierte en...</i>
+
+409
+00:25:15,240 --> 00:25:17,310
+<i>...algo hueco.</i>
+
+410
+00:25:22,548 --> 00:25:25,051
+<i>¿Turing?</i>
+
+411
+00:25:25,084 --> 00:25:26,986
+<i>Vamos.</i>
+
+412
+00:25:27,019 --> 00:25:28,488
+<i>No seas tan cobarde.</i>
+
+413
+00:25:30,556 --> 00:25:32,926
+<i>Déjalo que se pudra.</i>
+
+414
+00:25:37,963 --> 00:25:39,833
+<i>No aprendí esto por mi cuenta...</i>
+
+415
+00:25:39,866 --> 00:25:41,601
+<i>...por supuesto.</i>
+
+416
+00:25:41,634 --> 00:25:42,835
+<i>Tuve ayuda.</i>
+
+417
+00:25:43,368 --> 00:25:46,773
+<i>Ayuda de Christopher.</i>
+
+418
+00:25:47,940 --> 00:25:49,575
+Alan, ¿te encuentras bien?
+
+419
+00:25:55,848 --> 00:25:57,517
+No es mi culpa.
+
+420
+00:25:57,550 --> 00:26:00,453
+Las zanahorias se mezclaron
+con las arvejas y--
+
+421
+00:26:00,486 --> 00:26:01,487
+Lo siento.
+
+422
+00:26:01,490 --> 00:26:02,955
+No dejaré que lo hagan de nuevo.
+
+423
+00:26:02,988 --> 00:26:04,524
+Está empeorando.
+
+424
+00:26:04,557 --> 00:26:07,226
+Me golpearon porque
+soy más inteligente que ellos.
+
+425
+00:26:07,259 --> 00:26:09,762
+No, te golpearon porque eres diferente.
+
+426
+00:26:09,795 --> 00:26:12,165
+Mi madre dice que simplemente
+soy un bicho raro.
+
+427
+00:26:12,198 --> 00:26:13,900
+Y tiene razón.
+
+428
+00:26:13,933 --> 00:26:15,635
+Pero ya sabes, Alan...
+
+429
+00:26:15,668 --> 00:26:19,372
+...a veces es la gente
+de la que nadie espera nada...
+
+430
+00:26:19,405 --> 00:26:21,941
+...la que hace cosas que
+nadie puede imaginar.
+
+431
+00:26:28,147 --> 00:26:31,017
+Entonces, ¿qué hacemos ahora?
+
+432
+00:26:31,050 --> 00:26:32,752
+Estamos faltos de personal.
+
+433
+00:26:32,785 --> 00:26:34,821
+<i>Contrataremos...</i>
+
+434
+00:26:34,854 --> 00:26:35,955
+...más personal.
+
+435
+00:26:35,988 --> 00:26:38,391
+¿Y cómo propones hacer eso?
+
+436
+00:29:07,305 --> 00:29:08,608
+Alan Turing...
+
+437
+00:29:08,641 --> 00:29:10,076
+...para ver a Stewart Menzies.
+
+438
+00:29:10,109 --> 00:29:11,844
+Muy bien, señor.
+
+439
+00:29:12,177 --> 00:29:13,680
+<i>¿Y quiénes son ellos?</i>
+
+440
+00:29:13,713 --> 00:29:15,548
+De todas las clases, en verdad.
+
+441
+00:29:15,581 --> 00:29:17,416
+Un maestro, un ingeniero...
+
+442
+00:29:17,449 --> 00:29:18,918
+...un puñado de estudiantes.
+
+443
+00:29:18,951 --> 00:29:20,453
+¿Y piensa que están cualificados
+para Bletchley...
+
+444
+00:29:20,486 --> 00:29:22,288
+...porque son buenos resolviendo
+crucigramas?
+
+445
+00:29:22,321 --> 00:29:24,057
+Ellos dicen que son buenos,
+y ahora mismo vamos a averiguarlo...
+
+446
+00:29:24,090 --> 00:29:25,592
+...¿no es así?
+
+447
+00:29:26,325 --> 00:29:27,727
+<i>Con el fin de facilitarles la tarea...</i>
+
+448
+00:29:27,760 --> 00:29:30,630
+...tienen, a su derecha,
+un cuaderno de tapas verdes.
+
+449
+00:29:30,663 --> 00:29:31,731
+Allí pueden hacer anotaciones.
+
+450
+00:29:31,764 --> 00:29:33,599
+<i>Caballeros, tienen seis minutos...</i>
+
+451
+00:29:33,632 --> 00:29:36,703
+<i>...para completar el crucigrama.
+Pasado ese tiempo voy--</i>
+
+452
+00:29:38,972 --> 00:29:40,973
+<i>Perdón,</i> señorita,
+esta es un aula de acceso restringido.
+
+453
+00:29:41,006 --> 00:29:42,242
+Discúlpenme por la tardanza.
+
+454
+00:29:42,247 --> 00:29:43,776
+El autobús pinchó un neumático.
+
+455
+00:29:43,809 --> 00:29:45,945
+¿Podría continuar, por favor?
+
+456
+00:29:45,978 --> 00:29:47,914
+<i>- Gracias.</i>
+- No puede estar aquí, señorita.
+
+457
+00:29:47,947 --> 00:29:50,082
+Pero solo he llegado
+con unos minutos de retraso.
+
+458
+00:29:50,115 --> 00:29:51,851
+Las secretarias deben ir
+al piso de arriba.
+
+459
+00:29:51,884 --> 00:29:53,419
+Este salón es para los candidatos.
+
+460
+00:29:53,452 --> 00:29:55,988
+<i>¿Podría continuar con esto,</i>
+por favor?
+
+461
+00:29:56,021 --> 00:29:57,824
+Soy una candidata.
+
+462
+00:29:57,828 --> 00:29:59,984
+- ¿Para qué puesto?
+- La carta no lo decía exactamente.
+
+463
+00:29:59,989 --> 00:30:01,828
+Sí, así que las secretarias
+van al piso de arriba.
+
+464
+00:30:01,861 --> 00:30:03,996
+Decía que era ultrasecreto.
+
+465
+00:30:04,029 --> 00:30:05,765
+¿Qué está pasando?
+
+466
+00:30:05,798 --> 00:30:06,799
+Resolví...
+
+467
+00:30:06,802 --> 00:30:08,334
+...un crucigrama en el periódico...
+
+468
+00:30:08,367 --> 00:30:09,869
+...y recibí esta carta diciendo...
+
+469
+00:30:09,872 --> 00:30:12,738
+...que era candidata
+para algún tipo de trabajo misterioso.
+
+470
+00:30:12,971 --> 00:30:14,173
+Mi nombre es Joan Clarke.
+
+471
+00:30:14,206 --> 00:30:18,444
+Señorita, ¿realmente ha resuelto
+usted sola este crucigrama?
+
+472
+00:30:19,512 --> 00:30:22,014
+¿Qué le hace pensar que no podría
+resolver el crucigrama yo sola?
+
+473
+00:30:22,047 --> 00:30:23,549
+- Soy realmente muy buena en--
+- Señorita...
+
+474
+00:30:23,582 --> 00:30:24,747
+- Voy a tener que pedirle que--
+<i>- Señorita Clarke...</i>
+
+475
+00:30:24,750 --> 00:30:26,352
+<i>...considero la tardanza...</i>
+
+476
+00:30:26,385 --> 00:30:31,624
+...bajo cualquier circunstancia,
+inaceptable.
+
+477
+00:30:32,658 --> 00:30:37,130
+Tome asiento para que podamos continuar.
+
+478
+00:30:39,364 --> 00:30:40,867
+Gracias.
+
+479
+00:30:41,934 --> 00:30:43,002
+<i>Bueno...</i>
+
+480
+00:30:43,004 --> 00:30:45,171
+...como estaba diciendo,
+<i>tienen seis minutos...</i>
+
+481
+00:30:45,204 --> 00:30:48,607
+<i>...para completar la tarea
+que tienen enfrente.</i>
+
+482
+00:30:48,640 --> 00:30:51,477
+Caballeros y dama...
+
+483
+00:30:51,510 --> 00:30:53,314
+<i>...pueden comenzar.</i>
+
+484
+00:31:20,939 --> 00:31:23,509
+Seis minutos.
+
+485
+00:31:23,542 --> 00:31:24,610
+¿Acaso es posible?
+
+486
+00:31:24,643 --> 00:31:27,179
+No, a mí me lleva ocho.
+
+487
+00:31:27,212 --> 00:31:28,848
+Lo que importa no son los crucigramas.
+
+488
+00:31:28,881 --> 00:31:30,516
+Se trata de cómo uno...
+
+489
+00:31:30,549 --> 00:31:32,718
+...se aboca a resolver un
+problema imposible.
+
+490
+00:31:32,751 --> 00:31:35,254
+<i>Si aborda el asunto de una vez
+o lo divide...</i>
+
+491
+00:31:35,257 --> 00:31:36,824
+...en pequeñas--
+
+492
+00:31:38,057 --> 00:31:39,525
+¿Ha terminado?
+
+493
+00:31:39,528 --> 00:31:41,195
+Sí.
+
+494
+00:31:55,174 --> 00:31:57,743
+Cinco minutos y 34 segundos.
+
+495
+00:31:57,776 --> 00:32:01,013
+Dijo que había que hacerlo en
+menos de seis.
+
+496
+00:32:01,046 --> 00:32:02,748
+<i>Felicidades.</i>
+
+497
+00:32:02,781 --> 00:32:05,851
+Mi más calurosa bienvenido
+al servicio de Su Majestad.
+
+498
+00:32:05,884 --> 00:32:08,054
+Si dicen una sola palabra
+sobre lo que voy a enseñarles...
+
+499
+00:32:08,087 --> 00:32:10,656
+...serán ejecutados por
+el delito de alta traición a la Patria.
+
+500
+00:32:11,190 --> 00:32:12,958
+<i>Mentirán a tus amigos...</i>
+
+501
+00:32:12,991 --> 00:32:15,027
+...a su familia y
+a todo los que conozcan...
+
+502
+00:32:15,060 --> 00:32:17,630
+...sobre lo que realmente hacen.
+
+503
+00:32:18,430 --> 00:32:21,234
+¿Y qué es lo que estamos haciendo?
+
+504
+00:32:21,267 --> 00:32:23,403
+Vamos a desentrañar
+el indescifrable código nazi...
+
+505
+00:32:23,406 --> 00:32:24,904
+...y ganar la guerra.
+
+506
+00:32:36,915 --> 00:32:39,718
+¿Qué estás leyendo?
+
+507
+00:32:39,751 --> 00:32:41,754
+Es sobre criptografía.
+
+508
+00:32:41,787 --> 00:32:43,789
+¿Serían como mensajes secretos?
+
+509
+00:32:44,122 --> 00:32:46,025
+Secretos, no.
+
+510
+00:32:46,058 --> 00:32:47,793
+Esa es la parte brillante.
+
+511
+00:32:47,826 --> 00:32:50,763
+Mensajes que todo el mundo puede ver
+pero que nadie sabe qué significan...
+
+512
+00:32:50,796 --> 00:32:53,599
+...a menos que tengan la clave.
+
+513
+00:32:58,504 --> 00:33:01,607
+¿Acaso es diferente a hablar?
+
+514
+00:33:01,640 --> 00:33:03,676
+- ¿Hablar?
+- Cuando una persona habla con otra...
+
+515
+00:33:03,686 --> 00:33:04,777
+...nunca dice lo que quiere decir.
+
+516
+00:33:04,810 --> 00:33:06,579
+Dicen algo diferente...
+
+517
+00:33:06,612 --> 00:33:09,248
+...y esperan que uno sepa
+qué quieren decir.
+
+518
+00:33:09,281 --> 00:33:11,917
+Es algo que yo nunca hago.
+
+519
+00:33:11,950 --> 00:33:15,355
+Entonces, ¿en qué se diferencia?
+
+520
+00:33:16,422 --> 00:33:20,526
+Alan, tengo la extraña sensación
+de que vas a ser muy bueno en esto.
+
+521
+00:33:45,784 --> 00:33:47,820
+Buenas noches, Alan.
+
+522
+00:33:51,990 --> 00:33:54,494
+Buenas noches.
+
+523
+00:34:05,472 --> 00:34:07,407
+<i>Espera, Marion, ¡Ya voy!</i>
+
+524
+00:34:09,640 --> 00:34:12,344
+Repitiendo las configuraciones básicas
+y redirigiéndola a esos--
+
+525
+00:34:12,377 --> 00:34:14,313
+Cuidado, ¿quieres?
+
+526
+00:34:14,346 --> 00:34:16,015
+No es un juguete.
+
+527
+00:34:16,048 --> 00:34:17,283
+Qué curioso.
+
+528
+00:34:17,316 --> 00:34:18,484
+Parece un juguete.
+
+529
+00:34:18,517 --> 00:34:21,220
+Uno que vale cien mil libras.
+
+530
+00:34:21,253 --> 00:34:23,055
+Llegó tu nuevo subordinado.
+
+531
+00:34:23,088 --> 00:34:24,323
+Jack Good. Nos conocimos--
+
+532
+00:34:24,356 --> 00:34:26,959
+¿Dónde está la señorita Clarke?
+
+533
+00:34:28,994 --> 00:34:31,096
+Encantador, ¿verdad?
+
+534
+00:34:31,129 --> 00:34:35,702
+<i>No es una fábrica de
+producción monótona.</i>
+
+535
+00:34:35,706 --> 00:34:37,370
+<i>Quiero decir--
+Como iba diciendo...</i>
+
+536
+00:34:37,403 --> 00:34:40,969
+<i>...es una fábrica de radios
+muy importante.</i>
+
+537
+00:34:40,973 --> 00:34:42,842
+<i>En realidad, no. Pues...</i>
+
+538
+00:34:42,875 --> 00:34:45,711
+...en el espectro de
+fábricas de radios...
+
+539
+00:34:45,714 --> 00:34:48,715
+...esta es particularmente--
+
+540
+00:34:58,624 --> 00:35:01,560
+¿Por que no estás en Bletchley?
+
+541
+00:35:01,593 --> 00:35:04,130
+Muchas... gracias por su visita,
+Sr. Turing.
+
+542
+00:35:04,134 --> 00:35:06,865
+- ¿Tuvo un buen viaje?
+- Recoge tus cosas y vámonos.
+
+543
+00:35:06,898 --> 00:35:09,764
+Lo siento,
+pero no puedo aceptar su oferta.
+
+544
+00:35:09,768 --> 00:35:11,804
+<i>Creemos que tal puesto...</i>
+
+545
+00:35:11,807 --> 00:35:13,572
+...no sería apropiado.
+
+546
+00:35:13,605 --> 00:35:15,841
+Se licenció en Matemáticas con
+matrícula de honor.
+
+547
+00:35:15,874 --> 00:35:19,244
+Pero lamentablemente, no me dieron la
+oportunidad de convertirme en miembro.
+
+548
+00:35:19,277 --> 00:35:21,246
+Perteneces a Bletchley.
+
+549
+00:35:21,279 --> 00:35:23,683
+<i>Lo siento,
+pero para alguien en mi situación...</i>
+
+550
+00:35:23,716 --> 00:35:25,718
+...vivir... y...
+
+551
+00:35:25,722 --> 00:35:29,054
+...trabajar en una fábrica de radios
+tan lejos de casa...
+
+552
+00:35:29,087 --> 00:35:31,057
+<i>...con sus hombres...</i>
+
+553
+00:35:31,090 --> 00:35:33,892
+...sería...
+
+554
+00:35:33,925 --> 00:35:35,861
+...indecoroso.
+
+555
+00:35:36,862 --> 00:35:39,932
+¿Qué carajo significa eso?
+
+556
+00:35:44,469 --> 00:35:46,639
+Contamos con un grupo de señoritas...
+
+557
+00:35:46,672 --> 00:35:48,110
+...que colaboran con nuestros...
+
+558
+00:35:48,114 --> 00:35:51,011
+...trabajos administrativo:
+Asistentes, traductores.
+
+559
+00:35:51,014 --> 00:35:53,646
+Ellas viven juntas, en la ciudad.
+
+560
+00:35:53,679 --> 00:35:58,317
+¿Ese sería un ambiente más apropiado?
+
+561
+00:35:58,350 --> 00:36:01,888
+¿Así que trabajaría rodeada de mujeres?
+
+562
+00:36:01,893 --> 00:36:03,323
+Sí.
+
+563
+00:36:06,458 --> 00:36:09,194
+Son damas maravillosas.
+Hasta organizan eventos sociales...
+
+564
+00:36:09,227 --> 00:36:11,297
+...en la iglesia de San Martín,
+calle abajo.
+
+565
+00:36:11,330 --> 00:36:14,099
+En realidad,
+todo el asunto es bastante...
+
+566
+00:36:15,434 --> 00:36:17,037
+...decoroso.
+
+567
+00:36:21,940 --> 00:36:23,676
+No tendrás los permisos necesarios...
+
+568
+00:36:23,709 --> 00:36:26,812
+...por supuesto, así que
+tendremos que improvisar un poco.
+
+569
+00:36:26,816 --> 00:36:28,380
+¿Por qué me está ayudando?
+
+570
+00:36:28,413 --> 00:36:30,449
+Porque solo hay una cosa que importa...
+
+571
+00:36:30,482 --> 00:36:32,651
+...en el mundo, en este momento...
+¿entiendes?
+
+572
+00:36:32,684 --> 00:36:33,953
+Y eso es descifrar la Enigma.
+
+573
+00:36:33,956 --> 00:36:37,356
+Pero, Sr. Turing...
+
+574
+00:36:37,389 --> 00:36:39,825
+...¿por qué me está ayudando?
+
+575
+00:36:43,261 --> 00:36:46,294
+A veces es la gente
+de la que nadie espera nada...
+
+576
+00:36:46,298 --> 00:36:50,469
+...la que hace cosas
+que nadie puede imaginar.
+
+577
+00:37:08,220 --> 00:37:10,022
+Señor.
+
+578
+00:37:10,055 --> 00:37:11,193
+¿Qué es esto?
+
+579
+00:37:11,194 --> 00:37:14,494
+El legajo militar clasificado de
+Alan Turing.
+
+580
+00:37:14,526 --> 00:37:17,663
+- Está vacío.
+- Exacto.
+
+581
+00:37:17,696 --> 00:37:20,833
+- Es un sobre de manila vacío.
+- Sí.
+
+582
+00:37:20,866 --> 00:37:23,699
+Pero lo habían desclasificado, ¿no?
+
+583
+00:37:23,702 --> 00:37:26,005
+Los registros de guerra de Alan Turing
+no solo no son reservados...
+
+584
+00:37:26,008 --> 00:37:27,840
+...sino inexistentes.
+
+585
+00:37:27,873 --> 00:37:30,209
+Eso significa que alguien
+se ha deshecho de ellos.
+
+586
+00:37:30,242 --> 00:37:31,477
+Los borró. Los incineró.
+
+587
+00:37:31,510 --> 00:37:35,248
+¿Y esa misma persona se coló
+en su casa y no robó nada?
+
+588
+00:37:36,381 --> 00:37:38,451
+Guy Burgess y Donald Maclean.
+
+589
+00:37:38,484 --> 00:37:40,749
+¿Los espías de los periódicos?
+
+590
+00:37:40,753 --> 00:37:44,957
+Los espías soviéticos.
+Pero antes fueron profesores, ¿no?
+
+591
+00:37:45,490 --> 00:37:47,193
+Se radicalizaron en Cambridge.
+
+592
+00:37:47,226 --> 00:37:48,561
+Después ingresaron al Partido Comunista.
+
+593
+00:37:48,594 --> 00:37:50,663
+Luego al Ministerio de Exteriores
+y entonces filtraron información...
+
+594
+00:37:50,696 --> 00:37:52,398
+...a Stalin durante la guerra. Dígame...
+
+595
+00:37:52,431 --> 00:37:54,594
+...¿se le ocurre otra persona
+que sepamos que estaba en Cambridge...
+
+596
+00:37:54,600 --> 00:37:58,437
+...y luego tuvo acceso a algo misterioso
+y ultrasecreto al estallar la guerra?
+
+597
+00:37:58,470 --> 00:38:01,840
+¿Cree que este Alan Turing
+podría ser un agente soviético?
+
+598
+00:38:01,844 --> 00:38:04,844
+Creo que algo muy grave
+está ocurriendo...
+
+599
+00:38:04,877 --> 00:38:07,413
+...justo delante de nuestras narices.
+
+600
+00:38:07,446 --> 00:38:10,683
+¿No le gustaría descubrir qué es?
+
+601
+00:38:42,414 --> 00:38:43,649
+Bienvenidas, señoritas.
+
+602
+00:38:43,682 --> 00:38:45,584
+Serían tan amables de seguirme.
+
+603
+00:38:46,817 --> 00:38:48,487
+<i>Algunas personas pensaron
+que estábamos en guerra...</i>
+
+604
+00:38:48,520 --> 00:38:51,056
+<i>...con los alemanes. Incorrecto.</i>
+
+605
+00:38:51,089 --> 00:38:53,292
+<i>Luchábamos contra el reloj.</i>
+
+606
+00:38:53,325 --> 00:38:56,728
+<i>Gran Bretaña estaba literalmente
+muriéndose de hambre.</i>
+
+607
+00:38:56,761 --> 00:38:57,897
+<i>Los estadounidenses enviaban...</i>
+
+608
+00:38:57,930 --> 00:39:02,000
+<i>...100.000 toneladas de comida
+cada semana y cada semana...</i>
+
+609
+00:39:02,004 --> 00:39:04,703
+<i>...los alemanes enviaban el pan que
+tan desesperadamente necesitábamos...</i>
+
+610
+00:39:04,736 --> 00:39:06,704
+<i>...al fondo del océano.</i>
+
+611
+00:39:06,705 --> 00:39:10,509
+<i>Nuestro fracaso diario era anunciado
+con las campanadas de medianoche.</i>
+
+612
+00:39:10,542 --> 00:39:14,780
+<i>Y el sonido importunaba
+nuestros desagradables sueños.</i>
+
+613
+00:39:14,813 --> 00:39:16,081
+<i>Tic...</i>
+
+614
+00:39:16,114 --> 00:39:17,416
+<i>...tac...</i>
+
+615
+00:39:17,449 --> 00:39:18,584
+<i>...tic.</i>
+
+616
+00:39:24,556 --> 00:39:25,925
+¡Maldita sea!
+
+617
+00:39:28,460 --> 00:39:30,996
+- ¿Qué pasó?
+<i>- Medianoche.</i>
+
+618
+00:39:31,029 --> 00:39:33,498
+<i>Todo el trabajo que hemos hecho hoy
+es inútil.</i>
+
+619
+00:39:33,531 --> 00:39:35,868
+<i>Pero no te preocupes,
+tenemos un par de horas...</i>
+
+620
+00:39:35,870 --> 00:39:38,403
+<i>...antes de que los mensajes de mañana
+empiecen a abrumarnos...</i>
+
+621
+00:39:38,436 --> 00:39:40,940
+...y comencemos todo de nuevo.
+
+622
+00:39:42,140 --> 00:39:43,204
+Desde cero.
+
+623
+00:39:43,208 --> 00:39:44,777
+<i>Estoy tan harto de esto.</i>
+
+624
+00:39:44,910 --> 00:39:47,679
+<i>Cuatro horas cambiando el cableado
+de la matriz del panel de conexiones.</i>
+
+625
+00:39:47,712 --> 00:39:48,747
+¡Tres horas ayer...
+
+626
+00:39:48,780 --> 00:39:50,616
+...en sus posiciones de rotor!
+
+627
+00:39:50,649 --> 00:39:53,552
+- No vayas allí.
+- Mira, John, no.
+
+628
+00:39:53,585 --> 00:39:55,421
+Si es que este trabajo
+no era imposible...
+
+629
+00:39:55,454 --> 00:39:58,524
+- ...lo es ahora.
+- Hugh, no lo hagas.
+
+630
+00:40:06,498 --> 00:40:09,268
+Maldito seas tú y tu máquina inútil.
+
+631
+00:40:09,301 --> 00:40:13,238
+Mi máquina es el modo
+en que vamos a ganar.
+
+632
+00:40:13,271 --> 00:40:14,273
+<i>¿De verdad?</i>
+
+633
+00:40:15,274 --> 00:40:17,776
+¿Esta máquina?
+
+634
+00:40:17,809 --> 00:40:20,346
+¡¿Estás hablando
+de esta maldita máquina?!
+
+635
+00:40:20,379 --> 00:40:22,309
+- ¡Hugh! ¡Hugh! ¡Hugh!, ¡No lo hagas!
+- ¡Hugh! ¡Hugh! ¡Detente!
+
+636
+00:40:22,314 --> 00:40:24,717
+<i>Eres un bastardo arrogante.</i>
+
+637
+00:40:24,750 --> 00:40:26,151
+Nos podías haber ayudado.
+
+638
+00:40:26,184 --> 00:40:28,687
+Podías haber hecho que fuera más rápido,
+pero no lo hiciste.
+
+639
+00:40:30,489 --> 00:40:32,191
+Déjame.
+
+640
+00:40:37,429 --> 00:40:39,365
+Tiene razón, Alan.
+
+641
+00:40:40,798 --> 00:40:41,798
+Hay...
+
+642
+00:40:41,801 --> 00:40:45,502
+...soldados reales ahí fuera
+tratando de ganar una guerra real.
+
+643
+00:40:45,504 --> 00:40:46,604
+Mi hermano..
+
+644
+00:40:46,608 --> 00:40:49,041
+...protege los convoyes de alimentos
+en la Armada.
+
+645
+00:40:49,044 --> 00:40:51,410
+Mis primos vuelan en las patrullas
+de la Real Fuerza Aérea.
+
+646
+00:40:51,443 --> 00:40:54,446
+Todos mis amigos están haciendo algo
+que marca la diferencia...
+
+647
+00:40:54,454 --> 00:40:58,117
+...mientras que nosotros
+pasamos los días...
+
+648
+00:40:58,124 --> 00:41:00,353
+<i>...sin hacer nada.</i>
+
+649
+00:41:01,586 --> 00:41:03,123
+Debido a ti.
+
+650
+00:41:03,956 --> 00:41:06,459
+Mi máquina...
+
+651
+00:41:06,492 --> 00:41:08,961
+...funcionará.
+
+652
+00:41:09,994 --> 00:41:11,397
+Vamos, Peter.
+
+653
+00:41:51,403 --> 00:41:53,173
+Está bien.
+
+654
+00:42:50,696 --> 00:42:51,798
+¿No podrías haber hecho más ruido?
+
+655
+00:42:51,831 --> 00:42:54,431
+- No sé si mi casera se despertó.
+- Lo siento.
+
+656
+00:42:55,268 --> 00:42:58,203
+Mira. Creo que esto es lo mejor
+que puedo hacer.
+
+657
+00:42:58,236 --> 00:43:00,572
+Nada de visitantes masculinos
+después del anochecer.
+
+658
+00:43:00,805 --> 00:43:02,107
+Y bien...
+
+659
+00:43:02,111 --> 00:43:03,676
+¿Qué me trajiste?
+
+660
+00:43:04,209 --> 00:43:05,344
+Ahí tienes.
+
+661
+00:43:05,377 --> 00:43:06,812
+Toma.
+
+662
+00:43:07,845 --> 00:43:09,782
+¿Sabías que algunos hombres
+traen flores?
+
+663
+00:43:10,115 --> 00:43:13,285
+Estos son mensajes reales
+desencriptados con la Enigma...
+
+664
+00:43:13,289 --> 00:43:15,521
+...alterados por el Alto Mando nazi.
+
+665
+00:43:16,154 --> 00:43:17,789
+"0600 horas.
+
+666
+00:43:17,822 --> 00:43:19,658
+El día está despejado.
+
+667
+00:43:19,691 --> 00:43:20,826
+Lluvia por la noche.
+
+668
+00:43:20,859 --> 00:43:22,527
+<i>Heil, Hitler."</i>
+
+669
+00:43:23,130 --> 00:43:24,729
+Claramente,
+este vital fragmento de información...
+
+670
+00:43:24,732 --> 00:43:26,164
+...va a ayudarnos a ganar la guerra.
+
+671
+00:43:26,197 --> 00:43:28,333
+Es la relación entre lo encriptado...
+
+672
+00:43:28,366 --> 00:43:31,236
+...y el mensaje desencriptado
+lo que me interesa.
+
+673
+00:43:31,269 --> 00:43:34,807
+¿Podemos encontrar aquí alguna pista
+para poder incorporarla a Christopher?
+
+674
+00:43:34,809 --> 00:43:35,908
+¿Quién es Christopher?
+
+675
+00:43:35,911 --> 00:43:38,177
+No es una persona.
+Es mi máquina.
+
+676
+00:43:38,180 --> 00:43:40,378
+¿Le pusiste nombre?
+
+677
+00:43:40,411 --> 00:43:43,081
+¿Es un mal nombre?
+
+678
+00:43:43,114 --> 00:43:44,817
+No.
+
+679
+00:43:45,850 --> 00:43:48,020
+No, olvídalo.
+
+680
+00:43:53,524 --> 00:43:56,495
+¿Estás tratando de construir
+tu máquina universal?
+
+681
+00:43:58,230 --> 00:44:01,766
+- Leí tu ensayo en la universidad.
+- ¿Es que ya se enseña?
+
+682
+00:44:01,799 --> 00:44:04,269
+No. No. No, yo fui precoz.
+
+683
+00:44:04,702 --> 00:44:06,237
+Así que...
+
+684
+00:44:06,270 --> 00:44:09,041
+...imaginaste una máquina que podría
+solucionar cualquier problema.
+
+685
+00:44:09,044 --> 00:44:10,843
+No se limitaba a hacer una cosa,
+lo hacía todo.
+
+686
+00:44:10,846 --> 00:44:13,778
+No solo era programable
+sino que era reprogramable.
+
+687
+00:44:14,979 --> 00:44:17,215
+¿Es esa tu idea detrás de Christopher?
+
+688
+00:44:17,248 --> 00:44:21,520
+El cerebro humano puede calcular
+grandes sumas muy rápidamente...
+
+689
+00:44:21,553 --> 00:44:22,590
+...incluso Hugh puede hacer eso.
+
+690
+00:44:22,591 --> 00:44:24,991
+Pero quiero que Christopher
+sea más inteligente.
+
+691
+00:44:25,023 --> 00:44:27,626
+Que calcule y luego...
+
+692
+00:44:27,659 --> 00:44:30,428
+...determine qué hacer a continuación.
+
+693
+00:44:30,461 --> 00:44:32,731
+Como lo haría una persona.
+
+694
+00:44:32,764 --> 00:44:34,566
+Piensa en ello.
+
+695
+00:44:34,599 --> 00:44:36,501
+Un cerebro electrónico.
+
+696
+00:44:36,534 --> 00:44:39,337
+Una computadora digital.
+
+697
+00:44:39,370 --> 00:44:41,440
+Computadora digital.
+
+698
+00:44:59,924 --> 00:45:01,359
+¿Que está sucediendo?
+
+699
+00:45:01,392 --> 00:45:03,795
+No. No, no. ¡No, no, no!
+¡No toque eso!
+
+700
+00:45:03,828 --> 00:45:05,597
+- Atrás.
+- Ese es mi escritorio.
+
+701
+00:45:05,630 --> 00:45:06,998
+<i>Gracias a Dios.</i>
+
+702
+00:45:07,031 --> 00:45:08,433
+Detesto pensar que estamos buscando...
+
+703
+00:45:08,466 --> 00:45:11,503
+- ...en el equivocado.
+- ¿Qué están haciendo? ¿Qué ocurre?
+
+704
+00:45:12,036 --> 00:45:13,334
+<i>Hay un espía...</i>
+
+705
+00:45:13,338 --> 00:45:14,439
+...en Bletchley Park.
+
+706
+00:45:14,472 --> 00:45:15,641
+La Armada cree que uno de nosotros...
+
+707
+00:45:15,644 --> 00:45:17,676
+...es un doble agente soviético, Alan.
+
+708
+00:45:18,309 --> 00:45:19,578
+¿Por qué?
+
+709
+00:45:20,011 --> 00:45:23,115
+Nuestros muchachos interceptaron esto
+en su camino a Moscú.
+
+710
+00:45:23,148 --> 00:45:25,517
+¿Le resulta familiar?
+
+711
+00:45:28,453 --> 00:45:30,088
+Es un "cifrado de Beale".
+
+712
+00:45:30,121 --> 00:45:34,993
+Un texto encriptado con una frase
+de un libro o un poema o--
+
+713
+00:45:40,799 --> 00:45:44,669
+No creerá que yo hice esto, ¿verdad?
+
+714
+00:45:44,702 --> 00:45:46,972
+Los doble agentes son unos desgraciados.
+
+715
+00:45:47,005 --> 00:45:48,940
+<i>Lobos solitarios.</i>
+
+716
+00:45:48,973 --> 00:45:51,676
+<i>Sin fuertes vínculos con amigos
+ni familia.</i>
+
+717
+00:45:51,709 --> 00:45:53,745
+<i>Arrogantes.</i>
+
+718
+00:45:53,778 --> 00:45:56,215
+¿Conoce a alguien así?
+
+719
+00:45:58,750 --> 00:46:00,252
+Yo...
+
+720
+00:46:00,285 --> 00:46:02,087
+...sé que no les caigo bien...
+
+721
+00:46:02,120 --> 00:46:04,756
+<i>...pero eso no me convierte...</i>
+
+722
+00:46:04,789 --> 00:46:06,992
+...en un espía soviético.
+
+723
+00:46:07,025 --> 00:46:10,295
+<i>Nada fuera de lo normal, señor.</i>
+
+724
+00:46:10,328 --> 00:46:11,997
+¿En serio?
+
+725
+00:46:12,230 --> 00:46:13,498
+<i>De acuerdo.</i>
+
+726
+00:46:15,500 --> 00:46:17,669
+<i>Tal vez ahora esté protegido
+por el Ministerio del Interior...</i>
+
+727
+00:46:17,672 --> 00:46:18,937
+<i>...pero tarde o temprano...</i>
+
+728
+00:46:18,939 --> 00:46:20,905
+...va a cometer un error...
+
+729
+00:46:20,908 --> 00:46:23,675
+...y no necesitaré ni molestarme
+en despedirlo.
+
+730
+00:46:23,708 --> 00:46:27,379
+Lo ahorcarán por traición.
+
+731
+00:46:47,264 --> 00:46:49,101
+<i>Hola.</i>
+
+732
+00:46:50,235 --> 00:46:52,804
+<i>Me enteré de lo que pasó.</i>
+
+733
+00:46:52,837 --> 00:46:56,875
+<i>Es de lo único que hablan
+las chicas de la barraca 3.</i>
+
+734
+00:46:56,908 --> 00:47:00,479
+Tengo una idea que podría animarte.
+
+735
+00:47:03,347 --> 00:47:04,449
+<i>Como ninguna letra...</i>
+
+736
+00:47:04,482 --> 00:47:05,951
+<i>...puede ser codificada como si misma...</i>
+
+737
+00:47:05,954 --> 00:47:09,254
+...hay un puñado de configuraciones que
+se pueden descartar desde el comienzo.
+
+738
+00:47:13,591 --> 00:47:14,890
+¿Ese es tu equipo?
+
+739
+00:47:14,893 --> 00:47:16,728
+- Sí. Sí.
+- ¿Vamos a saludar?
+
+740
+00:47:16,761 --> 00:47:19,129
+- No.
+- Hola.
+
+741
+00:47:19,131 --> 00:47:21,634
+Te dije que no lo hicieras.
+
+742
+00:47:22,767 --> 00:47:25,270
+- Alan.
+- Hugh, hola.
+
+743
+00:47:25,303 --> 00:47:27,405
+- No sabía que bebías.
+- No lo hace, en realidad.
+
+744
+00:47:27,408 --> 00:47:29,107
+Solamente da sorbos a la espuma.
+
+745
+00:47:29,140 --> 00:47:30,943
+Le diré un secretito. ¿Señorita...
+
+746
+00:47:30,976 --> 00:47:31,976
+Clarke.
+
+747
+00:47:31,980 --> 00:47:33,345
+- Señorita Clarke.
+<i>- Por favor.</i>
+
+748
+00:47:33,378 --> 00:47:35,280
+La espuma también es mi parte favorita.
+
+749
+00:47:35,313 --> 00:47:36,515
+¿En serio?
+
+750
+00:47:36,548 --> 00:47:37,883
+<i>¿Nos acompañarán a tomar una copa?</i>
+
+751
+00:47:37,916 --> 00:47:39,584
+Iremos en un momento.
+
+752
+00:47:39,617 --> 00:47:41,987
+Señorita Clarke.
+
+753
+00:47:47,058 --> 00:47:48,493
+Le caíste bien.
+
+754
+00:47:48,526 --> 00:47:50,462
+- Sí.
+- Tú...
+
+755
+00:47:50,495 --> 00:47:54,299
+...conseguiste gustarle.
+
+756
+00:47:54,332 --> 00:47:55,634
+Sí.
+
+757
+00:47:55,667 --> 00:47:57,602
+<i>¿Por qué?</i>
+
+758
+00:47:57,604 --> 00:47:59,371
+Porque soy una mujer,
+en un trabajo de hombres...
+
+759
+00:47:59,374 --> 00:48:02,207
+...y no puedo permitirme el lujo
+de ser una idiota.
+
+760
+00:48:03,040 --> 00:48:04,175
+<i>Alan...</i>
+
+761
+00:48:04,208 --> 00:48:06,511
+...no importa cuán inteligente seas.
+
+762
+00:48:06,544 --> 00:48:08,847
+Enigma siempre te superará.
+
+763
+00:48:09,380 --> 00:48:12,083
+Si realmente quieres
+resolver tu acertijo...
+
+764
+00:48:12,316 --> 00:48:14,418
+...vas a necesitar toda la ayuda
+que puedas conseguir...
+
+765
+00:48:14,421 --> 00:48:19,358
+...y ellos no te ayudarán
+si les caes mal.
+
+766
+00:48:25,997 --> 00:48:29,431
+- ¿Esas qué son?
+- Manzanas.
+
+767
+00:48:29,434 --> 00:48:31,603
+- No.
+- Sí, realmente lo son.
+
+768
+00:48:31,636 --> 00:48:36,141
+Yo-- La señorita Clarke, Joan...
+
+769
+00:48:36,174 --> 00:48:40,879
+...dijo que sería un gesto agradable
+que les trajera algo.
+
+770
+00:48:40,912 --> 00:48:42,580
+Así que aquí estamos.
+Yo--
+
+771
+00:48:42,613 --> 00:48:43,615
+Gracias.
+
+772
+00:48:43,618 --> 00:48:45,150
+Me gustan las manzanas.
+
+773
+00:48:45,683 --> 00:48:47,119
+Agradécele a la señorita Clarke.
+
+774
+00:48:47,152 --> 00:48:49,454
+Hay dos personas
+caminando por el bosque...
+
+775
+00:48:49,457 --> 00:48:51,723
+...y se encuentran con un oso.
+
+776
+00:48:51,756 --> 00:48:54,292
+Una de ellas se pone de rodillas
+se pone a rezar.
+
+777
+00:48:54,325 --> 00:48:56,327
+La otra se ata
+los cordones de las botas.
+
+778
+00:48:56,360 --> 00:48:58,129
+La primera persona
+le pregunta a la segunda:
+
+779
+00:48:58,162 --> 00:48:59,164
+"Querido amigo, ¿qué estás haciendo?
+
+780
+00:48:59,167 --> 00:49:01,433
+No puedes correr más rápido que un oso."
+
+781
+00:49:01,466 --> 00:49:03,201
+La segunda persona le responde:
+
+782
+00:49:03,204 --> 00:49:08,340
+"No tengo que hacerlo.
+Me basta con correr más rápido que tú."
+
+783
+00:49:17,148 --> 00:49:20,418
+Si alguien me necesita,
+estaré con Christopher.
+
+784
+00:49:20,451 --> 00:49:23,421
+<i>Si suponemos
+que la raíz cuadrada de dos...</i>
+
+785
+00:49:23,454 --> 00:49:27,025
+<i>...es un número racional,
+podemos decir...</i>
+
+786
+00:49:27,058 --> 00:49:29,127
+...que la raíz cuadrada de dos...
+
+787
+00:49:29,160 --> 00:49:31,930
+...es A sobre B...
+
+788
+00:49:31,963 --> 00:49:37,635
+...donde A y B son números enteros
+y B no es cero.
+
+789
+00:49:37,668 --> 00:49:39,971
+¿Pasando notitas, señor Turing?
+
+790
+00:49:40,004 --> 00:49:41,840
+No, señor.
+
+791
+00:49:46,777 --> 00:49:51,216
+Solo Turing pasaría una nota
+escrita en jerigonza.
+
+792
+00:49:55,820 --> 00:49:57,589
+<i>De acuerdo, caballeros...</i>
+
+793
+00:49:57,622 --> 00:50:00,358
+...no se olviden del álgebra
+durante el receso.
+
+794
+00:50:01,091 --> 00:50:04,092
+<i>Que tengan unas placenteras
+vacaciones y retomaremos...</i>
+
+795
+00:50:04,095 --> 00:50:06,865
+...los números irracionales
+cuando regresen.
+
+796
+00:50:24,184 --> 00:50:26,684
+NOS VEREMOS EN DOS LARGAS SEMANAS,
+MI MÁS QUERIDO AMIGO
+
+797
+00:50:42,300 --> 00:50:45,036
+Pero el teorema de Euler
+te lo da de inmediato.
+
+798
+00:50:56,047 --> 00:50:58,316
+Toma. Mira esto.
+
+799
+00:51:00,017 --> 00:51:02,788
+Si conectas los cables en la matriz
+del panel en forma diagonal...
+
+800
+00:51:02,792 --> 00:51:06,357
+...podrá descartar posiciones
+del rotor 500 veces más rápido.
+
+801
+00:51:06,790 --> 00:51:08,424
+<i>Esa...</i>
+
+802
+00:51:08,426 --> 00:51:11,596
+...de hecho no es
+una idea del todo terrible.
+
+803
+00:51:13,331 --> 00:51:15,834
+Creo que eso fue un "gracias"
+en lenguaje Alan.
+
+804
+00:51:19,070 --> 00:51:20,805
+Ese es mi sándwich.
+
+805
+00:51:20,808 --> 00:51:22,841
+No te gustan los sándwiches.
+
+806
+00:51:36,721 --> 00:51:38,924
+¿Estás nervioso?
+
+807
+00:52:01,245 --> 00:52:03,815
+¿Y ahora qué sucede?
+
+808
+00:52:03,848 --> 00:52:08,019
+Debería descifrar la configuración
+de Enigma del día de hoy.
+
+809
+00:52:22,600 --> 00:52:25,303
+¿Cuánto tiempo le tomará?
+
+810
+00:52:42,152 --> 00:52:44,956
+<i>El ejército alemán
+se ha extendido por toda Europa.</i>
+
+811
+00:52:44,989 --> 00:52:47,625
+<i>De Polonia a Serbia,
+de Lituania a Dinamarca...</i>
+
+812
+00:52:47,628 --> 00:52:48,960
+<i>...de Noruega a Francia.</i>
+
+813
+00:52:48,993 --> 00:52:53,565
+<i>La bandera nazi ondea en lo alto de
+más de dos docenas de capitales.</i>
+
+814
+00:52:53,568 --> 00:52:58,102
+<i>Su campaña aumenta furiosamente
+mientras una Europa libre se derrumba.</i>
+
+815
+00:53:38,142 --> 00:53:40,145
+<i>Aún sigue trabajando.</i>
+
+816
+00:53:40,178 --> 00:53:42,178
+- Buen día, señor.
+- Buen día, Margaret.
+
+817
+00:53:42,180 --> 00:53:44,382
+Los engranajes siguen y siguen girando.
+
+818
+00:53:44,415 --> 00:53:46,318
+Los rotores siguen y siguen.
+
+819
+00:53:46,351 --> 00:53:47,919
+No tiene fin.
+
+820
+00:53:47,952 --> 00:53:50,722
+¿Sin resultados a la vista?
+
+821
+00:53:50,755 --> 00:53:52,491
+<i>No.</i>
+
+822
+00:54:05,603 --> 00:54:07,272
+Turing.
+
+823
+00:54:18,183 --> 00:54:19,217
+Turing...
+
+824
+00:54:19,250 --> 00:54:21,786
+<i>- ...abra la maldita puerta.</i>
+- No.
+
+825
+00:54:21,819 --> 00:54:23,722
+<i>¿No?</i>
+
+826
+00:54:24,756 --> 00:54:26,658
+<i>Abra la puerta o la derribaremos.</i>
+
+827
+00:54:26,691 --> 00:54:30,762
+¡No puedo dejarlos <i>entrar!</i>
+No puedo dejar que interfieran.
+
+828
+00:54:30,795 --> 00:54:32,431
+Adelante.
+
+829
+00:54:39,470 --> 00:54:41,072
+Apaguen esa cosa.
+
+830
+00:54:41,105 --> 00:54:44,342
+No. No lo hagan, por favor.
+Por favor.
+
+831
+00:54:44,346 --> 00:54:45,504
+¡Por favor! ¡Por favor!
+
+832
+00:54:45,510 --> 00:54:46,878
+<i>¡No!</i>
+
+833
+00:54:46,911 --> 00:54:48,012
+No. ¡No!
+
+834
+00:54:48,345 --> 00:54:49,614
+<i>¡No lo hagan!</i>
+
+835
+00:54:52,283 --> 00:54:57,756
+Tal parece que su enorme
+y costosa máquina no funciona.
+
+836
+00:54:58,759 --> 00:55:00,158
+Sí funciona.
+
+837
+00:55:00,160 --> 00:55:01,426
+Maravilloso.
+
+838
+00:55:01,429 --> 00:55:04,129
+Entonces, ¿descifró a Enigma?
+
+839
+00:55:04,162 --> 00:55:06,165
+Estaba--
+
+840
+00:55:06,168 --> 00:55:09,200
+Aún estaba trabajando en ello.
+
+841
+00:55:09,204 --> 00:55:11,869
+Él es mi colega
+del Ministerio del Interior.
+
+842
+00:55:11,902 --> 00:55:13,438
+Verá, cien mil libras...
+
+843
+00:55:13,471 --> 00:55:15,573
+...digamos que es mucho dinero...
+
+844
+00:55:15,606 --> 00:55:18,343
+...así que vino a ver
+qué tiene para enseñarle.
+
+845
+00:55:18,347 --> 00:55:21,180
+Usted... ¡nunca entenderá...
+
+846
+00:55:21,184 --> 00:55:26,417
+...la importancia
+de lo que estoy creando aquí!
+
+847
+00:55:26,450 --> 00:55:30,254
+¿Ha desencriptado algún mensaje alemán?
+
+848
+00:55:30,287 --> 00:55:32,857
+¿Alguno?
+
+849
+00:55:32,890 --> 00:55:36,761
+¿Puede mencionar alguna cosa
+que haya conseguido?
+
+850
+00:55:36,794 --> 00:55:39,931
+No recibirá más financiación...
+
+851
+00:55:39,964 --> 00:55:42,567
+...y se nos terminó la paciencia.
+
+852
+00:55:42,600 --> 00:55:46,471
+Es un gran placer
+poder decir finalmente esto.
+
+853
+00:55:46,504 --> 00:55:50,108
+Alan Turing, está despedido.
+
+854
+00:55:50,141 --> 00:55:54,145
+Por favor escolten al señor Turing
+fuera de las instalaciones.
+
+855
+00:55:54,178 --> 00:55:56,215
+<i>No.</i>
+
+856
+00:55:57,148 --> 00:56:00,185
+¿Cómo dijo?
+
+857
+00:56:03,421 --> 00:56:07,258
+Si despide a Alan...
+
+858
+00:56:07,291 --> 00:56:09,761
+...entonces tendrá que despedirme
+a mí también.
+
+859
+00:56:09,794 --> 00:56:12,397
+¿Qué diablos está diciendo?
+
+860
+00:56:12,430 --> 00:56:14,332
+<i>Créame cuando le digo
+que no hay nadie...</i>
+
+861
+00:56:14,336 --> 00:56:17,902
+...que quisiera decir esto más que yo,
+pero...
+
+862
+00:56:17,936 --> 00:56:19,204
+...él tiene razón.
+
+863
+00:56:19,337 --> 00:56:21,339
+<i>Alan tiene razón.</i>
+
+864
+00:56:21,372 --> 00:56:23,875
+<i>Su máquina puede funcionar
+y tal vez sea...</i>
+
+865
+00:56:23,908 --> 00:56:26,210
+<i>...la mejor oportunidad que tenemos.</i>
+
+866
+00:56:26,243 --> 00:56:28,579
+Por Dios, no se puede creer.
+
+867
+00:56:28,612 --> 00:56:30,781
+<i>Si los despide a ellos...</i>
+
+868
+00:56:30,814 --> 00:56:33,251
+...tendrá que despedirme a mí también.
+
+869
+00:56:33,284 --> 00:56:34,619
+<i>Y a mí.</i>
+
+870
+00:56:34,652 --> 00:56:37,982
+<i>Somos las mejores mentes criptográficas
+de Gran Bretaña.</i>
+
+871
+00:56:37,984 --> 00:56:40,125
+¿Va a despedirnos a todos?
+
+872
+00:56:40,158 --> 00:56:42,594
+<i>Comandante,
+al menos denos algo más de tiempo.</i>
+
+873
+00:56:42,627 --> 00:56:45,363
+<i>Seis meses,
+y si la máquina no produce...</i>
+
+874
+00:56:45,396 --> 00:56:47,265
+...ninguno de los resultados que
+necesitamos, entonces volveremos...
+
+875
+00:56:47,298 --> 00:56:50,068
+...a hacer las cosas a la antigua.
+¿Qué tal?
+
+876
+00:56:56,507 --> 00:56:58,610
+Un mes.
+
+877
+00:56:58,643 --> 00:57:00,412
+<i>Y luego, juro por Dios...</i>
+
+878
+00:57:00,445 --> 00:57:02,414
+<i>...que se irán.</i>
+
+879
+00:57:02,447 --> 00:57:04,349
+<i>Déjenlo.</i>
+
+880
+00:57:11,822 --> 00:57:13,984
+Gracias.
+
+881
+00:57:13,991 --> 00:57:15,594
+De nada.
+
+882
+00:57:16,627 --> 00:57:18,897
+<i>Y Alan, tu máquina...</i>
+
+883
+00:57:21,999 --> 00:57:23,902
+...será mejor que funcione.
+
+884
+00:57:32,343 --> 00:57:33,712
+Hugh.
+
+885
+00:57:34,278 --> 00:57:36,214
+Lo juro.
+
+886
+00:57:36,647 --> 00:57:39,884
+No soy un espía.
+
+887
+00:57:39,917 --> 00:57:42,754
+Por amor de Dios, por supuesto
+que no eres un maldito espía.
+
+888
+00:57:42,787 --> 00:57:43,787
+¿Qué?
+
+889
+00:57:43,789 --> 00:57:45,657
+<i>Denniston me dio
+el cifrado de Beale...</i>
+
+890
+00:57:45,690 --> 00:57:47,425
+...y, ¿adivina qué?
+
+891
+00:57:47,458 --> 00:57:48,659
+Lo descifré.
+
+892
+00:57:48,692 --> 00:57:50,662
+<i>"Pide y se te concederá...</i>
+
+893
+00:57:50,695 --> 00:57:53,164
+...busca y lo hallarás."
+Mateo 7:7.
+
+894
+00:57:53,167 --> 00:57:55,597
+Esa era la clave.
+
+895
+00:57:55,600 --> 00:57:59,237
+Demasiado simple para alguien como tú.
+
+896
+00:58:00,104 --> 00:58:03,275
+Lástima que Denniston
+no esté de acuerdo.
+
+897
+00:58:12,449 --> 00:58:15,153
+<i>Adelante.</i>
+
+898
+00:58:16,687 --> 00:58:19,724
+Señor, creo que tengo a Turing.
+
+899
+00:58:19,757 --> 00:58:22,728
+<i>Lo seguí</i> hasta un pub anoche,
+donde se encontró con un tipo.
+
+900
+00:58:22,732 --> 00:58:24,329
+Intercambiaron un sobre.
+
+901
+00:58:24,332 --> 00:58:25,997
+<i>Así que seguí a este otro tipo...</i>
+
+902
+00:58:26,000 --> 00:58:28,766
+<i>...lo agarré y le di una buena sacudida.</i>
+
+903
+00:58:29,600 --> 00:58:32,503
+Es maricón. Lo confesó.
+
+904
+00:58:32,536 --> 00:58:33,602
+¿Qué?
+
+905
+00:58:33,604 --> 00:58:36,173
+El hombre lo admitió.
+Arnold Murray.
+
+906
+00:58:36,206 --> 00:58:39,076
+Frecuenta ese pub,
+los hombres le pagan por irse con él.
+
+907
+00:58:39,109 --> 00:58:41,278
+<i>Turing es uno de los que pagan.</i>
+
+908
+00:58:41,311 --> 00:58:43,148
+<i>Solo que el señor Murray
+tuvo la brillante idea...</i>
+
+909
+00:58:43,151 --> 00:58:46,318
+...de luego ir a robar
+la casa de Turing, con un amigo.
+
+910
+00:58:46,351 --> 00:58:48,619
+Eso es lo que Turing estaba escondiendo.
+
+911
+00:58:48,652 --> 00:58:50,722
+Es maricón, no un espía.
+
+912
+00:58:50,726 --> 00:58:51,990
+- No.
+- ¿Cuál es el problema?
+
+913
+00:58:51,994 --> 00:58:53,892
+Podemos acusar
+a un profesor universitario...
+
+914
+00:58:53,895 --> 00:58:56,594
+- ...por conducta indecente.
+- No, esto es... insignificante.
+
+915
+00:58:56,597 --> 00:58:57,996
+Turing está metido en algo importante.
+
+916
+00:58:58,029 --> 00:58:59,030
+Cometió un delito...
+
+917
+00:58:59,063 --> 00:59:00,265
+...e incumplió la ley.
+
+918
+00:59:00,298 --> 00:59:02,600
+Y con un tipo. Por Dios.
+
+919
+00:59:02,604 --> 00:59:06,234
+- Qué repugnante.
+- Esto no es lo que yo investigaba.
+
+920
+00:59:06,237 --> 00:59:08,239
+Tráelo.
+
+921
+00:59:08,272 --> 00:59:09,341
+Espere.
+
+922
+00:59:10,141 --> 00:59:11,642
+Déjeme interrogarlo.
+
+923
+00:59:11,646 --> 00:59:13,645
+Por favor. Deme media hora a solas...
+
+924
+00:59:13,678 --> 00:59:15,713
+...y le prometo
+que pasaré el próximo mes...
+
+925
+00:59:15,716 --> 00:59:19,049
+...haciendo diligencias en todos
+los casos de porquería que quiera.
+
+926
+00:59:19,054 --> 00:59:23,388
+Está bien. ¿Quién me emitiría ahora
+una orden de arresto contra Alan Turing?
+
+927
+00:59:40,004 --> 00:59:41,239
+¿Alan?
+
+928
+00:59:41,272 --> 00:59:44,342
+Christopher no está trabajando
+lo suficientemente rápido.
+
+929
+00:59:44,375 --> 00:59:47,178
+- Tenemos que hablar.
+- Ni siquiera con el panel diagonal.
+
+930
+00:59:47,182 --> 00:59:49,104
+Sigue sin eliminar las configuraciones
+tan rápido como...
+
+931
+00:59:49,113 --> 00:59:50,849
+- ...necesitamos para--
+- Me voy.
+
+932
+00:59:50,882 --> 00:59:52,517
+Pero acabas de llegar.
+
+933
+00:59:52,550 --> 00:59:54,152
+No.
+
+934
+00:59:54,185 --> 00:59:56,087
+No. Me iré de Bletchley.
+
+935
+00:59:56,120 --> 00:59:57,122
+¿Qué?
+
+936
+00:59:57,155 --> 00:59:58,556
+<i>Es por mis padres.</i>
+
+937
+00:59:58,589 --> 01:00:00,792
+Tengo 25 años, no estoy casada,
+estoy viviendo sola...
+
+938
+01:00:00,794 --> 01:00:02,493
+...y quieren que vuelva a casa.
+
+939
+01:00:02,526 --> 01:00:04,696
+Eso es ridículo.
+
+940
+01:00:04,729 --> 01:00:06,431
+Así son mis padres.
+
+941
+01:00:06,464 --> 01:00:10,168
+Tú... no te puedes ir.
+No te lo permitiré.
+
+942
+01:00:10,201 --> 01:00:12,904
+"Te echaré de menos".
+Eso es lo que una persona normal...
+
+943
+01:00:12,907 --> 01:00:15,907
+- ...diría en esta situación.
+- No me importa lo que es normal.
+
+944
+01:00:15,940 --> 01:00:16,940
+<i>¿Qué se supone...</i>
+
+945
+01:00:16,944 --> 01:00:18,778
+...que debo hacer, Alan?
+
+946
+01:00:19,711 --> 01:00:22,113
+No...
+
+947
+01:00:22,146 --> 01:00:24,749
+...abandonaré a mis padres.
+
+948
+01:00:24,782 --> 01:00:27,418
+Aquí tienes una oportunidad...
+
+949
+01:00:27,451 --> 01:00:29,887
+...para aprovechar tu vida.
+
+950
+01:00:29,920 --> 01:00:32,223
+¿Y acabar como tú?
+No, gracias.
+
+951
+01:00:33,056 --> 01:00:35,125
+Siento que te encuentres tan solo...
+
+952
+01:00:35,158 --> 01:00:37,762
+<i>...pero Enigma no te salvará.</i>
+
+953
+01:00:37,795 --> 01:00:40,565
+¿Puedes descifrar eso,
+narcisista flojo?
+
+954
+01:00:40,598 --> 01:00:41,733
+¿O te gustaría que fuera a buscar a...
+
+955
+01:00:41,736 --> 01:00:43,735
+...tu precioso Christopher
+para que te ayude?
+
+956
+01:00:49,740 --> 01:00:51,175
+Lo siento.
+
+957
+01:00:57,648 --> 01:01:01,019
+Quiero que...
+te quedes porque me gustas.
+
+958
+01:01:01,052 --> 01:01:04,755
+<i>Me gusta... hablar contigo.</i>
+
+959
+01:01:04,788 --> 01:01:07,158
+A mí también me gusta
+hablar contigo, Alan.
+
+960
+01:01:12,396 --> 01:01:15,099
+¿Y si no estuvieras sola?
+
+961
+01:01:15,132 --> 01:01:17,168
+¿Y si tuvieras un marido?
+
+962
+01:01:17,769 --> 01:01:20,105
+¿Tienes uno en mente?
+
+963
+01:01:20,138 --> 01:01:21,573
+Sí.
+
+964
+01:01:22,306 --> 01:01:23,708
+¿Hugh?
+
+965
+01:01:24,111 --> 01:01:25,910
+Hugh es muy atractivo,
+te concedo eso...
+
+966
+01:01:25,914 --> 01:01:28,315
+...pero no creo que sea del tipo
+de los que se casan.
+
+967
+01:01:28,318 --> 01:01:30,982
+No, no estaba pensando en Hugh.
+
+968
+01:01:31,015 --> 01:01:32,651
+O Peter.
+
+969
+01:01:32,684 --> 01:01:34,853
+Peter es tan callado.
+
+970
+01:01:39,824 --> 01:01:41,626
+Dios mío.
+
+971
+01:01:41,659 --> 01:01:43,227
+Tiene sentido.
+
+972
+01:01:43,260 --> 01:01:44,696
+¿Acabas de proponerme matrimonio?
+
+973
+01:01:44,729 --> 01:01:47,365
+Sería lo lógico.
+
+974
+01:01:47,398 --> 01:01:48,466
+Esto es ridículo.
+
+975
+01:01:48,499 --> 01:01:49,834
+Es por tus padres.
+
+976
+01:01:49,867 --> 01:01:53,872
+No puedo creer
+que esté ocurriendo esto.
+
+977
+01:01:55,439 --> 01:01:57,875
+Joan...
+
+978
+01:01:59,043 --> 01:02:01,512
+¿Tu segundo nombre
+es Caroline o Catherine?
+
+979
+01:02:01,545 --> 01:02:05,016
+- Elizabeth.
+- Joan Elizabeth...
+
+980
+01:02:05,049 --> 01:02:07,018
+...Clarke...
+
+981
+01:02:09,053 --> 01:02:12,123
+...¿quieres casarte conmigo?
+
+982
+01:02:20,331 --> 01:02:22,300
+Es hermoso.
+
+983
+01:02:22,333 --> 01:02:27,334
+Sé que no es común pero...
+
+984
+01:02:27,337 --> 01:02:29,407
+...¿a quién le gusta eso?
+
+985
+01:02:29,440 --> 01:02:31,909
+<i>Ella lo tenía entre sus manos...</i>
+
+986
+01:02:31,942 --> 01:02:34,879
+...y me miró con ojos de corderito
+y me dijo:
+
+987
+01:02:34,912 --> 01:02:36,914
+"¿Tengo que ponerme eso en la boca?"
+
+988
+01:02:36,917 --> 01:02:41,518
+Y le dije: "Sí, ya sabes,
+a la francesa".
+
+989
+01:02:41,551 --> 01:02:43,220
+Así que se lo mete...
+
+990
+01:02:43,253 --> 01:02:44,784
+...lo rodea con sus labios...
+
+991
+01:02:44,788 --> 01:02:48,359
+...y empieza a tararear la Marsellesa.
+
+992
+01:02:51,562 --> 01:02:52,597
+Ven a bailar.
+
+993
+01:02:52,600 --> 01:02:54,866
+No, no, no. Puedes bailar
+con tu prometido cuando quieras.
+
+994
+01:02:54,869 --> 01:02:56,794
+Ahora, en este preciso momento...
+
+995
+01:02:56,800 --> 01:02:58,902
+...es mi turno.
+
+996
+01:03:26,030 --> 01:03:27,532
+¿Qué ocurre?
+
+997
+01:03:33,504 --> 01:03:35,640
+¿Y si...
+
+998
+01:03:40,444 --> 01:03:43,447
+...no me apetece estar...
+
+999
+01:03:43,480 --> 01:03:47,018
+...con Joan de esa manera?
+
+1000
+01:03:48,852 --> 01:03:51,556
+¿Porque eres homosexual?
+
+1001
+01:03:54,825 --> 01:03:56,461
+Lo sospechaba.
+
+1002
+01:03:57,294 --> 01:03:59,030
+¿Debería decirle...
+
+1003
+01:03:59,063 --> 01:04:00,598
+...que tuve...
+
+1004
+01:04:00,631 --> 01:04:02,566
+...amoríos con hombres?
+
+1005
+01:04:02,599 --> 01:04:04,535
+En mi...
+
+1006
+01:04:04,568 --> 01:04:07,538
+...debo reconocer,
+limitada experiencia...
+
+1007
+01:04:07,571 --> 01:04:09,907
+...las mujeres...
+tienden a ser un poco delicadas...
+
+1008
+01:04:09,940 --> 01:04:13,044
+...sobre casarse por error
+con homosexuales.
+
+1009
+01:04:13,077 --> 01:04:16,847
+Quizás no difundir esa información
+podría ser beneficioso para ti.
+
+1010
+01:04:19,550 --> 01:04:20,551
+<i>Me preocupo por ella.</i>
+
+1011
+01:04:20,584 --> 01:04:22,887
+En serio.
+
+1012
+01:04:26,190 --> 01:04:27,792
+Sinceramente no sé...
+
+1013
+01:04:27,825 --> 01:04:31,029
+...si podría fingir.
+
+1014
+01:04:31,062 --> 01:04:33,998
+No se lo puedes decir a nadie, Alan.
+
+1015
+01:04:34,031 --> 01:04:35,967
+Es ilegal.
+
+1016
+01:04:36,600 --> 01:04:40,471
+Y Denniston está buscando cualquier
+excusa para poder mandarte lejos.
+
+1017
+01:04:40,504 --> 01:04:41,739
+Lo sé.
+
+1018
+01:04:41,772 --> 01:04:43,541
+Esto tiene que permanecer en secreto.
+
+1019
+01:04:43,574 --> 01:04:45,977
+<i>Vamos, es tu turno.</i>
+
+1020
+01:04:46,010 --> 01:04:47,879
+De acuerdo.
+
+1021
+01:05:07,954 --> 01:05:13,954
+TE AMO
+P ZQAE TQR
+
+1022
+01:06:09,593 --> 01:06:11,092
+¿Un té?
+
+1023
+01:06:11,095 --> 01:06:12,632
+No, gracias.
+
+1024
+01:06:26,376 --> 01:06:28,980
+Señor Turing, ¿puedo decirle un secreto?
+
+1025
+01:06:29,013 --> 01:06:30,781
+Soy bueno para eso.
+
+1026
+01:06:30,814 --> 01:06:33,151
+Vine a ayudarlo.
+
+1027
+01:06:35,452 --> 01:06:37,288
+Claramente.
+
+1028
+01:06:43,927 --> 01:06:45,930
+¿Las máquinas pueden pensar?
+
+1029
+01:06:45,963 --> 01:06:49,266
+¿Así que ha leído
+algunos de mis trabajos publicados?
+
+1030
+01:06:49,299 --> 01:06:51,302
+¿Qué le hace pensar eso?
+
+1031
+01:06:51,335 --> 01:06:54,071
+Porque estoy sentado en una comisaría...
+
+1032
+01:06:54,104 --> 01:06:57,108
+...acusado de suplicarle a un joven
+que me tocara el pene...
+
+1033
+01:06:57,141 --> 01:07:01,279
+...y me pregunta si las máquinas
+pueden pensar.
+
+1034
+01:07:02,613 --> 01:07:05,416
+Y bien, ¿pueden?
+
+1035
+01:07:05,449 --> 01:07:10,287
+¿Algún día las máquinas podrán pensar
+como lo hacen los humanos?
+
+1036
+01:07:10,320 --> 01:07:12,256
+La mayoría de las personas
+dice que no.
+
+1037
+01:07:12,289 --> 01:07:14,926
+Usted no es como la mayoría.
+
+1038
+01:07:16,460 --> 01:07:20,231
+El problema es que está...
+haciendo una pregunta estúpida.
+
+1039
+01:07:20,964 --> 01:07:22,199
+¿Por qué lo dice?
+
+1040
+01:07:22,232 --> 01:07:23,968
+Por supuesto que las máquinas...
+
+1041
+01:07:24,001 --> 01:07:27,338
+...no pueden pensar
+como la gente lo hace.
+
+1042
+01:07:27,371 --> 01:07:31,709
+Una máquina es diferente...
+de una persona.
+
+1043
+01:07:32,709 --> 01:07:35,146
+Por lo tanto,
+piensan de manera diferente.
+
+1044
+01:07:38,248 --> 01:07:41,685
+La pregunta interesante es:
+¿Que algo...
+
+1045
+01:07:41,718 --> 01:07:43,120
+...piense diferente a uno...
+
+1046
+01:07:43,153 --> 01:07:46,324
+...significa que no está pensando?
+
+1047
+01:07:47,758 --> 01:07:50,828
+Aceptamos que los humanos
+tengan tales divergencias...
+
+1048
+01:07:50,861 --> 01:07:52,764
+...uno con el otro.
+
+1049
+01:07:55,332 --> 01:07:57,935
+A usted le gustan las fresas,
+yo odio patinar sobre hielo.
+
+1050
+01:07:57,968 --> 01:08:00,771
+Usted...
+llora con las películas tristes.
+
+1051
+01:08:00,804 --> 01:08:04,642
+Yo... soy alérgico al polen.
+
+1052
+01:08:04,675 --> 01:08:07,178
+¿Cual es el sentido de tener
+diferentes gustos...
+
+1053
+01:08:07,211 --> 01:08:09,747
+...diferentes... preferencias...
+
+1054
+01:08:09,780 --> 01:08:12,817
+...si no es para decir que nuestros
+cerebros funcionan diferente...
+
+1055
+01:08:12,850 --> 01:08:16,720
+...que pensamos diferente?
+
+1056
+01:08:16,753 --> 01:08:18,422
+Y si podemos decir lo mismo
+de los otros...
+
+1057
+01:08:18,455 --> 01:08:22,493
+...entonces, ¿por qué no podemos decir
+lo mismo de cerebros...
+
+1058
+01:08:22,526 --> 01:08:26,029
+...construidos con cables de cobre
+y acero?
+
+1059
+01:08:26,462 --> 01:08:27,731
+¿Y eso es...
+
+1060
+01:08:28,264 --> 01:08:30,134
+...ese gran ensayo que escribió?
+
+1061
+01:08:30,367 --> 01:08:32,068
+¿Como se llamaba?
+
+1062
+01:08:32,071 --> 01:08:34,538
+<i>El juego de la imitación.</i>
+
+1063
+01:08:34,571 --> 01:08:36,640
+<i>Correcto,</i> ¿de eso es...
+de lo que se trata esto?
+
+1064
+01:08:42,279 --> 01:08:44,014
+¿Le gustaría jugar?
+
+1065
+01:08:44,347 --> 01:08:45,616
+¿Jugar?
+
+1066
+01:08:45,649 --> 01:08:46,917
+<i>Es un juego.</i>
+
+1067
+01:08:46,950 --> 01:08:49,453
+Un tipo de prueba.
+
+1068
+01:08:49,486 --> 01:08:52,523
+Para determinar si alguien es...
+
+1069
+01:08:52,556 --> 01:08:54,725
+...una máquina o un ser humano.
+
+1070
+01:08:55,258 --> 01:08:56,694
+¿Cómo se juega?
+
+1071
+01:08:56,727 --> 01:08:58,829
+<i>Hay un juez y un sujeto, y...</i>
+
+1072
+01:08:58,862 --> 01:09:01,732
+...el juez hace preguntas...
+
+1073
+01:09:01,765 --> 01:09:03,601
+...y según las respuestas del sujeto...
+
+1074
+01:09:03,634 --> 01:09:06,036
+...se determina con quién
+se está hablando...
+
+1075
+01:09:06,069 --> 01:09:10,841
+...de qué está hablando y--
+
+1076
+01:09:10,874 --> 01:09:14,078
+Todo lo que tiene que hacer,
+es hacerme una pregunta.
+
+1077
+01:09:19,082 --> 01:09:20,985
+¿Qué hizo durante la guerra?
+
+1078
+01:09:21,018 --> 01:09:23,488
+Trabajé en una fábrica de radios.
+
+1079
+01:09:25,322 --> 01:09:27,691
+¿De que trabajó realmente
+durante la guerra?
+
+1080
+01:09:31,862 --> 01:09:34,265
+¿Está prestando atención?
+
+1081
+01:09:52,816 --> 01:09:55,153
+¡Maldita sea!
+
+1082
+01:10:01,925 --> 01:10:05,196
+Ya no nos queda tiempo. Un mes.
+
+1083
+01:10:05,229 --> 01:10:07,431
+Así que esto sería todo, ¿no es así?
+
+1084
+01:10:07,464 --> 01:10:09,867
+El problema es que no importa
+cuánto la mejoremos.
+
+1085
+01:10:09,870 --> 01:10:11,535
+La máquina
+nunca va a ser capaz de procesar...
+
+1086
+01:10:11,568 --> 01:10:14,272
+...159 millones, de millones, de
+millones de posibilidades a tiempo.
+
+1087
+01:10:14,274 --> 01:10:16,640
+Es imposible.
+
+1088
+01:10:16,673 --> 01:10:19,243
+Está buscando. Solo que--
+
+1089
+01:10:19,276 --> 01:10:22,947
+No sabe qué es lo que está buscando.
+
+1090
+01:10:22,980 --> 01:10:24,650
+Si supiéramos
+lo que dicen los mensajes--
+
+1091
+01:10:24,651 --> 01:10:28,052
+Si supiéramos lo que dicen los mensajes
+no tendríamos que desencriptarlos.
+
+1092
+01:10:32,957 --> 01:10:35,125
+¿Quién es el amigo de Alan?
+
+1093
+01:10:35,458 --> 01:10:38,329
+Hugh.
+Es un poco canalla, en realidad.
+
+1094
+01:10:38,362 --> 01:10:40,197
+¿Así que es mi tipo?
+
+1095
+01:10:40,230 --> 01:10:42,533
+- Te lo presentaré.
+- No.
+
+1096
+01:10:43,066 --> 01:10:44,535
+Él se acercará.
+
+1097
+01:10:44,568 --> 01:10:46,570
+- ¿Estás segura?
+- Sí.
+
+1098
+01:10:46,603 --> 01:10:48,172
+Le he sonreído hace 15 minutos...
+
+1099
+01:10:48,205 --> 01:10:49,607
+...y no lo he vuelto a mirar
+desde entonces.
+
+1100
+01:10:51,942 --> 01:10:53,444
+¿Quién es la que está con Joan?
+
+1101
+01:10:54,845 --> 01:10:57,381
+Helen. Trabaja con ella.
+
+1102
+01:10:57,414 --> 01:10:58,916
+Es realmente atractiva.
+
+1103
+01:10:58,949 --> 01:11:00,984
+Quiere que me acerque.
+
+1104
+01:11:01,017 --> 01:11:03,053
+¿Qué? ¿Cómo demonios sabes eso?
+
+1105
+01:11:03,086 --> 01:11:04,855
+Me sonrió hace un rato...
+
+1106
+01:11:04,858 --> 01:11:07,291
+...y no ha vuelto a mirarme
+desde entonces.
+
+1107
+01:11:12,429 --> 01:11:13,930
+Ya lo tengo.
+
+1108
+01:11:13,933 --> 01:11:16,100
+¿Por qué será
+que cuando estaba soltera...
+
+1109
+01:11:16,133 --> 01:11:18,369
+...esto me parecía muy aburrido,
+pero ahora que estoy comprometida...
+
+1110
+01:11:18,402 --> 01:11:20,371
+...lo encuentro muy divertido?
+
+1111
+01:11:22,839 --> 01:11:24,475
+Bingo. Cayó.
+
+1112
+01:11:24,508 --> 01:11:26,010
+Alan, preséntanos.
+
+1113
+01:11:26,013 --> 01:11:28,579
+¿Qué? ¿Por qué yo?
+
+1114
+01:11:30,113 --> 01:11:32,116
+Porque no hay nada como
+un amigo comprometido...
+
+1115
+01:11:32,149 --> 01:11:34,051
+...para hacer que una mujer
+quiera hacer algo que luego lamentará...
+
+1116
+01:11:34,084 --> 01:11:36,453
+<i>...con su atractivo amigote.</i>
+
+1117
+01:11:36,486 --> 01:11:38,089
+Vamos.
+
+1118
+01:11:42,492 --> 01:11:45,963
+Media corona a que Alan
+arruinará esto por completo.
+
+1119
+01:11:45,996 --> 01:11:47,231
+No apuesto.
+
+1120
+01:11:47,264 --> 01:11:49,900
+- Alan Turing tiene una teoría.
+- Él tiene muchas.
+
+1121
+01:11:50,033 --> 01:11:51,635
+Cree que las regulaciones...
+
+1122
+01:11:51,668 --> 01:11:55,002
+<i>...contra los hombres y mujeres
+que trabajan juntos son sensatas...</i>
+
+1123
+01:11:55,005 --> 01:11:57,541
+...porque tal proximidad
+llevará necesariamente a un romance.
+
+1124
+01:11:57,544 --> 01:11:58,709
+¿Qué? Yo no-- Yo--
+
+1125
+01:11:58,942 --> 01:11:59,943
+<i>Sin embargo...</i>
+
+1126
+01:11:59,976 --> 01:12:01,045
+...estoy en desacuerdo.
+
+1127
+01:12:01,078 --> 01:12:02,613
+- ¿En serio?
+<i>- Sí.</i>
+
+1128
+01:12:02,646 --> 01:12:05,282
+Creo que si trabajara
+junto a una mujer durante todo el día..
+
+1129
+01:12:05,284 --> 01:12:07,951
+<i>...podría apreciar sus habilidades
+e intelecto...</i>
+
+1130
+01:12:07,984 --> 01:12:10,554
+...sin llevármela a la cama.
+
+1131
+01:12:11,254 --> 01:12:12,523
+Lo siento, ¿nos conocemos?
+
+1132
+01:12:12,556 --> 01:12:15,359
+No recuerdo.
+Pero supongamos que no.
+
+1133
+01:12:15,392 --> 01:12:17,161
+Helen Stewart.
+Hugh Alexander.
+
+1134
+01:12:17,194 --> 01:12:18,329
+¿Y con quién está de acuerdo...
+
+1135
+01:12:18,362 --> 01:12:21,031
+- ...con Alan o conmigo?
+- Con Alan, por supuesto.
+
+1136
+01:12:21,064 --> 01:12:24,232
+Me halagas pero no creo--
+
+1137
+01:12:24,234 --> 01:12:27,570
+<i>- Tonterías.
+- Trabajo junto a un hombre a diario...</i>
+
+1138
+01:12:27,574 --> 01:12:30,240
+...y no pude evitar sentir
+cierta atracción hacia él.
+
+1139
+01:12:30,273 --> 01:12:32,242
+¿Quién es ese hombre?
+Para poder patearle el trasero.
+
+1140
+01:12:32,275 --> 01:12:34,445
+No hay necesidad de preocuparse.
+Se comportó correctamente.
+
+1141
+01:12:34,478 --> 01:12:37,147
+Nunca nos volvimos a ver.
+Es alemán.
+
+1142
+01:12:37,180 --> 01:12:38,784
+Ahora quiero matarlo en serio.
+
+1143
+01:12:40,417 --> 01:12:43,987
+¿Qué quieres decir
+con que trabajas con un alemán?
+
+1144
+01:12:44,020 --> 01:12:45,784
+<i>Cada una de nosotras</i>
+intercepta mensajes...
+
+1145
+01:12:45,789 --> 01:12:47,591
+...de una torre de radio alemana
+específica.
+
+1146
+01:12:47,624 --> 01:12:49,126
+Así que tenemos un colega
+del otro lado...
+
+1147
+01:12:49,159 --> 01:12:50,761
+...que teclea los mensajes.
+
+1148
+01:12:50,794 --> 01:12:52,496
+Cada uno presiona las teclas
+a su manera...
+
+1149
+01:12:52,529 --> 01:12:54,732
+...así que llegas a conocer
+el ritmo de tu homólogo.
+
+1150
+01:12:54,765 --> 01:12:56,433
+Es extrañamente íntimo.
+
+1151
+01:12:56,466 --> 01:12:58,769
+<i>Siento como si lo conociera tan bien.</i>
+
+1152
+01:12:58,802 --> 01:12:59,900
+<i>Es una pena que tenga novia...</i>
+
+1153
+01:12:59,903 --> 01:13:02,406
+<i>...pero es por eso que no estoy
+de acuerdo con usted, Sr. Alexander.</i>
+
+1154
+01:13:02,439 --> 01:13:04,842
+Porque estoy enamorada de, podría
+decirse un compañero de trabajo...
+
+1155
+01:13:04,875 --> 01:13:06,276
+...y ni siquiera nos hemos conocido.
+
+1156
+01:13:06,309 --> 01:13:08,112
+Permítame invitarla con una cerveza...
+
+1157
+01:13:08,145 --> 01:13:10,013
+...y le diré por qué está equivocada.
+
+1158
+01:13:10,046 --> 01:13:11,648
+Vamos.
+
+1159
+01:13:11,681 --> 01:13:13,283
+<i>Excelente.</i>
+
+1160
+01:13:15,652 --> 01:13:17,388
+Gracias.
+
+1161
+01:13:17,421 --> 01:13:21,592
+<i>Cervezas. ¿Tiene licor de endrinas?</i>
+
+1162
+01:13:23,961 --> 01:13:26,830
+En caso de que te lo preguntes,
+eso sería un coqueteo.
+
+1163
+01:13:26,863 --> 01:13:28,265
+Helen...
+
+1164
+01:13:28,298 --> 01:13:29,600
+No hay cigarrillos.
+
+1165
+01:13:29,633 --> 01:13:30,633
+Alan...
+
+1166
+01:13:30,637 --> 01:13:31,902
+¿Sí, Alan?
+
+1167
+01:13:31,935 --> 01:13:33,337
+¿Por qué crees...
+
+1168
+01:13:33,370 --> 01:13:35,806
+- ...que tu homólogo alemán tiene novia?
+<i>- No es más que...</i>
+
+1169
+01:13:35,839 --> 01:13:39,310
+- ...una broma estúpida; olvídalo.
+- No, no, no, no. Dime.
+
+1170
+01:13:40,143 --> 01:13:42,713
+Cada uno de sus mensajes
+comienza con las mismas cinco letras:
+
+1171
+01:13:42,746 --> 01:13:44,681
+C- I-L-L-Y.
+
+1172
+01:13:44,814 --> 01:13:46,550
+<i>Así que sospecho que Cilly
+debe ser el nombre...</i>
+
+1173
+01:13:46,583 --> 01:13:47,985
+- ...de su <i>amore.</i>
+- Pero eso es imposible.
+
+1174
+01:13:47,988 --> 01:13:50,721
+A los alemanes los instruyen
+para que usen cinco letras aleatorias...
+
+1175
+01:13:50,754 --> 01:13:52,189
+...al principio de cada mensaje.
+
+1176
+01:13:52,222 --> 01:13:53,854
+<i>Bien, pero este tipo no lo hace.</i>
+
+1177
+01:13:53,856 --> 01:13:56,693
+El amor hará que un hombre
+haga cosas extrañas, supongo.
+
+1178
+01:13:56,726 --> 01:14:00,497
+En este caso, el amor acaba de hacerle
+perder a Alemania la maldita guerra.
+
+1179
+01:14:01,965 --> 01:14:03,267
+Vamos, Peter.
+
+1180
+01:14:04,734 --> 01:14:06,337
+Lo siento.
+
+1181
+01:14:08,404 --> 01:14:11,408
+<i>¡Alan!</i> ¡Alan!
+
+1182
+01:14:11,441 --> 01:14:13,878
+- ¡Momento, momento, momento, momento!
+- ¡Oiga, oiga, oiga! ¡Deténgase!
+
+1183
+01:14:13,879 --> 01:14:14,879
+<i>¡Alan!</i>
+
+1184
+01:14:14,882 --> 01:14:16,148
+Sólo quiero--
+
+1185
+01:14:19,850 --> 01:14:21,718
+Hugh Alexander.
+John Cairncross.
+
+1186
+01:14:21,751 --> 01:14:23,086
+Peter Hilton.
+
+1187
+01:14:23,119 --> 01:14:27,158
+¿Alan? ¿Qué pasa?
+
+1188
+01:14:29,292 --> 01:14:30,461
+¿Qué...
+
+1189
+01:14:30,494 --> 01:14:33,197
+...ocurriría si Christopher...
+
+1190
+01:14:33,230 --> 01:14:36,397
+...no tuviera que buscar
+en "todas" las configuraciones?
+
+1191
+01:14:36,400 --> 01:14:38,702
+<i>¿Y si solo tuviera que buscar...</i>
+
+1192
+01:14:38,704 --> 01:14:41,605
+...en aquellas que arman palabras
+que sabemos que estarán...
+
+1193
+01:14:41,608 --> 01:14:42,941
+- ...en el mensaje?
+- Palabras repetidas...
+
+1194
+01:14:42,944 --> 01:14:45,042
+- ...palabras predecibles.
+<i>- Exacto.</i>
+
+1195
+01:14:47,844 --> 01:14:49,279
+<i>Miren, miren, como esta.</i>
+
+1196
+01:14:49,312 --> 01:14:51,081
+"0600 horas.
+El día está despejado.
+
+1197
+01:14:51,114 --> 01:14:53,116
+Lluvia por la noche.
+<i>Heil, Hitler</i>".
+
+1198
+01:14:54,985 --> 01:14:56,920
+Sí, eso es.
+
+1199
+01:14:56,953 --> 01:14:58,355
+Exacto.
+
+1200
+01:14:58,388 --> 01:15:01,991
+Envían un informe meteorológico
+todos los días a las 6:00.
+
+1201
+01:15:02,024 --> 01:15:04,728
+Esas son las tres palabras
+que sabemos que estarán...
+
+1202
+01:15:04,761 --> 01:15:07,631
+...en los mensajes de las 6:00:
+"tiempo", obviamente...
+
+1203
+01:15:07,664 --> 01:15:10,000
+- ...y--
+<i>- Heil, Hitler.</i>
+
+1204
+01:15:10,033 --> 01:15:11,768
+<i>¡Heil, Hitler!</i>
+
+1205
+01:15:12,601 --> 01:15:14,705
+Este es el mensaje de las 6:00
+de esta mañana.
+
+1206
+01:15:21,444 --> 01:15:22,479
+¡Hugh!
+
+1207
+01:15:22,512 --> 01:15:24,381
+Las ruedas de las letras
+de la derecha ponlas en--
+
+1208
+01:15:24,414 --> 01:15:25,916
+¡Lo sé, lo sé!
+¡"Tiempo" y "Hitler"!
+
+1209
+01:15:25,949 --> 01:15:28,619
+Peter, John, prueben el voltaje
+con esas letras...
+
+1210
+01:15:28,652 --> 01:15:30,988
+- ...con los codificadores traseros.
+- ¿Vamos a usar los bucles?
+
+1211
+01:15:31,021 --> 01:15:33,790
+Sí. Joan, ¿cuál fue el último
+mensaje de las 6:00?
+
+1212
+01:15:33,823 --> 01:15:35,058
+- L...
+- L...
+
+1213
+01:15:36,761 --> 01:15:38,550
+- H...
+- H...
+
+1214
+01:15:38,696 --> 01:15:40,898
+<i>- W...
+- W...</i>
+
+1215
+01:15:40,931 --> 01:15:42,699
+- A...
+- A...
+
+1216
+01:15:42,732 --> 01:15:44,502
+<i>- Q.
+- Q.</i>
+
+1217
+01:15:46,836 --> 01:15:47,838
+Hecho.
+
+1218
+01:16:24,908 --> 01:16:26,377
+Dios mío.
+
+1219
+01:16:33,049 --> 01:16:34,751
+¿Qué ha pasado?
+
+1220
+01:16:36,052 --> 01:16:38,288
+- ¿Ha funcionado?
+- ¿Alan?
+
+1221
+01:16:38,321 --> 01:16:40,591
+¡Alan! ¡Alan!
+
+1222
+01:16:43,492 --> 01:16:46,364
+Necesito un nuevo mensaje.
+El último interceptado.
+
+1223
+01:16:50,367 --> 01:16:51,670
+Gracias.
+
+1224
+01:16:56,172 --> 01:16:58,075
+O... T...
+
+1225
+01:16:58,108 --> 01:16:59,343
+- ¿Preparado?
+- Sí.
+
+1226
+01:16:59,344 --> 01:17:00,344
+- M...
+<i>- M...</i>
+
+1227
+01:17:00,345 --> 01:17:01,345
+- Y...
+<i>- Y...</i>
+
+1228
+01:17:01,378 --> 01:17:04,047
+- M... <i>S...</i>
+- <i>M..</i>. S...
+
+1229
+01:17:04,080 --> 01:17:05,916
+- <i>A... I...</i>
+- A... I...
+
+1230
+01:17:05,917 --> 01:17:08,218
+<i>- C... T...
+- C... T...</i>
+
+1231
+01:17:08,219 --> 01:17:10,287
+<i>- R... I...
+- R... I...</i>
+
+1232
+01:17:10,320 --> 01:17:12,322
+<i>- S... O...
+- S... O...</i>
+
+1233
+01:17:12,355 --> 01:17:13,423
+<i>- A...
+- A...</i>
+
+1234
+01:17:13,456 --> 01:17:17,696
+<i>- Y...</i> R... I.
+<i>- Y... R... I.</i>
+
+1235
+01:17:23,032 --> 01:17:24,534
+"KMS Jaguar is auf punkt".
+
+1236
+01:17:24,567 --> 01:17:27,371
+"El KMS se dirige a 53 grados,
+24 minutos norte...
+
+1237
+01:17:27,404 --> 01:17:31,908
+...y "auf punkt one",
+"a un grado oeste".
+
+1238
+01:17:32,641 --> 01:17:34,945
+<i>Heil, Hitler.</i>
+
+1239
+01:17:37,714 --> 01:17:41,451
+Resulta que son las únicas palabras
+en alemán que hay que saber...
+
+1240
+01:17:41,484 --> 01:17:43,687
+...para descifrar Enigma.
+
+1241
+01:17:50,760 --> 01:17:52,430
+¡Sí!
+
+1242
+01:18:45,081 --> 01:18:46,783
+<i>- M...
+- M...</i>
+
+1243
+01:18:47,518 --> 01:18:50,020
+<i>- A... Y...
+- A... Y...</i>
+
+1244
+01:18:50,053 --> 01:18:52,789
+<i>- I... T...
+- I... T...</i>
+
+1245
+01:18:52,822 --> 01:18:54,291
+<i>- R...
+- R...</i>
+
+1246
+01:18:54,324 --> 01:18:55,992
+- O...
+- O... T...
+
+1247
+01:18:56,025 --> 01:18:58,361
+<i>- T... A...
+- A...</i>
+
+1248
+01:18:58,394 --> 01:19:02,966
+<i>- H...</i> Q...
+- H... <i>Q...</i>
+
+1249
+01:19:05,299 --> 01:19:06,436
+<i>- U...
+- U...</i>
+
+1250
+01:19:07,569 --> 01:19:10,474
+- R.
+- R.
+
+1251
+01:19:12,375 --> 01:19:14,411
+Dios mío, lo has conseguido.
+
+1252
+01:19:14,444 --> 01:19:18,782
+Acabas de vencer al nazismo
+con un crucigrama.
+
+1253
+01:19:18,815 --> 01:19:20,184
+Hay cinco personas
+en el mundo que conocen...
+
+1254
+01:19:20,217 --> 01:19:22,119
+...la posición de cada buque
+en el Atlántico.
+
+1255
+01:19:22,652 --> 01:19:25,455
+- Todas están en esta habitación.
+- Dios mío.
+
+1256
+01:19:25,488 --> 01:19:27,390
+No creo que ni siquiera Él
+tenga el poder...
+
+1257
+01:19:27,393 --> 01:19:28,393
+- ...para lo que estamos haciendo.
+<i>- No.</i>
+
+1258
+01:19:28,396 --> 01:19:31,762
+Van a atacar un convoy
+de pasajeros británico.
+
+1259
+01:19:31,795 --> 01:19:32,863
+Justo ahí.
+
+1260
+01:19:32,896 --> 01:19:34,998
+Dios, tienes razón.
+Todos esos submarinos están...
+
+1261
+01:19:35,031 --> 01:19:37,367
+- ...a 20, 30 minutos.
+<i>- Civiles,</i> miles.
+
+1262
+01:19:37,643 --> 01:19:40,103
+- Podemos salvarlos.
+<i>- Llamaré a la oficina de Denniston...</i>
+
+1263
+01:19:40,106 --> 01:19:42,839
+- ...para que alerte al Almirantazgo.
+- ¿Crees que habrá tiempo suficiente?
+
+1264
+01:19:42,872 --> 01:19:44,041
+Debería haberlo,
+si conseguimos avisarle.
+
+1265
+01:19:44,042 --> 01:19:45,742
+Con la oficina del comandante Denniston,
+por favor.
+
+1266
+01:19:45,744 --> 01:19:47,045
+- ¡No!
+- Es urgente.
+
+1267
+01:19:47,046 --> 01:19:48,046
+¡No!
+
+1268
+01:19:48,049 --> 01:19:50,847
+- ¿Qué demonios haces?
+- ¡No puedes llamar a Denniston!
+
+1269
+01:19:50,880 --> 01:19:52,949
+No puedes contarle lo del ataque.
+
+1270
+01:19:52,982 --> 01:19:54,784
+- ¿De qué estás hablando?
+- Habrá apoyo aéreo...
+
+1271
+01:19:54,851 --> 01:19:56,320
+...sobre ese convoy
+en 10 minutos.
+
+1272
+01:19:56,353 --> 01:19:58,494
+Deja que los submarinos
+hundan el convoy.
+
+1273
+01:19:58,495 --> 01:20:00,004
+Ha sido un día ajetreado.
+Quizás estés sufriendo--
+
+1274
+01:20:00,256 --> 01:20:03,027
+- ¡No tenemos tiempo!
+- ¡No!
+
+1275
+01:20:03,760 --> 01:20:05,529
+<i>¡Hugh! Hugh!
+¡Ya basta!</i>
+
+1276
+01:20:05,562 --> 01:20:07,064
+- ¡Ya basta!
+- ¡Déjalo, Hugh!
+
+1277
+01:20:07,097 --> 01:20:08,498
+John, el ataque es inminente.
+
+1278
+01:20:10,066 --> 01:20:11,935
+No, estoy bien, estoy bien.
+
+1279
+01:20:12,268 --> 01:20:14,404
+<i>Estoy bien.</i>
+
+1280
+01:20:14,937 --> 01:20:18,408
+¿Sabes por qué a la gente
+le gusta la violencia, Hugh?
+
+1281
+01:20:18,441 --> 01:20:21,077
+Porque los hace sentirse bien.
+
+1282
+01:20:21,910 --> 01:20:24,848
+<i>A veces no podemos hacer
+lo que nos hace sentir bien.</i>
+
+1283
+01:20:24,881 --> 01:20:28,618
+- Debemos hacer lo que es lógico.
+- ¿Y qué es lo lógico?
+
+1284
+01:20:28,651 --> 01:20:32,689
+Es más difícil mentirle a alguien
+cuando espera que le mientas.
+
+1285
+01:20:32,722 --> 01:20:35,225
+- Dios.
+- ¿Qué?
+
+1286
+01:20:35,258 --> 01:20:38,495
+Si alguien espera una mentira,
+simplemente no puedes mentirle.
+
+1287
+01:20:40,129 --> 01:20:41,832
+Maldita sea.
+Alan tiene razón.
+
+1288
+01:20:42,465 --> 01:20:43,767
+¿Cómo?
+
+1289
+01:20:43,800 --> 01:20:48,171
+<i>¿Qué pensarían los alemanes
+si destruimos sus submarinos?</i>
+
+1290
+01:20:48,204 --> 01:20:49,940
+¡Nada! ¡Estarán muertos!
+
+1291
+01:20:49,973 --> 01:20:51,941
+No...
+
+1292
+01:20:51,944 --> 01:20:55,077
+- No, no puedes tener razón.
+- <i>Si nuestro</i> convoy...
+
+1293
+01:20:55,084 --> 01:20:57,780
+...de repente cambia de rumbo...
+
+1294
+01:20:57,813 --> 01:20:59,582
+...y un escuadrón
+de bombarderos aéreos...
+
+1295
+01:20:59,585 --> 01:21:04,086
+<i>...desciende milagrosamente a
+las coordenadas de los submarinos...</i>
+
+1296
+01:21:04,089 --> 01:21:07,991
+...¿qué pensarán los alemanes?
+
+1297
+01:21:09,057 --> 01:21:12,829
+Los alemanes sabrán
+que hemos descifrado Enigma.
+
+1298
+01:21:12,862 --> 01:21:16,466
+<i>Inhabilitarán la comunicación
+por radio para el mediodía...</i>
+
+1299
+01:21:16,474 --> 01:21:18,935
+...y habrán cambiado el diseño
+de Enigma para el fin de semana.
+
+1300
+01:21:18,968 --> 01:21:20,938
+Sí.
+
+1301
+01:21:21,571 --> 01:21:24,006
+Dos años de trabajo.
+
+1302
+01:21:24,039 --> 01:21:28,444
+Todo lo que hemos hecho aquí
+sería en vano.
+
+1303
+01:21:28,477 --> 01:21:31,380
+<i>Hay 500 civiles a bordo de ese convoy.</i>
+
+1304
+01:21:31,413 --> 01:21:35,184
+<i>Mujeres,</i> niños...
+
+1305
+01:21:35,189 --> 01:21:38,654
+- Los dejaremos morir.
+<i>- Nuestro trabajo...</i>
+
+1306
+01:21:38,687 --> 01:21:40,602
+...no es salvar
+un convoy de pasajeros...
+
+1307
+01:21:40,603 --> 01:21:44,628
+<i>- ...sino ganar la guerra.</i>
+- Nuestro trabajo era descifrar Enigma.
+
+1308
+01:21:44,631 --> 01:21:47,163
+Y lo hemos hecho.
+
+1309
+01:21:47,196 --> 01:21:49,733
+Ahora viene lo más difícil.
+
+1310
+01:21:50,733 --> 01:21:53,503
+- Mantenerlo en secreto.
+<i>- Carlisle.</i>
+
+1311
+01:21:53,736 --> 01:21:55,372
+¿Qué?
+
+1312
+01:21:55,384 --> 01:21:58,307
+El convoy que está a punto de--
+
+1313
+01:21:58,340 --> 01:22:01,741
+El HMS Carlisle
+es uno de los buques.
+
+1314
+01:22:02,745 --> 01:22:05,148
+No podemos actuar en base a
+toda la información que descifremos.
+
+1315
+01:22:05,281 --> 01:22:07,617
+Bien, no lo haremos.
+
+1316
+01:22:07,650 --> 01:22:09,218
+Solo con esta.
+
+1317
+01:22:09,651 --> 01:22:12,188
+Peter, ¿qué es lo que te pasa?
+
+1318
+01:22:12,521 --> 01:22:14,891
+Mi hermano...
+
+1319
+01:22:14,924 --> 01:22:17,527
+...va en el Carlisle.
+
+1320
+01:22:18,961 --> 01:22:21,798
+Es alférez de artillería.
+
+1321
+01:22:26,736 --> 01:22:29,572
+Lo siento mucho.
+
+1322
+01:22:31,407 --> 01:22:34,277
+¿Quién demonios creen que son?
+
+1323
+01:22:34,310 --> 01:22:36,612
+Es mi hermano.
+
+1324
+01:22:38,781 --> 01:22:40,483
+Es mi hermano mayor.
+Y tienen unos minutos...
+
+1325
+01:22:40,516 --> 01:22:44,187
+- ...para impedir su muerte.
+- No podemos.
+
+1326
+01:22:46,188 --> 01:22:48,591
+<i>Tiene razón.</i>
+
+1327
+01:22:48,624 --> 01:22:50,360
+Alan.
+
+1328
+01:22:51,193 --> 01:22:52,797
+Joan.
+
+1329
+01:22:54,630 --> 01:22:57,734
+Hugh, John...
+
+1330
+01:22:58,267 --> 01:23:00,737
+Por favor, yo--
+
+1331
+01:23:00,770 --> 01:23:04,707
+<i>Los alemanes no sospecharán
+solo porque detengamos un ataque.</i>
+
+1332
+01:23:04,740 --> 01:23:06,743
+Nadie lo sabrá.
+
+1333
+01:23:06,776 --> 01:23:11,281
+<i>Se los suplico, como amigo.</i>
+
+1334
+01:23:11,314 --> 01:23:13,050
+Por favor...
+
+1335
+01:23:15,752 --> 01:23:18,521
+Lo siento mucho.
+
+1336
+01:23:18,554 --> 01:23:22,166
+No son Dios, Alan. No pueden
+decidir quién vive o quién muere.
+
+1337
+01:23:23,092 --> 01:23:25,796
+Sí lo somos.
+
+1338
+01:23:27,630 --> 01:23:31,669
+- ¿Por qué?
+- Porque nadie más puede.
+
+1339
+01:24:20,015 --> 01:24:22,251
+¿Por qué me cuenta esto?
+
+1340
+01:24:22,284 --> 01:24:25,459
+Necesitamos su ayuda
+para mantenerlo en secreto...
+
+1341
+01:24:25,464 --> 01:24:28,643
+...del Almirantazgo,
+el ejército, la Real Fuerza Aérea.
+
+1342
+01:24:29,892 --> 01:24:33,754
+Nadie puede saber
+que hemos descifrado Enigma.
+
+1343
+01:24:33,762 --> 01:24:35,431
+Ni siquiera Denniston.
+
+1344
+01:24:35,464 --> 01:24:37,716
+Quién está a punto
+de hacer que lo despidan.
+
+1345
+01:24:38,117 --> 01:24:39,747
+Usted puede hacerse cargo de eso.
+
+1346
+01:24:40,035 --> 01:24:43,072
+Mientras, desarrollaremos un sistema
+que le ayude a determinar...
+
+1347
+01:24:43,105 --> 01:24:45,307
+...cuánta información utilizar...
+
+1348
+01:24:45,311 --> 01:24:48,777
+...qué ataques detener,
+cuáles dejar pasar.
+
+1349
+01:24:48,784 --> 01:24:50,613
+<i>Análisis estadístico.</i>
+
+1350
+01:24:50,646 --> 01:24:55,418
+El menor número de intervenciones
+que nos haga ganar la guerra...
+
+1351
+01:24:55,451 --> 01:24:57,987
+...pero el máximo que podamos
+llevar a cabo...
+
+1352
+01:24:58,020 --> 01:25:00,423
+...antes de que sospechen los alemanes.
+
+1353
+01:25:00,456 --> 01:25:05,060
+¿Y van a confiarlo todo
+a la estadística?
+
+1354
+01:25:05,074 --> 01:25:06,596
+- ¿A las matemáticas?
+<i>- Correcto.</i>
+
+1355
+01:25:06,629 --> 01:25:10,866
+Luego el MI6 ideará las mentiras
+que diremos a todo el mundo.
+
+1356
+01:25:10,874 --> 01:25:13,736
+Necesitará una fuente alternativa
+creíble...
+
+1357
+01:25:13,739 --> 01:25:17,606
+- ...para la información que emplee.
+<i>- Una historia falsa</i> que explique...
+
+1358
+01:25:17,609 --> 01:25:20,374
+...cómo conseguimos la información
+y que no tenga que ver con la Enigma.
+
+1359
+01:25:20,376 --> 01:25:24,013
+Luego podrá filtrar
+todas esas historias a los alemanes.
+
+1360
+01:25:24,046 --> 01:25:26,349
+Y a nuestro propio ejército.
+
+1361
+01:25:31,453 --> 01:25:33,784
+Mantener una conspiración de mentiras...
+
+1362
+01:25:33,789 --> 01:25:36,693
+...en los niveles más altos
+del gobierno.
+
+1363
+01:25:43,999 --> 01:25:46,003
+Esa es mi especialidad.
+
+1364
+01:25:49,705 --> 01:25:52,808
+Alan, rara vez
+tengo ocasión de decir esto...
+
+1365
+01:25:52,841 --> 01:25:57,013
+...pero es exactamente el hombre
+que siempre esperé que fuera.
+
+1366
+01:26:10,226 --> 01:26:13,696
+<i>Su nombre en clave fue "Ultra".</i>
+
+1367
+01:26:13,729 --> 01:26:16,830
+<i>Se convirtió en la mayor reserva de
+información de inteligencia militar...</i>
+
+1368
+01:26:16,832 --> 01:26:20,303
+<i>...de la historia de la humanidad.</i>
+
+1369
+01:26:26,809 --> 01:26:31,113
+<i>Era como tener interceptado
+el intercomunicador de Hitler.</i>
+
+1370
+01:26:31,146 --> 01:26:33,382
+I- E-O...
+
+1371
+01:26:34,717 --> 01:26:37,320
+<i>La confidencialidad se convirtió
+en la principal preocupación...</i>
+
+1372
+01:26:37,353 --> 01:26:41,391
+<i>...y por alguna razón,
+confiaban en mí.</i>
+
+1373
+01:26:42,124 --> 01:26:47,230
+Peter, ¿tienes el mensaje
+descifrado de las 6:30--
+
+1374
+01:27:26,434 --> 01:27:29,771
+<i>Es un cifrado de Beale. Encriptado
+con una frase de un libro o un poema o--</i>
+
+1375
+01:27:29,774 --> 01:27:34,176
+<i>"Pide y se te concederá;
+busca y lo hallarás". Mateo 7:7.</i>
+
+1376
+01:27:34,179 --> 01:27:35,478
+<i>Esa era la clave.</i>
+
+1377
+01:27:35,486 --> 01:27:38,582
+Con el tiempo, Peter lo entenderá.
+
+1378
+01:27:46,789 --> 01:27:48,758
+¡Jack!
+
+1379
+01:27:48,791 --> 01:27:52,896
+¿Podrías dejarme a solas con Alan
+un momento, por favor?
+
+1380
+01:28:02,605 --> 01:28:06,275
+<i>Los soviéticos y nosotros</i>
+estamos en el mismo bando.
+
+1381
+01:28:06,308 --> 01:28:09,345
+Lo que estoy haciendo
+ayudará a Gran Bretaña.
+
+1382
+01:28:09,378 --> 01:28:14,051
+- Debo decírselo a Denniston.
+- No lo harás.
+
+1383
+01:28:15,184 --> 01:28:17,820
+Porque si le cuentas mi secreto...
+
+1384
+01:28:17,853 --> 01:28:20,390
+...le contaré el tuyo.
+
+1385
+01:28:21,890 --> 01:28:25,761
+¿Sabes lo que le hacen
+a los homosexuales?
+
+1386
+01:28:25,794 --> 01:28:28,965
+Nunca podrás volver a trabajar,
+nunca podrás volver a enseñar.
+
+1387
+01:28:28,968 --> 01:28:31,497
+Tu preciosa máquina...
+
+1388
+01:28:31,500 --> 01:28:34,737
+Dudo que vuelvas a ver a tu Christopher.
+
+1389
+01:28:49,985 --> 01:28:54,323
+<i>Hola. ¿Puedo hablar con</i> Stewart Menzies,
+por favor? Es urgente.
+
+1390
+01:28:54,356 --> 01:28:56,926
+<i>Un momento, por favor.</i>
+
+1391
+01:28:59,595 --> 01:29:01,698
+<i>¿Diga? Menzies.</i>
+
+1392
+01:29:04,233 --> 01:29:07,369
+<i>Un consejo sobre guardar secretos.</i>
+
+1393
+01:29:09,838 --> 01:29:13,843
+<i>En principio,
+es mucho más fácil si no los sabes.</i>
+
+1394
+01:29:14,476 --> 01:29:17,948
+<i>Me abrían las cartas,
+me interceptaban el teléfono.</i>
+
+1395
+01:29:18,948 --> 01:29:22,051
+<i>Vigilaban mis nerviosos paseos.</i>
+
+1396
+01:29:22,384 --> 01:29:24,887
+<i>Yo...</i>
+
+1397
+01:29:24,920 --> 01:29:26,989
+<i>...nunca lo descubrí.</i>
+
+1398
+01:29:27,422 --> 01:29:29,325
+<i>¿Joan?</i>
+
+1399
+01:29:33,128 --> 01:29:35,666
+¿Joan? ¿Qué--
+
+1400
+01:29:39,368 --> 01:29:44,006
+- ¿Dónde está Joan?
+- En una prisión militar.
+
+1401
+01:29:45,774 --> 01:29:47,674
+¿Qué ha hecho?
+
+1402
+01:29:47,676 --> 01:29:50,479
+Mensajes Enigma interceptados.
+He encontrado bastantes...
+
+1403
+01:29:50,482 --> 01:29:54,707
+<i>- ...en la mesita de noche.</i>
+- No. Se los di hace un año...
+
+1404
+01:29:54,712 --> 01:29:57,539
+...cuando trataba de averiguar
+el vínculo entre--
+
+1405
+01:29:57,540 --> 01:29:58,540
+<i>Seguro que sí.</i>
+
+1406
+01:29:58,544 --> 01:30:00,823
+Denniston ha estado buscando
+al espía soviético.
+
+1407
+01:30:00,826 --> 01:30:03,989
+Ha estado buscando en la barraca 8.
+
+1408
+01:30:03,993 --> 01:30:06,195
+Sé quién es el espía.
+
+1409
+01:30:07,029 --> 01:30:10,066
+<i>No es Joan. Es...</i>
+
+1410
+01:30:10,599 --> 01:30:12,802
+...Cairncross.
+
+1411
+01:30:12,835 --> 01:30:17,139
+Encontré el cifrado de Beale,
+la Biblia.
+
+1412
+01:30:17,172 --> 01:30:21,176
+Dios, ojalá el espía hubiera sido usted.
+
+1413
+01:30:21,184 --> 01:30:23,979
+Lo habría hecho mejor que él.
+
+1414
+01:30:24,712 --> 01:30:28,617
+- ¿Usted sabía que era él?
+- Por supuesto que lo sabía.
+
+1415
+01:30:28,650 --> 01:30:31,553
+Lo sabía incluso desde antes
+de que viniera a Bletchley.
+
+1416
+01:30:31,556 --> 01:30:33,822
+¿Por qué cree que lo puse aquí?
+
+1417
+01:30:33,855 --> 01:30:37,955
+<i>- Pero tenemos una máquina Enigma.
+- Sí, la inteligencia polaca...</i>
+
+1418
+01:30:38,060 --> 01:30:43,160
+<i>¿Metió</i> a un espía soviético
+en Bletchley Park?
+
+1419
+01:30:43,164 --> 01:30:47,536
+Es muy útil poder infiltrar
+lo que queramos a Stalin.
+
+1420
+01:30:48,369 --> 01:30:50,802
+<i>Churchill está demasiado paranoico.</i>
+
+1421
+01:30:50,805 --> 01:30:54,377
+<i>No compartirá ni la más mínima
+información con los soviéticos.</i>
+
+1422
+01:30:54,910 --> 01:30:57,780
+<i>Ni siquiera la información
+que los ayudaría contra los alemanes.</i>
+
+1423
+01:30:57,813 --> 01:30:59,115
+Hay...
+
+1424
+01:30:59,648 --> 01:31:01,351
+...tanto ocultamiento.
+
+1425
+01:31:02,251 --> 01:31:05,354
+<i>Cairncross no tiene ni idea
+de que nosotros lo sabemos, claro.</i>
+
+1426
+01:31:05,387 --> 01:31:07,791
+<i>Él no es precisamente
+de los más brillantes.</i>
+
+1427
+01:31:09,524 --> 01:31:10,893
+Por lo cual preciso tu ayuda.
+
+1428
+01:31:11,626 --> 01:31:13,329
+Quiero saber qué dejar que John sepa...
+
+1429
+01:31:13,362 --> 01:31:14,596
+...qué pasarles a los soviéticos...
+
+1430
+01:31:14,629 --> 01:31:16,165
+<i>...como asimismo a los británicos.</i>
+
+1431
+01:31:17,498 --> 01:31:20,035
+Yo... no soy un espía.
+
+1432
+01:31:20,968 --> 01:31:23,106
+Solo soy un matemático.
+
+1433
+01:31:23,873 --> 01:31:26,176
+Sé mucho sobre espías, Alan.
+
+1434
+01:31:27,209 --> 01:31:30,113
+Tú has conseguido más secretos
+que el mejor de ellos.
+
+1435
+01:31:35,216 --> 01:31:38,687
+Debes prometerme que liberarás a Joan.
+
+1436
+01:31:38,820 --> 01:31:40,689
+Sí, Joan está en el mercado.
+
+1437
+01:31:40,722 --> 01:31:43,659
+Regresará dentro de una hora.
+Mentí.
+
+1438
+01:31:44,493 --> 01:31:46,696
+<i>Será mejor que me quede con esto.</i>
+
+1439
+01:31:47,129 --> 01:31:48,897
+Si alguien averigua sobre ellos...
+
+1440
+01:31:48,930 --> 01:31:51,134
+...la cárcel
+será el menor de tus problemas.
+
+1441
+01:31:54,036 --> 01:31:55,504
+Alan...
+
+1442
+01:31:55,937 --> 01:31:59,309
+...pasaremos una maravillosa guerra
+juntos.
+
+1443
+01:32:18,226 --> 01:32:20,295
+<i>Preciso que te vayas de Bletchley.</i>
+
+1444
+01:32:20,328 --> 01:32:23,165
+<i>- ¿Cómo?
+- Es por Menzies. No confío en él.</i>
+
+1445
+01:32:23,198 --> 01:32:26,735
+<i>- Acá no es seguro.
+- ¿Te parece que es más seguro...</i>
+
+1446
+01:32:26,768 --> 01:32:28,170
+<i>- ...en alguna otra parte?
+- Debes marcharte.</i>
+
+1447
+01:32:28,203 --> 01:32:29,638
+Debes mantenerte bien lejos de mí.
+
+1448
+01:32:29,671 --> 01:32:31,141
+Alan, ¿qué ocurre?
+
+1449
+01:32:35,110 --> 01:32:37,146
+Ya no podemos seguir comprometidos.
+
+1450
+01:32:37,179 --> 01:32:39,515
+Tus padres
+tienen que llevarte de vuelta...
+
+1451
+01:32:39,548 --> 01:32:41,618
+...y encontrarte un esposo
+en otra parte.
+
+1452
+01:32:43,551 --> 01:32:44,987
+¿Cuál es tu problema?
+
+1453
+01:32:46,621 --> 01:32:49,091
+Tengo algo... que contarte.
+
+1454
+01:32:49,724 --> 01:32:50,928
+Yo soy--
+
+1455
+01:32:54,262 --> 01:32:56,166
+Soy homosexual.
+
+1456
+01:32:58,700 --> 01:33:00,169
+Está bien.
+
+1457
+01:33:00,602 --> 01:33:02,705
+No, no.
+Hombres, Joan...
+
+1458
+01:33:03,338 --> 01:33:04,907
+...no mujeres.
+
+1459
+01:33:04,940 --> 01:33:07,576
+- ¿Y con eso?
+- Bueno...
+
+1460
+01:33:07,609 --> 01:33:08,744
+Acabo de decírtelo.
+
+1461
+01:33:08,777 --> 01:33:09,947
+¿Y qué?
+
+1462
+01:33:12,981 --> 01:33:15,384
+Tenía mis sospechas, siempre las tuve.
+
+1463
+01:33:16,117 --> 01:33:17,820
+Pero nosotros no somos como los demás.
+
+1464
+01:33:17,853 --> 01:33:19,955
+Nos queremos el uno al otro,
+de nuestra propia forma...
+
+1465
+01:33:19,988 --> 01:33:22,424
+...y podemos tener la vida juntos
+que nosotros deseemos.
+
+1466
+01:33:22,457 --> 01:33:25,160
+Tú no serás el esposo perfecto.
+
+1467
+01:33:25,193 --> 01:33:26,795
+Bueno, ya te lo digo...
+
+1468
+01:33:26,828 --> 01:33:28,964
+...yo no tengo la intención de ser
+la esposa perfecta.
+
+1469
+01:33:29,197 --> 01:33:31,900
+No estaré...
+cocinándote cordero todo el día...
+
+1470
+01:33:31,933 --> 01:33:34,269
+...mientras vuelves a casa
+desde la oficina.
+
+1471
+01:33:34,302 --> 01:33:35,571
+<i>Trabajaré.</i>
+
+1472
+01:33:36,204 --> 01:33:37,440
+<i>Tú trabajarás.</i>
+
+1473
+01:33:39,341 --> 01:33:41,644
+<i>Y tendremos la compañía del otro.</i>
+
+1474
+01:33:42,177 --> 01:33:44,279
+Tendremos la mente del otro.
+
+1475
+01:33:44,312 --> 01:33:47,150
+Ese parece ser un matrimonio mejor
+que el de la mayoría.
+
+1476
+01:33:50,018 --> 01:33:51,822
+Porque tú me importas.
+
+1477
+01:33:53,355 --> 01:33:54,959
+<i>Y yo te importo a ti.</i>
+
+1478
+01:33:56,992 --> 01:33:58,727
+Y nos comprenderemos entre nosotros
+más...
+
+1479
+01:33:58,760 --> 01:34:01,431
+...de lo que jamás lo hizo nadie.
+
+1480
+01:34:02,931 --> 01:34:04,134
+A mí no...
+
+1481
+01:34:07,735 --> 01:34:10,006
+- ¿Qué?
+- ...me importas tú.
+
+1482
+01:34:10,539 --> 01:34:12,007
+Nunca me importaste.
+
+1483
+01:34:12,140 --> 01:34:14,677
+Tan solo te necesitaba
+para descifrar a Enigma.
+
+1484
+01:34:15,210 --> 01:34:18,248
+Ahora ya lo he hecho,
+así que puedes irte.
+
+1485
+01:34:23,652 --> 01:34:25,488
+No voy a ir a ninguna parte.
+
+1486
+01:34:26,821 --> 01:34:28,757
+He pasado gran parte de mi vida
+únicamente...
+
+1487
+01:34:28,790 --> 01:34:30,826
+...preocupándome
+por lo que tú pensabas sobre mí...
+
+1488
+01:34:30,859 --> 01:34:32,327
+...o por lo que mis padres
+piensan sobre mí...
+
+1489
+01:34:32,360 --> 01:34:34,763
+...o por los chicos de la barraca 8
+o las chicas de la barraca 3.
+
+1490
+01:34:34,796 --> 01:34:36,565
+¿Y sabes qué? Me cansé.
+
+1491
+01:34:37,598 --> 01:34:40,536
+Este es el trabajo más importante
+que haré jamás...
+
+1492
+01:34:40,969 --> 01:34:43,172
+...y nadie va a detenerme.
+
+1493
+01:34:43,605 --> 01:34:45,141
+Y menos que menos, tú.
+
+1494
+01:34:47,609 --> 01:34:49,746
+¿Sabes algo? Ellos tenían razón.
+
+1495
+01:34:50,779 --> 01:34:53,649
+Peter, Hugh, John.
+
+1496
+01:34:56,685 --> 01:34:58,688
+En verdad eres un monstruo.
+
+1497
+01:35:17,037 --> 01:35:22,341
+La guerra siguió adelante
+durante dos solitarios años más...
+
+1498
+01:35:23,844 --> 01:35:26,347
+...y cada día realizábamos...
+
+1499
+01:35:26,480 --> 01:35:28,751
+<i>...nuestros cálculos
+empapados en sangre.</i>
+
+1500
+01:35:29,984 --> 01:35:33,455
+<i>Cada día decidíamos
+quién vivía y quién moría.</i>
+
+1501
+01:35:33,488 --> 01:35:34,790
+<i>Cada día nosotros...</i>
+
+1502
+01:35:35,123 --> 01:35:39,095
+<i>...ayudábamos a los aliados
+a lograr victorias y nadie lo sabía.</i>
+
+1503
+01:35:42,497 --> 01:35:44,067
+<i>Stalingrado.</i>
+
+1504
+01:35:44,700 --> 01:35:46,268
+<i>Las Ardenas.</i>
+
+1505
+01:35:46,801 --> 01:35:48,437
+<i>La invasión de Normandía.</i>
+
+1506
+01:35:48,970 --> 01:35:51,106
+<i>Victorias todas,
+que no habrían sido posibles...</i>
+
+1507
+01:35:51,139 --> 01:35:53,810
+<i>...sin la información
+que nosotros aportábamos.</i>
+
+1508
+01:35:54,943 --> 01:35:56,345
+<i>Y la gente...</i>
+
+1509
+01:35:56,778 --> 01:36:00,050
+<i>...habla sobre la guerra,
+como de una batalla épica entre...</i>
+
+1510
+01:36:00,783 --> 01:36:02,185
+<i>...civilizaciones.</i>
+
+1511
+01:36:03,418 --> 01:36:05,687
+<i>Libertad contra tiranía.</i>
+
+1512
+01:36:05,720 --> 01:36:08,790
+<i>La democracia contra el nazismo.</i>
+
+1513
+01:36:08,823 --> 01:36:12,361
+<i>Millones de soldados desangrándose
+en el campo de batalla.</i>
+
+1514
+01:36:12,394 --> 01:36:16,398
+<i>Flotas de barcos atestando los océanos.</i>
+
+1515
+01:36:16,431 --> 01:36:18,300
+<i>Aviones tirando bombas
+desde el cielo...</i>
+
+1516
+01:36:18,333 --> 01:36:21,303
+<i>...hasta tapar la luz del sol.</i>
+
+1517
+01:36:22,437 --> 01:36:26,475
+<i>Para nosotros, la guerra no era eso.</i>
+
+1518
+01:36:27,609 --> 01:36:29,678
+<i>Para nosotros, fue simplemente...</i>
+
+1519
+01:36:31,046 --> 01:36:33,148
+<i>...seis entusiastas
+de los crucigramas...</i>
+
+1520
+01:36:33,181 --> 01:36:36,385
+<i>...en un pueblito
+al sur de Inglaterra.</i>
+
+1521
+01:36:37,418 --> 01:36:38,820
+<i>Esta es...</i>
+
+1522
+01:36:38,853 --> 01:36:40,756
+<i>...su victoria.</i>
+
+1523
+01:36:40,789 --> 01:36:43,259
+<i>La victoria...</i>
+
+1524
+01:36:43,263 --> 01:36:48,096
+<i>...de la causa por la libertad
+en todas las naciones.</i>
+
+1525
+01:36:52,034 --> 01:36:56,271
+<i>Esta es una hora solemne
+pero gloriosa.</i>
+
+1526
+01:36:56,704 --> 01:36:59,603
+<i>Ojalá que Franklin D. Roosevelt...</i>
+
+1527
+01:36:59,608 --> 01:37:01,843
+<i>...viva para ver este día.</i>
+
+1528
+01:37:01,876 --> 01:37:03,478
+<i>¿Fui Dios?</i>
+
+1529
+01:37:03,511 --> 01:37:08,781
+<i>No. Porque Dios no ganó la guerra...</i>
+
+1530
+01:37:08,783 --> 01:37:10,619
+<i>...sino nosotros.</i>
+
+1531
+01:37:22,797 --> 01:37:26,401
+Entonces, ¿qué pasará ahora?
+
+1532
+01:37:26,434 --> 01:37:30,639
+Supongo que nosotros
+volveremos a la universidad.
+
+1533
+01:37:30,672 --> 01:37:32,240
+Sí, más o menos.
+
+1534
+01:37:32,273 --> 01:37:33,542
+Pero aún deben hacer una cosa...
+
+1535
+01:37:33,575 --> 01:37:34,976
+...antes de que su servicio
+para el gobierno...
+
+1536
+01:37:35,009 --> 01:37:37,346
+- ...haya acabado.
+- ¿Qué es?
+
+1537
+01:37:37,379 --> 01:37:39,181
+Quemen todo.
+
+1538
+01:37:39,214 --> 01:37:41,316
+- ¿Quemar? ¿Por qué?
+<i>- Les dijeron cuando empezaron...</i>
+
+1539
+01:37:41,349 --> 01:37:43,489
+<i>...que este
+era un programa ultrasecreto.</i>
+
+1540
+01:37:43,490 --> 01:37:44,990
+<i>¿Creyeron que les tomábamos el pelo?</i>
+
+1541
+01:37:45,787 --> 01:37:48,256
+- Pero la guerra ha acabado.
+<i>- Esta guerra sí.</i>
+
+1542
+01:37:48,289 --> 01:37:50,158
+<i>Pero habrá otras.</i>
+
+1543
+01:37:50,191 --> 01:37:52,294
+Y sabemos cómo descifrar un código...
+
+1544
+01:37:52,297 --> 01:37:55,731
+...que los demás creen inquebrantable.
+
+1545
+01:37:55,764 --> 01:37:58,367
+<i>Exactamente.</i>
+
+1546
+01:37:58,400 --> 01:38:00,669
+Destrócenlo. Quémenlo todo.
+
+1547
+01:38:00,702 --> 01:38:02,070
+<i>Barran las cenizas.</i>
+
+1548
+01:38:02,103 --> 01:38:03,705
+<i>Ustedes no se conocen entre sí.</i>
+
+1549
+01:38:03,738 --> 01:38:04,740
+<i>Ninguno de ustedes...</i>
+
+1550
+01:38:04,744 --> 01:38:08,077
+...ha escuchado jamás
+la palabra Enigma.
+
+1551
+01:38:09,110 --> 01:38:12,314
+<i>Que tengan buen viaje.</i>
+
+1552
+01:38:14,482 --> 01:38:17,186
+<i>Compórtense. Con un poco de suerte...</i>
+
+1553
+01:38:17,194 --> 01:38:21,490
+...nunca volverán a verme ni se verán
+por el resto de sus vidas.
+
+1554
+01:38:36,137 --> 01:38:39,708
+Esto es increíble.
+
+1555
+01:38:40,708 --> 01:38:43,945
+Y bien, Detective...
+
+1556
+01:38:43,978 --> 01:38:46,448
+...tendrá que juzgar.
+
+1557
+01:38:47,882 --> 01:38:51,720
+Así que, dígame...
+
+1558
+01:38:51,753 --> 01:38:54,089
+¿Qué soy?
+
+1559
+01:38:54,789 --> 01:38:56,625
+¿Soy...
+
+1560
+01:38:56,658 --> 01:39:00,495
+...una máquina? ¿Una persona?
+
+1561
+01:39:00,528 --> 01:39:03,232
+¿Soy un héroe de guerra?
+
+1562
+01:39:04,866 --> 01:39:06,870
+¿Un criminal?
+
+1563
+01:39:10,372 --> 01:39:12,375
+No puedo juzgarlo.
+
+1564
+01:39:15,644 --> 01:39:18,447
+Bien, entonces...
+
+1565
+01:39:20,548 --> 01:39:24,319
+...no me sirve de nada.
+
+1566
+01:39:26,120 --> 01:39:27,889
+<i>¡Adelante!</i>
+
+1567
+01:39:32,227 --> 01:39:34,596
+¿Quería verme, señor?
+
+1568
+01:39:34,629 --> 01:39:36,698
+¡Turing! Tome asiento.
+
+1569
+01:39:48,443 --> 01:39:51,012
+¿Ocurre algo?
+
+1570
+01:39:51,045 --> 01:39:54,082
+Christopher Morcom y usted
+son muy amigos.
+
+1571
+01:39:54,115 --> 01:39:55,350
+Yo no diría eso.
+
+1572
+01:39:55,383 --> 01:39:56,751
+Su profesor de matemáticas...
+
+1573
+01:39:56,784 --> 01:39:59,154
+...afirma que ustedes dos
+realmente son inseparables.
+
+1574
+01:39:59,187 --> 01:40:01,490
+Somos los mejores estudiantes
+de la clase.
+
+1575
+01:40:01,523 --> 01:40:03,892
+Lo atraparon pasando notas
+el otro día.
+
+1576
+01:40:03,925 --> 01:40:07,229
+Era criptografía, para pasar el tiempo.
+La clase es muy fácil.
+
+1577
+01:40:07,262 --> 01:40:09,545
+¿Usted y su amigo resuelven
+problemas matemáticos...
+
+1578
+01:40:09,549 --> 01:40:10,989
+...durante la clase de matemáticas...
+
+1579
+01:40:10,996 --> 01:40:13,044
+...porque la clase de matemáticas
+es demasiado aburrida?
+
+1580
+01:40:13,268 --> 01:40:15,237
+No es mi amigo.
+
+1581
+01:40:15,270 --> 01:40:17,806
+<i>Acabo de decir que es su único amigo.</i>
+
+1582
+01:40:17,839 --> 01:40:19,675
+¿Quién ha dicho eso?
+
+1583
+01:40:21,576 --> 01:40:25,247
+Ha ocurrido algo con Morcom.
+
+1584
+01:40:25,280 --> 01:40:27,916
+¿Y por qué estoy aquí?
+
+1585
+01:40:29,684 --> 01:40:33,388
+Christopher ha muerto.
+
+1586
+01:40:39,694 --> 01:40:41,496
+No lo entiendo.
+
+1587
+01:40:41,529 --> 01:40:43,632
+<i>Lo ha comunicado su madre
+esta mañana.</i>
+
+1588
+01:40:43,665 --> 01:40:46,602
+<i>La familia estaba de vacaciones,
+¿entiende?</i>
+
+1589
+01:40:50,238 --> 01:40:51,807
+No lo entiendo.
+
+1590
+01:40:51,840 --> 01:40:57,079
+<i>Tenía tuberculosis bovina.
+Seguro que se lo comentó.</i>
+
+1591
+01:40:57,112 --> 01:40:59,815
+<i>Esto no será sorpresa para usted pero...</i>
+
+1592
+01:40:59,848 --> 01:41:02,050
+<i>...aún así, de todos modos...</i>
+
+1593
+01:41:02,083 --> 01:41:04,920
+<i>...lo lamento.</i>
+
+1594
+01:41:04,953 --> 01:41:08,023
+Se equivoca.
+
+1595
+01:41:08,056 --> 01:41:10,492
+<i>¿Él no se lo contó?</i>
+
+1596
+01:41:10,525 --> 01:41:13,328
+<i>Llevaba enfermo mucho tiempo.</i>
+
+1597
+01:41:13,361 --> 01:41:16,097
+<i>Sabía que ocurriría pronto.</i>
+
+1598
+01:41:16,130 --> 01:41:18,800
+<i>Pero le puso al mal tiempo, buena cara.</i>
+
+1599
+01:41:18,833 --> 01:41:21,369
+<i>Era un buen muchacho.</i>
+
+1600
+01:41:21,402 --> 01:41:24,005
+<i>- ¿Se encuentra bien, Turing?</i>
+- Sí, por supuesto.
+
+1601
+01:41:24,038 --> 01:41:27,075
+Como he dicho, no lo conocía mucho.
+
+1602
+01:41:27,108 --> 01:41:32,247
+<i>Ya veo. Muy bien.</i>
+
+1603
+01:41:34,916 --> 01:41:37,653
+¿Puedo irme, director?
+
+1604
+01:41:51,866 --> 01:41:54,603
+Enhorabuena, señor.
+
+1605
+01:41:58,584 --> 01:42:01,984
+PROFESOR DE CAMBRIDGE
+CONDENADO POR ACTOS INDECENTES
+
+1606
+01:42:21,062 --> 01:42:22,397
+Lo siento.
+
+1607
+01:42:26,467 --> 01:42:28,370
+Debí haber ido.
+
+1608
+01:42:28,703 --> 01:42:30,571
+Habría declarado.
+
+1609
+01:42:30,604 --> 01:42:35,076
+¿Y qué habrías dicho?
+¿Que no soy homosexual?
+
+1610
+01:42:35,109 --> 01:42:38,947
+Alan, esto es serio.
+Podrían enviarte a la cárcel.
+
+1611
+01:42:38,980 --> 01:42:40,549
+¡Maldita sea!
+
+1612
+01:42:42,882 --> 01:42:44,552
+Las manos. ¡Te tiemblan!
+
+1613
+01:42:44,585 --> 01:42:46,255
+No, no es verdad.
+
+1614
+01:42:46,588 --> 01:42:48,423
+Alan.
+
+1615
+01:42:49,991 --> 01:42:52,761
+Es la medicación.
+
+1616
+01:42:52,794 --> 01:42:54,562
+¿La medicación?
+
+1617
+01:42:54,595 --> 01:42:58,099
+Verás, el juez me dio a elegir:
+
+1618
+01:42:58,132 --> 01:43:04,003
+Dos años en la cárcel o
+terapia hormonal.
+
+1619
+01:43:04,005 --> 01:43:05,707
+Dios mío.
+
+1620
+01:43:05,940 --> 01:43:07,042
+<i>¡Dios mío!</i>
+
+1621
+01:43:07,075 --> 01:43:08,744
+Sí, sí, es así.
+
+1622
+01:43:08,777 --> 01:43:10,779
+Castración química...
+
+1623
+01:43:10,812 --> 01:43:13,548
+...para curarme de mis...
+
+1624
+01:43:13,581 --> 01:43:16,217
+...predilecciones homosexuales.
+
+1625
+01:43:16,650 --> 01:43:18,286
+<i>Por supuesto que elegí eso.</i>
+
+1626
+01:43:18,319 --> 01:43:20,956
+No podría...
+
+1627
+01:43:20,989 --> 01:43:23,658
+...trabajar en la cárcel.
+
+1628
+01:43:23,691 --> 01:43:25,060
+De acuerdo.
+
+1629
+01:43:26,928 --> 01:43:28,797
+Bien, voy a hablar con tus médicos.
+
+1630
+01:43:28,830 --> 01:43:32,000
+- Hablaré con tus abogados.
+- No es necesario.
+
+1631
+01:43:32,033 --> 01:43:36,705
+- Por favor, deja que te ayude.
+- No, no necesito tu ayuda. Gracias.
+
+1632
+01:43:36,738 --> 01:43:39,374
+Alan, no tienes que hacer esto
+tú solo.
+
+1633
+01:43:39,908 --> 01:43:42,711
+No estoy solo.
+
+1634
+01:43:45,146 --> 01:43:48,817
+Nunca lo he estado.
+
+1635
+01:43:51,219 --> 01:43:54,723
+Christopher llegó a ser
+tan inteligente--
+
+1636
+01:43:57,225 --> 01:44:00,128
+Si no sigo mi tratamiento...
+
+1637
+01:44:00,161 --> 01:44:02,731
+...ellos...
+
+1638
+01:44:04,632 --> 01:44:07,736
+...lo apartarán de mi lado.
+
+1639
+01:44:08,736 --> 01:44:10,739
+Tú...
+
+1640
+01:44:12,607 --> 01:44:16,812
+...no puedes dejar
+que hagan eso. No puedes.
+
+1641
+01:44:17,845 --> 01:44:21,583
+No permitas que me dejen solo.
+
+1642
+01:44:22,850 --> 01:44:25,384
+No quiero--
+¡No quiero estar solo!
+
+1643
+01:44:25,387 --> 01:44:29,224
+- ¡No quiero estar solo!
+- ¡Está bien, está bien!
+
+1644
+01:44:29,257 --> 01:44:30,759
+Está bien.
+
+1645
+01:44:31,793 --> 01:44:34,863
+Tranquilo.
+Ven a sentarte.
+
+1646
+01:44:36,931 --> 01:44:38,399
+No pasa nada.
+
+1647
+01:44:38,432 --> 01:44:40,702
+Ven y siéntate.
+
+1648
+01:44:43,169 --> 01:44:44,973
+Tranquilo.
+
+1649
+01:44:56,083 --> 01:44:57,852
+Vaya.
+
+1650
+01:44:58,885 --> 01:45:02,884
+Este anillo es más bonito
+que el que te regalé.
+
+1651
+01:45:02,890 --> 01:45:05,426
+Sí. Se llama Jock.
+
+1652
+01:45:05,459 --> 01:45:08,963
+Es soldado, ¿puedes creerlo?
+
+1653
+01:45:08,996 --> 01:45:12,801
+Trabajamos juntos.
+
+1654
+01:45:13,935 --> 01:45:17,639
+¿Por qué no hacemos un crucigrama?
+
+1655
+01:45:17,972 --> 01:45:20,675
+Tardaremos apenas cinco minutos.
+
+1656
+01:45:20,708 --> 01:45:22,677
+O en tu caso, seis.
+
+1657
+01:45:27,415 --> 01:45:29,718
+Vamos.
+
+1658
+01:45:52,240 --> 01:45:54,942
+Quizá más tarde.
+
+1659
+01:45:54,975 --> 01:45:57,112
+Sí, desde luego.
+
+1660
+01:46:02,216 --> 01:46:05,320
+Tienes todo lo que querías, ¿no?
+
+1661
+01:46:05,353 --> 01:46:08,356
+Trabajo, un marido.
+
+1662
+01:46:08,389 --> 01:46:11,526
+Una vida normal.
+
+1663
+01:46:20,468 --> 01:46:24,072
+Nadie normal lo habría hecho.
+
+1664
+01:46:27,107 --> 01:46:28,643
+¿Sabes? Esta mañana...
+
+1665
+01:46:28,676 --> 01:46:32,246
+...iba en un tren...
+
+1666
+01:46:32,249 --> 01:46:34,649
+...que pasó por una ciudad
+que no existiría...
+
+1667
+01:46:34,682 --> 01:46:37,285
+...si no fuera por ti.
+
+1668
+01:46:38,018 --> 01:46:40,655
+Le compré un billete
+a un hombre...
+
+1669
+01:46:40,688 --> 01:46:44,859
+...que probablemente habría muerto
+de no ser por ti.
+
+1670
+01:46:44,892 --> 01:46:48,496
+Leí en mi trabajo...
+
+1671
+01:46:48,529 --> 01:46:52,200
+...investigaciones científicas de
+un ramo...
+
+1672
+01:46:52,233 --> 01:46:55,871
+...que existe gracias a ti.
+
+1673
+01:46:58,306 --> 01:47:03,244
+Si hubieras querido
+podrías haber sido normal.
+
+1674
+01:47:03,277 --> 01:47:06,615
+Te aseguro que yo nunca
+lo habría querido.
+
+1675
+01:47:08,015 --> 01:47:10,852
+El mundo es un lugar
+infinitamente mejor...
+
+1676
+01:47:10,885 --> 01:47:14,022
+...precisamente porque no lo eras.
+
+1677
+01:47:16,859 --> 01:47:21,930
+¿De verdad crees eso?
+
+1678
+01:47:22,697 --> 01:47:24,766
+Creo...
+
+1679
+01:47:24,799 --> 01:47:29,470
+...que a veces es la gente
+de la que nadie espera nada...
+
+1680
+01:47:29,503 --> 01:47:31,473
+...la que hace cosas...
+
+1681
+01:47:31,476 --> 01:47:35,410
+...que nadie puede imaginar
+
+1682
+01:48:38,905 --> 01:48:41,748
+TRAS UN AÑO DE TERAPIA HORMONAL
+POR MANDATO DEL GOBIERNO...
+
+1683
+01:48:41,751 --> 01:48:47,135
+...ALAN TURING SE SUICIDÓ
+EL 7 DE JUNIO DE 1954.
+
+1684
+01:48:48,493 --> 01:48:51,177
+TENÍA 41 AÑOS.
+
+1685
+01:48:53,427 --> 01:48:56,903
+ENTRE 1885 Y 1967,
+APROXIMADAMENTE 49.000 HOMOSEXUALES...
+
+1686
+01:48:56,907 --> 01:48:59,480
+...FUERON CONDENADOS POR
+ACTOS INDECENTES GRAVES...
+
+1687
+01:48:59,484 --> 01:49:02,541
+...DE ACUERDO A LAS LEYES BRITÁNICAS.
+
+1688
+01:49:05,488 --> 01:49:10,888
+EN 2013, LA REINA ISABEL II LE CONCEDIÓ
+A TURING EL PERDÓN REAL PÓSTUMO...
+
+1689
+01:49:10,892 --> 01:49:15,341
+...EN HONOR A
+SUS LOGROS SIN PRECEDENTES.
+
+1690
+01:49:18,629 --> 01:49:21,992
+LOS HISTORIADORES ESTIMAN
+QUE DESCIFRAR LA ENIGMA...
+
+1691
+01:49:21,996 --> 01:49:25,775
+...REDUJO LA DURACIÓN DE LA GUERRA
+EN MÁS DE DOS AÑOS...
+
+1692
+01:49:25,776 --> 01:49:28,776
+...SALVANDO A MÁS
+DE 14 MILLONES DE VIDAS.
+
+1693
+01:49:29,975 --> 01:49:34,581
+DURANTE MÁS DE 50 AÑOS,
+EL GOBIERNO LO MANTUVO EN SECRETO.
+
+1694
+01:49:41,254 --> 01:49:44,608
+EL TRABAJO DE TURING INSPIRÓ
+A GENERACIONES DE INVESTIGACIONES...
+
+1695
+01:49:44,612 --> 01:49:47,521
+...EN LO QUE LOS CIENTÍFICOS DENOMINAN
+"LAS MÁQUINAS DE TURING".
+
+1696
+01:49:49,798 --> 01:49:53,775
+HOY LAS LLAMAMOS "COMPUTADORAS".
+
+1697
+01:50:08,026 --> 01:50:14,026
+Kinesis.TV

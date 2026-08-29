@@ -1,0 +1,6520 @@
+1
+00:00:34,160 --> 00:00:37,663
+CORTO CIRCUITO
+
+2
+00:04:25,850 --> 00:04:28,728
+Enemigo neutralizado,
+damas y caballeros.
+
+3
+00:04:28,978 --> 00:04:30,688
+Objetivo completo.
+
+4
+00:04:32,690 --> 00:04:34,692
+¡Muy bien! ¡Sí!
+
+5
+00:04:41,490 --> 00:04:43,868
+Con ustedes su anfitrión
+el Dr. Howard Marner.
+
+6
+00:04:44,076 --> 00:04:46,454
+Presidente de Nova Robotics.
+
+7
+00:05:08,392 --> 00:05:11,812
+Bien, damas y caballeros,
+acaban de conocer el Sistema...
+
+8
+00:05:12,021 --> 00:05:14,565
+Artificial Nuclear de
+Transporte Inteligente...
+
+9
+00:05:14,857 --> 00:05:16,650
+nuestro "S.A.N.T.O."
+como lo llamamos.
+
+10
+00:05:24,909 --> 00:05:28,162
+Si se trata de la supervivencia,
+entonces SANTO es la respuesta.
+
+11
+00:05:29,246 --> 00:05:33,250
+Es bastante simple ya que es el robot
+más sofisticado del planeta Tierra.
+
+12
+00:05:34,210 --> 00:05:37,922
+<i>Adaptable a las húmedas selvas,
+y ardientes desiertos,</i>
+
+13
+00:05:38,089 --> 00:05:39,924
+<i>Así como a las tierras
+heladas del Ártico.</i>
+
+14
+00:05:40,966 --> 00:05:43,386
+Claro que es adaptable
+porque es un robot.
+
+15
+00:05:43,928 --> 00:05:47,098
+Y por consiguiente insensible
+a los cambios de la naturaleza.
+
+16
+00:05:47,139 --> 00:05:50,726
+- Triturar hielo.
+- ¡Increíble!
+
+17
+00:05:54,980 --> 00:05:57,775
+<i>Vaso, hielo,</i>
+
+18
+00:05:57,983 --> 00:06:01,779
+<i>gin, tónica,</i>
+
+19
+00:06:04,699 --> 00:06:06,492
+<i>y una rodaja de lima.</i>
+
+20
+00:06:10,079 --> 00:06:13,124
+- Su cóctel, Dr. Marner.
+- Gracias Nº 2.
+
+21
+00:06:15,918 --> 00:06:21,007
+Mmmm... Justo como a mí me gusta:
+Batido, pero no revuelto.
+
+22
+00:06:24,927 --> 00:06:25,928
+Vaya...
+
+23
+00:06:27,013 --> 00:06:29,432
+<i>Bueno, una cosa que no
+podemos controlar es el tiempo.</i>
+
+24
+00:06:29,640 --> 00:06:32,184
+<i>El de arriba está todavía a cargo
+de ese Departamento, entonces...</i>
+
+25
+00:06:32,643 --> 00:06:34,812
+por qué no continuamos con
+nuestra pequeña presentación...
+
+26
+00:06:35,146 --> 00:06:36,814
+de vuelta en el laboratorio.
+
+27
+00:06:37,023 --> 00:06:41,152
+"Laboratorios NOVA"
+
+28
+00:07:02,757 --> 00:07:05,217
+- Una cosa más, Dr. Marner.
+- Dígame, Senadora Mills.
+
+29
+00:07:05,426 --> 00:07:07,887
+¿Dónde está el joven que
+ha diseñado estas cosas?
+
+30
+00:07:08,554 --> 00:07:11,724
+- ¿El Doctor Crosby?
+- Sí. Dijeron que nos reuniríamos con él.
+
+31
+00:07:11,932 --> 00:07:13,142
+- Y así será.
+- ¿Cuándo?
+
+32
+00:07:13,351 --> 00:07:16,020
+Pronto, tal vez no sea hoy, pero pronto.
+
+33
+00:07:16,228 --> 00:07:17,605
+- ¿Y por qué no hoy?
+- Tiene gripe.
+
+34
+00:07:18,105 --> 00:07:22,151
+Me dará gusto aprobar el proyecto
+si pudiera hablar con él.
+
+35
+00:07:23,402 --> 00:07:24,403
+Veré que puedo hacer.
+
+36
+00:07:24,820 --> 00:07:28,282
+¿Me disculparía?
+Volveré en unos segundos.
+
+37
+00:07:28,491 --> 00:07:30,868
+Norman, vigila el sistema de
+control de movimiento por favor.
+
+38
+00:07:31,077 --> 00:07:32,703
+No metas la pata, es muy
+importante.
+
+39
+00:07:32,912 --> 00:07:37,041
+¿Dónde está?
+¡Lo necesito, Stat!
+
+40
+00:07:37,208 --> 00:07:41,504
+Disculpe, señor.
+Crosby, se oculta en el baño.
+
+41
+00:07:41,671 --> 00:07:43,798
+Las relaciones públicas
+también forman parte de su trabajo.
+
+42
+00:07:44,006 --> 00:07:46,759
+Pero es que las multitudes lo
+enferman, señor.
+
+43
+00:07:46,884 --> 00:07:48,511
+Se supone que estaría aquí,
+y lo quiero aquí.
+
+44
+00:07:48,719 --> 00:07:50,596
+Le pago por estar aquí.
+
+45
+00:07:50,680 --> 00:07:53,307
+La última vez que lo vi
+estaba ocupado vomitando, señor.
+
+46
+00:07:53,516 --> 00:07:56,310
+Que se limpie y vaya
+a la Sala de Reuniones...
+
+47
+00:07:56,519 --> 00:07:57,520
+¡Stat!
+
+48
+00:08:08,030 --> 00:08:09,990
+Newton, date prisa.
+Te están esperando.
+
+49
+00:08:14,829 --> 00:08:17,081
+Newton Crosby, debes
+presentarte al instante.
+
+50
+00:08:17,248 --> 00:08:20,543
+Marner dijo "Stat",
+debe salir y codearse con peces gordos.
+
+51
+00:08:23,129 --> 00:08:25,840
+¿Eso es un "sí" o el número de
+tu coeficiente intelectual?
+
+52
+00:08:26,007 --> 00:08:29,844
+Ben, no me interesa conocer gente.
+¿Si te gusta por qué no vas tú?
+
+53
+00:08:30,052 --> 00:08:32,346
+Harás amistades, lo pasarás bien.
+
+54
+00:08:32,722 --> 00:08:34,598
+Ya me cansé de sacarte
+las castañas del fuego.
+
+55
+00:08:38,102 --> 00:08:42,440
+<i>Crosby, no cuelgues, sé que estás ahí.
+¡Preséntate aquí de inmediato!</i>
+
+56
+00:08:42,648 --> 00:08:45,192
+Vamos, Newton. Ten valor.
+Sé que puedes hacerlo.
+
+57
+00:08:45,359 --> 00:08:48,070
+Muéstrales que en tu interior
+hay un tipo divertido.
+
+58
+00:08:48,279 --> 00:08:50,698
+Ben, para qué me necesitan?
+Para decirles que cada robot costó 11...
+
+59
+00:08:50,865 --> 00:08:52,491
+millones de dólares
+y que sirve para matar gente?
+
+60
+00:08:52,700 --> 00:08:55,661
+- Ben, hasta un niño podría explicarlo.
+- Por eso te llaman a ti...
+
+61
+00:08:55,870 --> 00:08:58,289
+- Vamos, date prisa.
+- Sólo una pieza de baile.
+
+62
+00:08:58,414 --> 00:09:01,000
+- Debo ir al baño espera...
+- Date prisa.
+
+63
+00:09:03,044 --> 00:09:06,297
+Ah sí, lo hiciste muy bien. Sigue
+practicando en esos dos últimos acordes...
+
+64
+00:09:06,505 --> 00:09:09,175
+<i>Vámonos ya,
+debes comportarte.</i>
+
+65
+00:09:11,969 --> 00:09:17,892
+Con permiso... ¿Bebidas frías?
+¿Limonada? ¿Té helado?
+
+66
+00:09:19,435 --> 00:09:21,312
+Hacen infinidad de cosas
+incluso ponerme la corbata.
+
+67
+00:09:21,520 --> 00:09:25,149
+Hay quienes dicen que son inútiles
+pero hacen infinidad de cosas.
+
+68
+00:09:25,316 --> 00:09:27,777
+¿Aparte de servir gin tonic?
+
+69
+00:09:29,111 --> 00:09:30,988
+La única forma de asegurar
+la paz, Senadora...
+
+70
+00:09:31,197 --> 00:09:33,240
+y estoy seguro que Ud. lo sabe,
+es estar preparado.
+
+71
+00:09:33,866 --> 00:09:37,453
+Podemos dejarlos caer detrás de
+las líneas del enemigo.
+
+72
+00:09:38,037 --> 00:09:40,164
+Se esconderán hasta que llegue el
+primer ataque.
+
+73
+00:09:40,498 --> 00:09:43,334
+Después cada uno de ellos llevará
+una bomba de 25 Megatones...
+
+74
+00:09:43,542 --> 00:09:46,003
+hasta el centro de la
+calle principal de Moscú.
+
+75
+00:09:46,212 --> 00:09:48,172
+Será como cuando el cartero
+trae malas noticias.
+
+76
+00:09:48,381 --> 00:09:51,217
+Y a esto le llamamos
+"Operación te agarré por fin"
+
+77
+00:09:52,259 --> 00:09:54,845
+¿Y a eso le llama usted
+asegurar la paz?
+
+78
+00:09:54,887 --> 00:09:57,431
+Sí, justo como usted dice.
+
+79
+00:09:57,473 --> 00:09:59,684
+¿Le gustaría ver nuestro
+Centro de Control, Senadora?
+
+80
+00:10:06,440 --> 00:10:09,568
+Norman, será mejor que desconectes al
+Nº 5 de ese generador.
+
+81
+00:10:10,611 --> 00:10:12,405
+Bien, bien, enseguida
+lo desconecto.
+
+82
+00:10:22,081 --> 00:10:23,082
+¡Cuidado!
+
+83
+00:10:33,592 --> 00:10:36,345
+Santo Cielo. ¿Qué diablos fue lo
+que sucedió?
+
+84
+00:10:36,762 --> 00:10:37,763
+¡No lo sé!
+
+85
+00:10:40,099 --> 00:10:42,018
+¡Dios mío se fritó!
+
+86
+00:10:45,646 --> 00:10:47,398
+Bueno, estamos en serios problemas...
+
+87
+00:10:48,983 --> 00:10:51,485
+Espero que el daño sea pequeño
+porque me van a presentar cargos...
+
+88
+00:10:51,694 --> 00:10:53,112
+si esta cosa se quemó.
+
+89
+00:10:53,529 --> 00:10:55,656
+- Todo parece estar bien.
+- ¿Qué?
+
+90
+00:10:56,282 --> 00:10:58,951
+Asombroso, hemos tenido mucha suerte.
+
+91
+00:10:59,910 --> 00:11:03,205
+Está bien, robots.
+Orden verbal Código de Acceso 2-9
+
+92
+00:11:03,414 --> 00:11:04,999
+Repórtense a la Sección de Desarme.
+
+93
+00:11:06,500 --> 00:11:08,294
+¡Vete,
+montón de chatarra!
+
+94
+00:11:08,502 --> 00:11:09,378
+¡Vamos!
+
+95
+00:11:36,113 --> 00:11:39,742
+Es el mejor soldado.
+Obedece órdenes y jamás hace preguntas.
+
+96
+00:11:39,950 --> 00:11:42,453
+En la idea original lo proyecté
+para usos pacíficos.
+
+97
+00:11:42,620 --> 00:11:44,747
+Quería que ayudara al ama de casa.
+
+98
+00:11:47,667 --> 00:11:49,502
+¡Muy gracioso!
+
+99
+00:11:50,711 --> 00:11:52,713
+Estoy seguro en que todos estamos de
+acuerdo en que el Dr. Crosby diseñó...
+
+100
+00:11:52,880 --> 00:11:56,092
+un arma que mantendrá nuestro
+mundo a salvo todo el tiempo.
+
+101
+00:11:56,300 --> 00:11:58,678
+Howard ¿cómo "a salvo" haciendo
+estallar a toda la gente?
+
+102
+00:12:08,688 --> 00:12:10,356
+Servicio de café, con leche, cortado...
+
+103
+00:12:10,564 --> 00:12:12,233
+Cuidado, dejen paso...
+
+104
+00:12:14,360 --> 00:12:15,361
+Café caliente...
+
+105
+00:12:18,698 --> 00:12:20,574
+Servicio de café, con leche, cortado...
+
+106
+00:12:20,741 --> 00:12:22,410
+<i>Cuidado, dejen paso...</i>
+
+107
+00:12:26,747 --> 00:12:28,457
+<i>Servicio de café, con leche, cortado...</i>
+
+108
+00:12:28,582 --> 00:12:30,459
+<i>Cuidado, dejen paso...</i>
+
+109
+00:13:01,115 --> 00:13:02,700
+Por favor sírvanse...
+
+110
+00:13:02,908 --> 00:13:05,161
+Tostadas con camarones,
+paté,
+
+111
+00:13:05,453 --> 00:13:08,456
+caviar, mousse de salmón...
+
+112
+00:13:10,458 --> 00:13:13,544
+¡Bien, damas y caballeros,
+aquí están ellos!
+
+113
+00:13:25,431 --> 00:13:28,100
+Ben, sólo cuento cuatro.
+Dime que me equivoco.
+
+114
+00:13:28,267 --> 00:13:32,438
+No sé qué decirle, el Nº 5 no llegó
+a la Sección Desarme y ha desaparecido.
+
+115
+00:13:32,605 --> 00:13:33,606
+Dios mío, hoy no.
+
+116
+00:13:34,690 --> 00:13:36,525
+- Llama a Seguridad.
+- Ya lo hice.
+
+117
+00:13:36,776 --> 00:13:40,404
+¡Bien, mantengamos la calma!
+Es increíble.
+
+118
+00:13:54,168 --> 00:13:57,213
+- ¿Cómo está?
+- Apurado como siempre.
+
+119
+00:13:58,506 --> 00:14:03,719
+Muy bien, todo en orden.
+Pero... espera un momento...
+
+120
+00:14:08,099 --> 00:14:11,686
+¡Sabía que pasaría!
+¡Son sólo latas de basura con armas!
+
+121
+00:14:13,312 --> 00:14:15,690
+- ¿Ha tenido alguna noticia, Schroeder?
+- ¡Sí, problemas y sin solución!
+
+122
+00:14:15,898 --> 00:14:20,152
+¡Mi mujer me preparó un lomo, y estará
+hecho una piedra para cuando yo llegue!
+
+123
+00:14:20,569 --> 00:14:23,239
+¿Qué es eso?
+¡Justo ahí!
+
+124
+00:14:24,699 --> 00:14:28,619
+- Es una máquina de café.
+- Tiene razón, eso es. Máquina de café.
+
+125
+00:14:28,828 --> 00:14:30,371
+Muy bien, Howard.
+
+126
+00:14:30,454 --> 00:14:33,624
+Es hora de congelar este lugar.
+¡Selle la puerta, cierre los portones!
+
+127
+00:14:37,503 --> 00:14:39,922
+Vamos, tengo prisa.
+
+128
+00:14:40,589 --> 00:14:42,550
+Bien, Bill, adelante.
+
+129
+00:14:45,428 --> 00:14:46,887
+La compuerta. Lo tengo.
+
+130
+00:14:57,898 --> 00:15:00,526
+- ¿Por qué desaparecieron ustedes también?
+- Estaba codeándome con la gente.
+
+131
+00:15:00,626 --> 00:15:02,194
+Vengan aquí rápido. Vamos.
+
+132
+00:15:03,320 --> 00:15:06,282
+Los tipos de abajo dijeron que Nº 5 fue
+alcanzado por una gran descarga de energía.
+
+133
+00:15:06,407 --> 00:15:08,909
+- ¿Probaste la código de retorno?
+- Sí, sin respuesta.
+
+134
+00:15:31,766 --> 00:15:34,518
+Es muy extraño, no me contesta.
+¿Seguro que Nº 5 sigue funcionando?
+
+135
+00:15:34,602 --> 00:15:36,187
+Sí. Hasta donde sé.
+
+136
+00:15:36,395 --> 00:15:37,897
+Revisa el sistema de lista de códigos.
+
+137
+00:15:40,316 --> 00:15:43,194
+- Esto es basura, déjenme ir a buscarlo.
+- Código de acceso...
+
+138
+00:15:43,294 --> 00:15:44,528
+4-2-7-2-1
+
+139
+00:15:45,613 --> 00:15:47,698
+Acceso logrado, Nº Cinco
+esperando órdenes.
+
+140
+00:15:48,240 --> 00:15:49,784
+¡Eso es!
+La búsqueda ha terminado.
+
+141
+00:15:49,825 --> 00:15:51,285
+¿No fue fácil?
+
+142
+00:15:51,786 --> 00:15:54,246
+Informe su posición.
+
+143
+00:16:05,883 --> 00:16:08,928
+Descompuesto.
+Necesito datos.
+
+144
+00:16:09,136 --> 00:16:10,680
+¿Para qué diablos necesita datos?
+
+145
+00:16:10,888 --> 00:16:12,598
+No lo sé, no podrá triangular
+su posición.
+
+146
+00:16:12,723 --> 00:16:15,851
+- Es una función simple.
+- ¿Sabes triangular tu posición, Howard?
+
+147
+00:16:16,769 --> 00:16:18,854
+- No.
+- Bien, entonces qué quieres.
+
+148
+00:16:19,021 --> 00:16:20,898
+Me alegra que piense que esto también
+es un tipo de chiste, Crosby.
+
+149
+00:16:20,940 --> 00:16:23,943
+Tranquilo, Schroeder, no lo perderemos.
+Lo apagamos y lo recogemos.
+
+150
+00:16:24,043 --> 00:16:26,487
+Interrumpir energía primaria.
+
+151
+00:16:29,323 --> 00:16:30,950
+Imposible.
+Descompuesto.
+
+152
+00:16:31,367 --> 00:16:33,494
+¿Cómo puede negarse a
+apagarse él mismo?
+
+153
+00:16:33,536 --> 00:16:34,453
+A lo mejor está enojado.
+
+154
+00:16:34,620 --> 00:16:35,538
+Es una máquina, Schroeder.
+
+155
+00:16:35,638 --> 00:16:39,333
+No se enoja, no se alegra, no se
+entristece, no se ríe de tus chistes...
+
+156
+00:16:39,458 --> 00:16:40,793
+¡Sólo procesa programas!
+
+157
+00:16:40,893 --> 00:16:42,378
+Usualmente procesa programas.
+
+158
+00:16:43,337 --> 00:16:47,091
+- ¿Alguien intentó con el autodireccional?
+- No.
+
+159
+00:16:47,174 --> 00:16:51,929
+Vamos, usen la cabeza, quizá
+se encuentre al final del pasillo y...
+
+160
+00:16:52,888 --> 00:16:54,765
+¡Aquí viene!
+¡Aquí viene!
+
+161
+00:16:54,865 --> 00:16:56,267
+Y...
+
+162
+00:16:58,060 --> 00:16:59,520
+¡Bingo! ¡Localizado!
+
+163
+00:16:59,770 --> 00:17:00,730
+¡Muy bien!
+
+164
+00:17:00,771 --> 00:17:02,606
+¡Está del lado de afuera
+de la cerca!
+
+165
+00:17:04,150 --> 00:17:08,362
+- Ah, y eso no es lo peor.
+- No digas que su láser está activado.
+
+166
+00:17:08,946 --> 00:17:10,448
+Bimbo.
+
+167
+00:17:10,781 --> 00:17:13,117
+- ¿Crosby qué es lo que va a hacer?
+- Howard es difícil saberlo.
+
+168
+00:17:13,159 --> 00:17:15,453
+Está descompuesto.
+Puede que no haga nada.
+
+169
+00:17:15,553 --> 00:17:18,164
+Pero puede decidir volar cualquier cosa.
+¿No?
+
+170
+00:17:19,123 --> 00:17:20,458
+¿¡Verdad, Crosby!?
+
+171
+00:17:41,020 --> 00:17:43,731
+Dios mío, si no vuelve
+habrá que destruirlo.
+
+172
+00:17:43,939 --> 00:17:46,025
+Oye, Howard, creo que exageras,
+no puedes...
+
+173
+00:17:46,192 --> 00:17:47,735
+Déjenos, al menos, intentar
+atraparlo primero.
+
+174
+00:17:47,902 --> 00:17:49,236
+Sí. Entraremos en pánico más tarde.
+
+175
+00:17:49,320 --> 00:17:52,490
+Y qué pasa si no lo atrapamos. Imagina
+si derrite un autobús lleno de monjas...
+
+176
+00:17:52,573 --> 00:17:54,367
+¿qué leerías en los titulares
+de los diarios?
+
+177
+00:17:54,575 --> 00:17:57,036
+- ¿Sopa de monjas?
+- ¡Ben!
+
+178
+00:17:58,245 --> 00:18:02,124
+Howard, de acuerdo... está averiado,
+pero piénsalo bien...
+
+179
+00:18:02,333 --> 00:18:06,712
+- puedo estudiar por qué no funciona
+- Reúna Ud. a su equipo, Schroeder.
+
+180
+00:18:07,171 --> 00:18:09,256
+- Dedíquese a buscar al Nº 5
+- De acuerdo, Howard.
+
+181
+00:18:09,298 --> 00:18:11,509
+- Evitando cualquier incidente.
+- Ya me voy.
+
+182
+00:18:11,717 --> 00:18:12,635
+¡Schroeder!
+
+183
+00:18:12,677 --> 00:18:14,345
+¿Comprende que no debe
+hacerlo explotar?
+
+184
+00:18:14,387 --> 00:18:15,846
+No debe hacerlo
+explotar, Schroeder.
+
+185
+00:18:17,223 --> 00:18:18,933
+Traten de traerlo en una sola pieza.
+
+186
+00:18:19,100 --> 00:18:20,601
+En una pieza. ¿Me ha oído?
+
+187
+00:18:20,726 --> 00:18:24,271
+Hagan lo necesario para dejar fuera
+de combate a ese estúpido armatoste.
+
+188
+00:18:24,371 --> 00:18:26,440
+- Eso es lo que harán.
+- Sí, señor.
+
+189
+00:18:36,575 --> 00:18:38,369
+Dar estado inicial.
+
+190
+00:18:38,411 --> 00:18:40,579
+Si lo codificamos puede oírnos siempre
+que esté cerca del decodificador.
+
+191
+00:18:40,679 --> 00:18:42,081
+Bien. Buena idea.
+
+192
+00:18:42,415 --> 00:18:44,375
+- Pero... ¿qué es esto?
+- Haciendo el diagnóstico.
+
+193
+00:18:44,417 --> 00:18:46,752
+- Está probando sus circuitos lógicos.
+- Haremos contacto usando...
+
+194
+00:18:46,961 --> 00:18:48,462
+...su cobertura faltante, no lo sé.
+
+195
+00:18:48,587 --> 00:18:52,133
+- ¿Pero qué ocurre?
+- Está consiguiendo introducir datos...
+
+196
+00:18:52,299 --> 00:18:53,634
+Pongámosle "opción"...
+
+197
+00:18:53,759 --> 00:18:56,262
+"Vuelve a la estación D".
+Vamos.
+
+198
+00:18:57,054 --> 00:19:02,435
+"¿No te gustaría ser también un Pepper?"
+
+199
+00:19:02,601 --> 00:19:04,895
+"¿No te gustaría ser también un Pepper?"
+
+200
+00:19:05,104 --> 00:19:08,983
+- ¿Qué está pasando?
+- No lo sé, debe estar leyendo algo.
+
+201
+00:19:09,083 --> 00:19:11,027
+- No estoy comprendiendo...
+- "... también un Pepper".
+
+202
+00:19:18,326 --> 00:19:19,952
+¡Necesito datos!
+
+203
+00:19:21,746 --> 00:19:23,456
+¡Datos!
+
+204
+00:19:52,068 --> 00:19:54,695
+- ¿Ves algo?
+- Oh, Dios. Espero que no. ¿Y tú?
+
+205
+00:19:54,862 --> 00:19:56,947
+- Pues no.
+- Sigamos.
+
+206
+00:19:57,323 --> 00:19:58,616
+¡Mierda!
+
+207
+00:20:01,827 --> 00:20:03,120
+Está ahí afuera.
+
+208
+00:20:03,579 --> 00:20:06,290
+Capitán Schroeder,
+aquí Potro Bravo. Cambio.
+
+209
+00:20:06,499 --> 00:20:09,293
+- Es Schroeder. Qué pasa. Cambio.
+- ¡Lo tenemos encima!
+
+210
+00:20:09,377 --> 00:20:11,587
+Estamos en el puente de la
+carretera 101. Cambio.
+
+211
+00:20:11,629 --> 00:20:14,215
+¡Atrápenlo! ¡Piérdanlo y
+son hombre muerto!
+
+212
+00:20:26,894 --> 00:20:27,895
+¡Jesús!
+
+213
+00:20:30,064 --> 00:20:32,316
+¡Eh! ¿Dónde crees que vas?
+
+214
+00:20:46,539 --> 00:20:48,582
+- ¡Se ha vuelto loco!
+- ¿Pero cómo sucedió esto?
+
+215
+00:20:48,791 --> 00:20:50,376
+¿Quién puede saber
+lo que piensa un robot?
+
+216
+00:21:27,163 --> 00:21:31,792
+¡Esto es demasiado! ¡Tú hiciste esto
+para no atender a nuestros invitados!
+
+217
+00:21:32,001 --> 00:21:34,337
+- Tranquilízate.
+- Estamos perdiendo la señal...
+
+218
+00:21:34,437 --> 00:21:35,546
+Se pone fuera de nuestro alcance.
+
+219
+00:21:35,646 --> 00:21:37,798
+Está bien, deberemos seguirlo.
+¿Me pueden conseguir un vehículo?
+
+220
+00:21:38,299 --> 00:21:39,925
+¿Howard, hay alguna
+camioneta o algo parecido?
+
+221
+00:21:39,967 --> 00:21:41,594
+¡Claro que hay una camioneta!
+
+222
+00:21:51,604 --> 00:21:54,357
+Gracias por llamarme, Sra. Cepeda.
+¿Dónde está ese hijo de perra?
+
+223
+00:21:54,482 --> 00:21:57,485
+Está detrás de la casa y
+seguramente trama algo. Créeme.
+
+224
+00:22:00,154 --> 00:22:03,324
+- ¡Baja de una maldita vez, Beasley!
+- ¡Eh!
+
+225
+00:22:04,617 --> 00:22:07,953
+- ¿Qué estás haciendo en casa?
+- ¡Es mi casa, no tuya! Yo vivo aquí.
+
+226
+00:22:08,120 --> 00:22:09,538
+¿Qué haces con Beasley?
+
+227
+00:22:10,081 --> 00:22:14,710
+Bueno... ¿Sabes? Me pareció enfermo y
+lo llevaba al veterinario para sanarlo.
+
+228
+00:22:14,810 --> 00:22:16,754
+Él no luce enfermo.
+Tú eres el enfermo.
+
+229
+00:22:17,129 --> 00:22:22,009
+- ¿Por qué has vuelto, de todos modos?
+- Pensé que podríamos hacer las paces.
+
+230
+00:22:22,134 --> 00:22:23,511
+Así que lo pasé a recoger
+para traerlo después.
+
+231
+00:22:23,552 --> 00:22:25,763
+"Quinn's Investigación Médica"
+
+232
+00:22:26,180 --> 00:22:28,849
+- Sabes que me quieres de vuelta.
+- ¿Y esto qué es?
+
+233
+00:22:30,685 --> 00:22:32,728
+¿Quinn's Investigación Médica?
+¡Eres un canalla!
+
+234
+00:22:32,812 --> 00:22:35,690
+- ¡El perro está muy enfermo!
+- Muy gracioso. ¿Por qué no te vas?
+
+235
+00:22:35,815 --> 00:22:38,442
+¿Sabes qué me he dado cuenta?
+Me di cuenta de que me debes dinero.
+
+236
+00:22:38,526 --> 00:22:39,652
+Así que vine a recogerlo.
+
+237
+00:22:39,735 --> 00:22:40,820
+- ¿Que yo te debo?
+- Así es.
+
+238
+00:22:40,920 --> 00:22:42,321
+¡Yo te he mantenido!
+
+239
+00:22:42,363 --> 00:22:45,491
+¡Fue mi dinero el que usaste para
+comprar ese grande y rojo tonto-móvil!
+
+240
+00:22:45,616 --> 00:22:46,742
+¡No! ¡Maldición!
+
+241
+00:22:52,123 --> 00:22:54,208
+¡No le pegues al auto!
+
+242
+00:22:54,291 --> 00:22:55,584
+¡Suéltame!
+
+243
+00:22:57,503 --> 00:22:58,629
+Está bien.
+
+244
+00:22:58,713 --> 00:23:01,215
+Este gran plan de trabajo no
+tenía que terminar así.
+
+245
+00:23:01,257 --> 00:23:04,969
+- ¡Mutación atómica!
+- ¡Maldición! ¡Nunca más me llames así!
+
+246
+00:23:05,094 --> 00:23:07,888
+- ¡Ni siquiera sabes lo que significa!
+- Bueno, pero lo puedo averiguar.
+
+247
+00:23:09,390 --> 00:23:11,684
+Eh, tú. ¡Déjala en paz!
+
+248
+00:23:18,274 --> 00:23:20,651
+- Cariño... ¿Estás bien, cariño?
+- Sí.
+
+249
+00:23:21,318 --> 00:23:22,945
+- ¿Estás segura?
+- Sí, estoy bien.
+
+250
+00:23:23,070 --> 00:23:25,823
+Pensé que éste iba a ser bueno,
+diferente de los otros.
+
+251
+00:23:26,657 --> 00:23:29,744
+- Estoy segura que era el más lindo.
+- Bueno, la apariencia no lo es todo.
+
+252
+00:23:29,827 --> 00:23:31,746
+- Yo sé de eso...
+- ¡Hola, bonito!
+
+253
+00:23:31,787 --> 00:23:33,372
+...cada vez que miro a mi marido.
+
+254
+00:23:34,040 --> 00:23:38,002
+Cariño, escucha, odio decirte esto,
+pero... el otro médico de la ciudad...
+
+255
+00:23:38,044 --> 00:23:41,255
+- estuvo curioseando por aquí otra vez.
+- Le dije que esto sería provisorio...
+
+256
+00:23:41,339 --> 00:23:42,798
+hasta que pudiese
+encontrarles un hogar.
+
+257
+00:23:42,882 --> 00:23:46,552
+Dijo que 4 años no es muy "provisorio".
+Que iba a llamar al sheriff...
+
+258
+00:23:46,844 --> 00:23:47,720
+Estupendo.
+
+259
+00:23:47,970 --> 00:23:49,722
+A lo mejor al sheriff le gustaría
+tener una mascota.
+
+260
+00:23:49,805 --> 00:23:50,723
+Beasley.
+
+261
+00:23:51,307 --> 00:23:53,142
+Beasly. Ven conmigo, nene.
+
+262
+00:23:53,309 --> 00:23:54,810
+Buen Beasly
+
+263
+00:23:54,910 --> 00:23:59,774
+Beasly, ven aquí.
+¿Te asustó? Lo siento.
+
+264
+00:24:00,316 --> 00:24:03,194
+Siento como si hubiese estado encerrado
+en este laboratorio toda mi vida.
+
+265
+00:24:03,319 --> 00:24:05,654
+Es tu oportunidad para
+estirar las piernas.
+
+266
+00:24:05,696 --> 00:24:07,323
+Es bueno oler la brisa.
+
+267
+00:24:08,115 --> 00:24:10,868
+- ¿Ha cambiado mucho el exterior?
+- No te quepa duda.
+
+268
+00:24:11,410 --> 00:24:14,955
+Chicos, basta de charla,
+Schroeder no lo encontró.
+
+269
+00:24:14,997 --> 00:24:17,291
+Tranquilo, Howard. Vamos
+a pasar un día de campo.
+
+270
+00:24:17,583 --> 00:24:21,128
+Newton ¿sabes qué podemos
+encontrar afuera? ¡Chicas!
+
+271
+00:24:22,630 --> 00:24:26,717
+Con corpiños y piernas. ¿Tienes
+conocimiento práctico de chicas?
+
+272
+00:24:26,926 --> 00:24:28,302
+No, pero he leído algo sobre ellas.
+
+273
+00:24:28,844 --> 00:24:30,763
+Tal vez pueda darte algunos
+dibujos esquemáticos.
+
+274
+00:24:30,863 --> 00:24:31,972
+Está bien.
+
+275
+00:24:32,765 --> 00:24:34,600
+¿Quién les dijo que podían
+llevarse al Nº 1?
+
+276
+00:24:34,892 --> 00:24:36,852
+Lógicamente, si necesitamos
+protegernos del Nº 5...
+
+277
+00:24:37,019 --> 00:24:38,270
+ésta es la mejor arma
+de que podríamos tener.
+
+278
+00:24:38,479 --> 00:24:40,731
+Grandioso. Entonces, en lugar de
+11 millones de dólares de pérdida...
+
+279
+00:24:40,940 --> 00:24:42,149
+vamos a tener 22.
+
+280
+00:24:42,358 --> 00:24:43,943
+Y además, necesitamos dinero
+para la gasolina.
+
+281
+00:24:49,240 --> 00:24:52,766
+Lo siento. Yo sólo...
+tengo que poner un límite a esto.
+
+282
+00:24:53,619 --> 00:24:56,372
+Estoy segura que sería una
+mascota maravillosa, pero...
+
+283
+00:24:57,665 --> 00:25:00,418
+espere, ¿no hay allí en algún lugar
+un hogar para cobras?
+
+284
+00:25:02,128 --> 00:25:03,504
+¿Puede esperar un segundo?
+
+285
+00:25:12,388 --> 00:25:14,724
+¿La puedo llamar enseguida?
+Gracias.
+
+286
+00:25:19,562 --> 00:25:21,522
+¡Sal de ahí!
+
+287
+00:25:24,984 --> 00:25:26,861
+¡Frank!
+
+288
+00:25:27,236 --> 00:25:29,321
+¡Mr. Scumo!
+
+289
+00:25:33,159 --> 00:25:35,661
+Sé que estás ahí adentro.
+
+290
+00:25:37,621 --> 00:25:40,541
+¡Vete!
+O llamaré a la policía.
+
+291
+00:25:52,386 --> 00:25:54,221
+¿Qué te pasa?
+¿Eres sordo?
+
+292
+00:26:02,229 --> 00:26:04,148
+¡Oh, Dios mío!
+
+293
+00:26:08,903 --> 00:26:12,907
+¡Oh, Dios mío! Sabía que
+vendrían por mí. Lo sabía.
+
+294
+00:26:17,662 --> 00:26:18,871
+Hola.
+
+295
+00:26:21,165 --> 00:26:22,375
+Bien, supongo...
+
+296
+00:26:23,876 --> 00:26:26,379
+bienvenido a mi planeta.
+
+297
+00:26:29,548 --> 00:26:32,218
+¿No es esto emocionante?
+
+298
+00:26:35,429 --> 00:26:36,806
+No tengas miedo.
+
+299
+00:26:37,014 --> 00:26:38,557
+Soy amiga.
+
+300
+00:26:39,266 --> 00:26:41,185
+¿Amiga?
+
+301
+00:26:45,022 --> 00:26:47,358
+¿Conoces la palabra "amiga"?
+
+302
+00:26:47,525 --> 00:26:50,528
+Porque es lo que soy.
+Soy una amiga.
+
+303
+00:26:51,195 --> 00:26:53,239
+Bueno, aquí estoy.
+
+304
+00:26:53,739 --> 00:26:57,284
+Amable y extremadamente
+amistosa.
+
+305
+00:27:11,882 --> 00:27:15,469
+Hola.
+Soy yo.
+
+306
+00:27:18,639 --> 00:27:21,392
+Bueno, ésta es la Tierra.
+
+307
+00:27:21,475 --> 00:27:24,186
+Soy Stephanie.
+Speck.
+
+308
+00:27:25,146 --> 00:27:26,897
+No te ofendas, pero...
+
+309
+00:27:26,981 --> 00:27:30,276
+eres tú realmente o eso
+es un traje espacial...
+
+310
+00:27:30,317 --> 00:27:32,153
+y tú estás adentro en algún lugar,
+quizá solo tu cerebro...
+
+311
+00:27:32,570 --> 00:27:34,655
+en un tarrito
+o algo como eso?
+
+312
+00:27:35,406 --> 00:27:38,117
+- Descompuesto.
+- ¡Puedes hablar!
+
+313
+00:27:38,617 --> 00:27:41,370
+Descompuesto.
+Necesito datos.
+
+314
+00:27:41,996 --> 00:27:43,372
+Datos.
+
+315
+00:27:43,748 --> 00:27:45,583
+Eso es información.
+
+316
+00:27:46,167 --> 00:27:48,169
+Escucha, estoy llena de eso.
+
+317
+00:27:48,210 --> 00:27:51,714
+¿Por qué no vienes a mi casa,
+nos sentamos y hablamos...
+
+318
+00:27:52,757 --> 00:27:55,593
+nos conocemos mutuamente?
+Nos comunicamos. Datos.
+
+319
+00:27:56,761 --> 00:27:59,805
+Ven.
+Está bien.
+
+320
+00:28:02,850 --> 00:28:06,854
+No, no.
+Quiero decir, ven conmigo.
+
+321
+00:28:09,106 --> 00:28:12,818
+Quiero decir ven aquí.
+Por aquí.
+
+322
+00:28:22,953 --> 00:28:24,330
+Ven aquí.
+
+323
+00:28:24,538 --> 00:28:26,207
+Vamos. Por aquí.
+
+324
+00:28:26,499 --> 00:28:30,252
+¡Marcha! ¡Ven! ¡Camina!
+
+325
+00:28:31,379 --> 00:28:33,172
+- ¡Adelante!
+- ¡Adelante!
+
+326
+00:28:33,631 --> 00:28:35,675
+Adelante, adelante.
+Ven hacia adelante.
+
+327
+00:28:36,175 --> 00:28:38,469
+Así está bien.
+Realmente bien.
+
+328
+00:28:38,719 --> 00:28:40,930
+No se asusten chicos.
+Es un amigo.
+
+329
+00:28:40,971 --> 00:28:43,349
+Estos son animales.
+Son formas de vida inferiores.
+
+330
+00:28:43,474 --> 00:28:46,602
+Siempre son un poco vergonzosos
+con gente nueva, aliens, lo que sea.
+
+331
+00:28:46,727 --> 00:28:49,146
+Descompuesto.
+Necesito datos.
+
+332
+00:28:49,188 --> 00:28:51,649
+Datos.
+Correcto, correcto. Lo tengo.
+
+333
+00:28:52,233 --> 00:28:55,444
+Esto es una casa.
+Vivimos dentro de ella.
+
+334
+00:28:55,569 --> 00:28:58,280
+- Tenemos un piso, mira...
+- Piso.
+
+335
+00:28:58,781 --> 00:29:00,700
+Y tenemos el opuesto
+de un piso...
+
+336
+00:29:00,950 --> 00:29:02,535
+el cual es el techo.
+¡Mira arriba!
+
+337
+00:29:02,910 --> 00:29:04,161
+Techo.
+
+338
+00:29:04,495 --> 00:29:06,163
+Tenemos ventanas y...
+
+339
+00:29:06,539 --> 00:29:09,125
+¡aire! Mira aquí.
+
+340
+00:29:10,710 --> 00:29:12,003
+Luz.
+
+341
+00:29:14,130 --> 00:29:15,506
+Música.
+
+342
+00:29:17,341 --> 00:29:18,384
+Mira esto.
+
+343
+00:29:19,260 --> 00:29:21,804
+Esto es una planta.
+¿Ves?
+
+344
+00:29:22,138 --> 00:29:24,015
+Y esos son pececitos.
+
+345
+00:29:24,432 --> 00:29:26,559
+No toques.
+
+346
+00:29:26,851 --> 00:29:28,060
+Mira por allá.
+
+347
+00:29:28,436 --> 00:29:29,854
+Esas son hormigas.
+
+348
+00:29:30,688 --> 00:29:33,065
+No son ortigas,
+son hormigas.
+
+349
+00:29:33,524 --> 00:29:35,526
+Esto es un hormiguero.
+
+350
+00:29:36,110 --> 00:29:40,531
+¡Mira! Esos son mis conejos.
+Edwina y Norman.
+
+351
+00:29:40,990 --> 00:29:42,742
+Norman.
+
+352
+00:29:43,034 --> 00:29:44,910
+Apuesto que tienen algunos animales
+asombrosos en tu planeta.
+
+353
+00:29:46,537 --> 00:29:48,247
+Bien, aquí lo tienes.
+
+354
+00:29:48,581 --> 00:29:50,374
+Esta es la Tierra,
+donde estamos ahora.
+
+355
+00:29:50,875 --> 00:29:54,128
+Tú estás aquí.
+Aquí.
+
+356
+00:29:54,503 --> 00:29:56,464
+- Oregón.
+- Oregón.
+
+357
+00:29:57,089 --> 00:29:58,924
+Hogar de los castores,
+famoso por sus cerezas.
+
+358
+00:29:59,175 --> 00:30:01,344
+Castores.
+Cerezas. Datos.
+
+359
+00:30:01,444 --> 00:30:02,970
+Te estoy dando muchísimos datos.
+
+360
+00:30:03,220 --> 00:30:05,389
+Más datos.
+Más datos.
+
+361
+00:30:05,890 --> 00:30:08,142
+¿Quieres ver fotos?
+¿Te gustan las fotos?
+
+362
+00:30:08,434 --> 00:30:09,935
+Tenemos muchas fotos aquí.
+
+363
+00:30:11,187 --> 00:30:12,813
+Un montón.
+
+364
+00:30:13,564 --> 00:30:17,193
+Esta es una foto
+de un oso hormiguero.
+
+365
+00:30:18,235 --> 00:30:20,154
+¿Ves eso?
+Es un oso hormiguero.
+
+366
+00:30:20,488 --> 00:30:23,616
+- Es un mamífero.
+- Datos. Oso hormiguero.
+
+367
+00:30:23,908 --> 00:30:27,328
+- Abisinia, Adams...
+- Cielo santo. Sabes leer.
+
+368
+00:30:31,916 --> 00:30:33,209
+Datos.
+
+369
+00:30:33,250 --> 00:30:35,002
+- Más datos.
+- Ok, no te preocupes.
+
+370
+00:30:37,129 --> 00:30:38,673
+El segundo tomo.
+No hay problema.
+
+371
+00:30:46,681 --> 00:30:49,684
+- Mi cuello.
+- Lo siento.
+
+372
+00:30:50,059 --> 00:30:51,686
+Esto es muy saludable para el cuello.
+
+373
+00:30:52,019 --> 00:30:53,979
+¿Puedes creer que no conduzco
+desde hace 5 años?
+
+374
+00:30:54,230 --> 00:30:55,648
+Yo diría diez.
+
+375
+00:30:55,940 --> 00:30:57,274
+Ya me estoy acordando de todo.
+
+376
+00:30:57,733 --> 00:30:59,694
+¿Sabes lo que mucha gente
+utiliza de noche?
+
+377
+00:30:59,985 --> 00:31:01,862
+- ¿Qué?
+- Los faros.
+
+378
+00:31:03,948 --> 00:31:06,409
+<i>- Así es mucho mejor. Gracias.
+- De nada.</i>
+
+379
+00:31:17,336 --> 00:31:19,213
+Más datos, Stephanie.
+
+380
+00:31:19,255 --> 00:31:21,132
+- ¡Más!
+- No hay más.
+
+381
+00:31:21,465 --> 00:31:23,426
+Ya leíste todo
+lo que hay en la casa.
+
+382
+00:31:25,302 --> 00:31:27,722
+Animal.
+Mamífero, zorrillo.
+
+383
+00:31:29,140 --> 00:31:31,475
+Eso es un contenedor
+vaso para beber.
+
+384
+00:31:31,976 --> 00:31:34,395
+Pasta, sémola,
+spaghetti.
+
+385
+00:31:35,229 --> 00:31:37,565
+Comida. Líquido.
+Salsa para spaghetti.
+
+386
+00:31:37,815 --> 00:31:39,900
+Mira, eso puede que se considere
+gracioso de donde vienes...
+
+387
+00:31:40,109 --> 00:31:41,986
+pero en este planeta se
+considera de mal gusto.
+
+388
+00:31:42,486 --> 00:31:45,948
+Helechos, frutas, naranjas...
+
+389
+00:31:46,282 --> 00:31:48,576
+manzanas, limones, limas.
+
+390
+00:31:48,909 --> 00:31:50,703
+Eso es genial.
+Muchas gracias.
+
+391
+00:31:51,037 --> 00:31:52,538
+Tela.
+Mantel.
+
+392
+00:31:53,164 --> 00:31:55,374
+¡No, mis platos!
+
+393
+00:31:56,042 --> 00:31:57,276
+¡Oh, Dios mío!
+
+394
+00:31:57,376 --> 00:31:59,670
+Mesa para desayunar.
+Estilo contemporáneo.
+
+395
+00:32:01,464 --> 00:32:03,090
+¡Mi vajilla!
+
+396
+00:32:03,132 --> 00:32:04,759
+Numerosos fragmentos.
+
+397
+00:32:05,134 --> 00:32:06,844
+Algunos grandes, otros pequeños.
+
+398
+00:32:07,720 --> 00:32:09,638
+Echa un vistazo a esto.
+Observa.
+
+399
+00:32:10,222 --> 00:32:11,515
+<i>Bienvenidos a bordo.</i>
+
+400
+00:32:11,891 --> 00:32:13,893
+- ¿Ves eso?
+- Datos.
+
+401
+00:32:14,185 --> 00:32:15,686
+Correcto.
+Datos, datos.
+
+402
+00:32:15,770 --> 00:32:16,812
+Bien.
+
+403
+00:32:18,397 --> 00:32:21,567
+Aquí. Sostiene esto.
+Así está muy bien.
+
+404
+00:32:21,609 --> 00:32:23,486
+Y quédate ahí.
+Quédate.
+
+405
+00:32:23,778 --> 00:32:24,987
+<i>En Líneas Aéreas de Alaska...</i>
+
+406
+00:32:25,279 --> 00:32:27,657
+<i>nuestra gente se desvive para brindar
+un mejor viaje a nuestros clientes.</i>
+
+407
+00:32:36,707 --> 00:32:38,084
+Con tu permiso...
+
+408
+00:32:38,459 --> 00:32:40,044
+Sé que nadie va a creerme...
+
+409
+00:32:40,336 --> 00:32:42,254
+y me gustaría que sepan que
+no estoy loca, ¡así que mírame!
+
+410
+00:32:58,437 --> 00:33:00,314
+Datos.
+
+411
+00:33:02,274 --> 00:33:04,318
+Esto es un juego de niños.
+
+412
+00:33:04,694 --> 00:33:06,612
+Busquemos algunas chicas.
+
+413
+00:33:06,946 --> 00:33:08,155
+¿No tenemos que encontrar un robot?
+
+414
+00:33:08,447 --> 00:33:11,867
+Perdona que te lo diga,
+pero te estás volviendo aburrido.
+
+415
+00:33:12,284 --> 00:33:15,121
+Las chicas no son mi fuerte.
+Además tenemos un trabajo que hacer.
+
+416
+00:33:15,454 --> 00:33:17,456
+Como solemos decir en mi país...
+
+417
+00:33:17,707 --> 00:33:20,042
+"el mercado es un hogar aburrido
+para los roedores. "
+
+418
+00:33:20,376 --> 00:33:23,421
+- ¿Tú de dónde eres?
+- Nací en Bakersfield.
+
+419
+00:33:23,796 --> 00:33:25,715
+- Quiero decir tus antepasados.
+- Ah, ellos.
+
+420
+00:33:26,298 --> 00:33:28,259
+De Pittsburgh.
+
+421
+00:33:37,601 --> 00:33:40,021
+<i>Es la bomba de Colgate
+con MFP flúor.</i>
+
+422
+00:33:40,354 --> 00:33:41,814
+<i>La Máxima
+Protección Fluorada.</i>
+
+423
+00:33:42,148 --> 00:33:43,482
+<i>Es una mentira.
+Yo no lo hice.</i>
+
+424
+00:33:43,774 --> 00:33:45,317
+<i>No osaría engañarte,
+Tony. Somos amigos.</i>
+
+425
+00:33:45,651 --> 00:33:47,153
+<i>Claro que somos amigos.</i>
+
+426
+00:33:47,611 --> 00:33:49,238
+<i>No, no lo hice.
+te equivocas.</i>
+
+427
+00:33:49,780 --> 00:33:51,282
+<i>Yo te traje aquí.
+Trabajé contigo.</i>
+
+428
+00:33:51,657 --> 00:33:53,367
+<i>Eres el último ser de este mundo
+que trataría de engañar, tú lo sabes.</i>
+
+429
+00:33:53,701 --> 00:33:55,870
+<i>No me hagas daño.
+Dame una oportunidad.</i>
+
+430
+00:33:56,162 --> 00:33:57,705
+<i>Puedes tomar todo lo que tengo.
+Cualquier cosa.</i>
+
+431
+00:33:58,122 --> 00:34:00,458
+¿Estuviste mirando tele toda la noche?
+
+432
+00:34:01,000 --> 00:34:02,501
+Ya está bien.
+
+433
+00:34:04,628 --> 00:34:06,589
+No, no te levantes.
+Yo recogeré todo esto.
+
+434
+00:34:06,964 --> 00:34:10,384
+¿No has tenido
+bastante de esto?
+
+435
+00:34:10,676 --> 00:34:14,347
+Te baja el CI cuanto más tele ves.
+Hay estudios sobre eso.
+
+436
+00:34:17,600 --> 00:34:20,269
+Vas a convertirte en el primer
+teleadicto extraterrestre...
+
+437
+00:34:20,603 --> 00:34:23,230
+y no estoy bromeando.
+Dame eso. Dame esa cosa.
+
+438
+00:34:31,906 --> 00:34:34,116
+<i>...comiendo muffins ingleses
+Thomases...</i>
+
+439
+00:34:34,450 --> 00:34:36,160
+- ¡Ten piedad!
+- "Ten piedad"...
+
+440
+00:34:36,452 --> 00:34:38,120
+"No llores, pequeña",
+"Sécate esas lágrimas"...
+
+441
+00:34:38,412 --> 00:34:40,706
+y docenas de otros grandes éxitos
+en este gran set de dos LP's.
+
+442
+00:34:41,165 --> 00:34:43,250
+¡Llame ya! Nuestros operadores
+lo atenderán.
+
+443
+00:34:44,377 --> 00:34:46,045
+¿Cansado de llevar la contabilidad
+de su negocio?
+
+444
+00:34:46,379 --> 00:34:48,464
+Simplifique su vida con
+el Contable enlatado.
+
+445
+00:34:48,839 --> 00:34:50,216
+Y si lo pide ahora,
+le enviaremos además...
+
+446
+00:34:50,549 --> 00:34:53,219
+No viajaste millones de kilómetros sólo
+para hacer avisos de televisión, ¿no?
+
+447
+00:34:54,136 --> 00:34:55,971
+<i>- Duracell...
+- Por supuesto que no.</i>
+
+448
+00:34:56,305 --> 00:34:57,932
+Vamos. Hay algo que quiero
+mostrarte afuera.
+
+449
+00:35:00,184 --> 00:35:02,603
+Pájaro. Cuervo.
+Nunca más.
+
+450
+00:35:03,020 --> 00:35:05,189
+Ahora mira.
+Mira.
+
+451
+00:35:05,856 --> 00:35:10,152
+Mira.
+No, no. Allá.
+
+452
+00:35:10,695 --> 00:35:12,154
+¿Ves?
+
+453
+00:35:13,447 --> 00:35:15,449
+Hermoso.
+
+454
+00:35:15,908 --> 00:35:18,911
+- Foco.
+- No. Es el Sol.
+
+455
+00:35:19,537 --> 00:35:21,664
+Hermoso.
+No es el sol.
+
+456
+00:35:22,707 --> 00:35:26,627
+- Hermoso sol.
+- Hermoso.
+
+457
+00:35:27,044 --> 00:35:29,005
+Rinoceronte, tortuga...
+
+458
+00:35:29,338 --> 00:35:31,007
+Volkswagen.
+
+459
+00:35:31,340 --> 00:35:34,176
+Quién diría que con ese gordo
+cuerpecito puedes ver todas esas cosas.
+
+460
+00:35:38,597 --> 00:35:40,099
+Hermoso animal.
+
+461
+00:35:40,391 --> 00:35:42,685
+Mamífero, canino, perro.
+
+462
+00:35:43,644 --> 00:35:45,479
+Perro mestizo.
+
+463
+00:35:45,855 --> 00:35:49,150
+- Beasley.
+- Beasley.
+
+464
+00:35:52,737 --> 00:35:54,322
+¡Beasley, basta!
+
+465
+00:35:54,697 --> 00:35:57,199
+¡Beasley, déjalo!
+¿Qué estás haciendo?
+
+466
+00:35:57,533 --> 00:35:58,492
+¡Basta!
+
+467
+00:35:58,868 --> 00:35:59,785
+¡Ten cuidado!
+
+468
+00:36:02,621 --> 00:36:05,458
+¡Dios mío! ¿Qué sucedió?
+¿Estás bien?
+
+469
+00:36:07,335 --> 00:36:09,378
+¿No te habrás hecho daño verdad?
+¿Estás bien?
+
+470
+00:36:10,004 --> 00:36:11,505
+Di algo.
+
+471
+00:36:13,049 --> 00:36:15,801
+Hermosa Stephanie.
+
+472
+00:36:20,264 --> 00:36:22,892
+"Prototipo S.A.N.T.O.
+número cinco...
+
+473
+00:36:23,225 --> 00:36:26,520
+Nova Robotics. Damon,
+Washington". ¿Eres un robot?
+
+474
+00:36:26,854 --> 00:36:29,065
+- Sí.
+- Pensé que estabas vivo.
+
+475
+00:36:29,357 --> 00:36:31,692
+¡Permití que rompieras mi casa
+en pedazos y sólo eres un robot!
+
+476
+00:36:32,026 --> 00:36:35,529
+Eres una máquina de ese tonto
+laboratorio. Soy tan estúpida.
+
+477
+00:36:35,863 --> 00:36:38,532
+Estúpida: idiota, crédula,
+mentecata...
+
+478
+00:36:38,741 --> 00:36:40,201
+- boba.
+- ¡Cállate!
+
+479
+00:36:40,451 --> 00:36:42,912
+Cállate: Silencio, chitón,
+cierra el pico, basta ya.
+
+480
+00:36:43,204 --> 00:36:45,206
+¿Soy la gran tarada del mundo?
+Te han programado.
+
+481
+00:36:45,498 --> 00:36:48,417
+Tarada del mundo, pava,
+idiota, dolor en el culo.
+
+482
+00:36:49,001 --> 00:36:51,879
+Espero que estés programado para
+pagar el desastre que has hecho.
+
+483
+00:36:56,550 --> 00:36:58,010
+¿Qué tal si hay una recompensa
+para quien recupere esta cosa?
+
+484
+00:36:58,344 --> 00:36:59,845
+Podría mantener tantos
+animales como quisiera.
+
+485
+00:37:00,846 --> 00:37:01,972
+Hola.
+
+486
+00:37:02,264 --> 00:37:04,934
+Me gustaría hablar con algún
+mandamás del laboratorio, por favor.
+
+487
+00:37:05,226 --> 00:37:08,604
+Dr. Mandamás, digo Dr. Marner.
+Creo que esto puede ser algo.
+
+488
+00:37:13,734 --> 00:37:15,027
+<i>- Hola.
+- Hola.</i>
+
+489
+00:37:15,277 --> 00:37:17,238
+<i>Quisiera informarles que
+tengo uno de sus robots.</i>
+
+490
+00:37:18,072 --> 00:37:19,824
+¡Dios!
+
+491
+00:37:20,074 --> 00:37:22,702
+Bien.
+Sí.
+
+492
+00:37:23,536 --> 00:37:25,496
+Escuche...
+
+493
+00:37:26,747 --> 00:37:28,666
+muchas gracias por llamar.
+
+494
+00:37:29,000 --> 00:37:31,210
+Nuestra gente está en camino.
+
+495
+00:37:33,337 --> 00:37:35,423
+¡A los vehículos!
+¡Lo tenemos!
+
+496
+00:37:35,631 --> 00:37:36,841
+¡Muévanse! ¡Muévanse! ¡Muévanse!
+
+497
+00:37:37,133 --> 00:37:40,052
+¡Para hoy, caballeros, para hoy!
+¡Vamos!
+
+498
+00:37:45,850 --> 00:37:49,145
+¡Tenemos que apurarnos!
+Vamos, vamos.
+
+499
+00:37:49,228 --> 00:37:51,605
+Mientras tanto,
+es muy importante...
+
+500
+00:37:51,897 --> 00:37:53,733
+que trate de mantenerse a
+una distancia segura.
+
+501
+00:37:53,983 --> 00:37:55,901
+¿Qué distancia?
+
+502
+00:37:56,235 --> 00:37:58,988
+Bien, vea, está averiado.
+
+503
+00:38:00,531 --> 00:38:03,200
+Tenemos que desmontarlo
+y examinarlo.
+
+504
+00:38:03,451 --> 00:38:04,744
+Es un chichecito un poco bobo.
+
+505
+00:38:05,077 --> 00:38:07,997
+Trate de mantener a todo el mundo
+tan lejos de él como sea posible, ¿Ok?
+
+506
+00:38:08,247 --> 00:38:10,875
+No porque sea peligroso
+ni nada de eso.
+
+507
+00:38:11,208 --> 00:38:13,669
+De cualquier manera, ¿cuánto vale un
+chiche como éste?
+
+508
+00:38:13,919 --> 00:38:16,255
+<i>¿Cuánto vale? No lo sé.
+Unos pocos cientos de dólares quizá.</i>
+
+509
+00:38:16,547 --> 00:38:18,799
+¿No hay recompensa o algo
+como eso por encontrarlo?
+
+510
+00:38:19,133 --> 00:38:23,137
+Bueno, tenemos una visita diaria
+a nuestras instalaciones aquí.
+
+511
+00:38:23,512 --> 00:38:26,557
+<i>Usted sabe, podría conseguirle el
+descuento que hacemos a los estudiantes.</i>
+
+512
+00:38:26,932 --> 00:38:28,976
+- ¡Eh! ¡Se ha ido!
+- ¿Ido?
+
+513
+00:38:29,268 --> 00:38:30,603
+Mamíferos lanosos.
+
+514
+00:38:30,895 --> 00:38:32,563
+Oveja.
+Sweaters, guantes.
+
+515
+00:38:32,855 --> 00:38:35,983
+No se preocupe, ya lo veo.
+Vuelva a sus cabezas nucleares.
+
+516
+00:38:40,780 --> 00:38:43,699
+Eh, Número Cinco,
+¿Qué estás haciendo?
+
+517
+00:38:44,158 --> 00:38:46,077
+Vas a asustar a mis
+animales, payaso.
+
+518
+00:38:46,327 --> 00:38:48,579
+Escucha, vengo de llamar a Nova
+y están viniendo para recogerte.
+
+519
+00:38:48,788 --> 00:38:51,457
+- Te van a poner a punto.
+- ¿Poner a punto? Datos.
+
+520
+00:38:51,791 --> 00:38:54,085
+Te van a desmontar para encontrar
+qué tornillo está flojo.
+
+521
+00:38:54,335 --> 00:38:57,922
+Desmontar: Deshacer, desmantelar,
+disecar, desensamblar.
+
+522
+00:38:58,297 --> 00:38:59,757
+Correcto.
+
+523
+00:39:00,132 --> 00:39:01,592
+¡Saltar!
+
+524
+00:39:02,551 --> 00:39:07,556
+- Mira, es un saltamontes.
+- Saltamontes, Insecto ortóptero.
+
+525
+00:39:08,766 --> 00:39:10,101
+Saltar.
+
+526
+00:39:10,393 --> 00:39:11,894
+Esto es grandioso.
+Ok.
+
+527
+00:39:16,065 --> 00:39:18,234
+Está bien, ya vuelve.
+Vamos.
+
+528
+00:39:18,651 --> 00:39:20,277
+¡Eh!
+
+529
+00:39:22,947 --> 00:39:25,241
+¡Maldición! ¡Tonto!
+Mira lo que has hecho.
+
+530
+00:39:25,449 --> 00:39:26,951
+Error.
+
+531
+00:39:27,243 --> 00:39:29,036
+Saltamontes desmontado.
+
+532
+00:39:29,537 --> 00:39:31,205
+Volver a montar.
+
+533
+00:39:31,664 --> 00:39:33,249
+Volver a montar.
+
+534
+00:39:33,624 --> 00:39:36,585
+No se puede volver a montar.
+Está muerto.
+
+535
+00:39:37,253 --> 00:39:38,754
+¿Muerto?
+
+536
+00:39:39,005 --> 00:39:41,257
+Correcto.
+Muerto como mi abuelo.
+
+537
+00:39:41,799 --> 00:39:45,052
+Volver a montar, Stephanie.
+Volver a montar.
+
+538
+00:39:46,887 --> 00:39:49,849
+Sé que no has entendido.
+
+539
+00:39:50,182 --> 00:39:52,935
+Pero cuando estás muerto,
+estás muerto.
+
+540
+00:39:53,185 --> 00:39:56,689
+Así son las cosas.
+La muerte es para siempre.
+
+541
+00:39:58,149 --> 00:40:02,194
+Aplastar, muerto.
+
+542
+00:40:02,695 --> 00:40:06,157
+¡Desmontar, muerto!
+
+543
+00:40:06,866 --> 00:40:09,952
+¡Desmontar, muerto!
+
+544
+00:40:10,369 --> 00:40:11,829
+Tranquilizate.
+
+545
+00:40:13,289 --> 00:40:15,875
+- No desmontar.
+- ¿Dónde vas?
+
+546
+00:40:18,419 --> 00:40:20,254
+- Por favor, escapar.
+- ¡Oh, Dios mío!
+
+547
+00:40:20,504 --> 00:40:22,631
+¡Eh, tú!
+Sal de mi camioneta.
+
+548
+00:40:22,923 --> 00:40:26,469
+Déjame entrar.
+Déjame entrar.
+
+549
+00:40:26,719 --> 00:40:28,137
+No lo hagas.
+
+550
+00:40:28,679 --> 00:40:30,848
+Abre esa puerta ahora.
+
+551
+00:40:32,850 --> 00:40:34,727
+Sal de mi camioneta,
+ladrón.
+
+552
+00:40:40,024 --> 00:40:43,194
+No, no arranques mi camioneta.
+No sabes cómo conducir.
+
+553
+00:40:53,204 --> 00:40:55,998
+Vuelve aquí con mi camioneta,
+pedazo de lata.
+
+554
+00:40:56,290 --> 00:40:57,541
+No puedes llevarte mi camioneta.
+
+555
+00:41:14,517 --> 00:41:17,144
+¡Será mejor que tu laboratorio
+esté muy bien asegurado...
+
+556
+00:41:17,353 --> 00:41:19,397
+porque tendrán un enorme pleito!
+
+557
+00:41:36,998 --> 00:41:41,377
+Newton, estoy viendo un blip
+en el osciloscopio. Conduce despacio.
+
+558
+00:41:44,255 --> 00:41:45,756
+Lo siento, perdón.
+Perdón.
+
+559
+00:41:46,590 --> 00:41:49,593
+Newton, ya lo tengo.
+Se está moviendo a velocidad extrema.
+
+560
+00:41:58,227 --> 00:42:00,021
+Por el lado derecho de la calle.
+Derecho.
+
+561
+00:42:00,604 --> 00:42:02,898
+Derecho, potestad, justicia, poder.
+
+562
+00:42:03,065 --> 00:42:04,692
+Mi lado, por aquí.
+¡Rápido!
+
+563
+00:42:04,942 --> 00:42:05,776
+- La derecha.
+- Derecha.
+
+564
+00:42:06,068 --> 00:42:07,153
+La derecha.
+
+565
+00:42:12,325 --> 00:42:13,826
+¡Cuidado!
+
+566
+00:42:17,413 --> 00:42:19,290
+¡Mi cocina!
+
+567
+00:42:22,168 --> 00:42:23,169
+¡No!
+
+568
+00:42:25,087 --> 00:42:27,757
+¿Dónde va ella? Pensé que Howard
+le había dicho que esperara.
+
+569
+00:42:28,132 --> 00:42:29,967
+Quién entiende a las chicas.
+
+570
+00:42:31,719 --> 00:42:33,054
+¡Cuidado!
+
+571
+00:42:36,682 --> 00:42:38,934
+¡Estupendo! Buen trabajo, payaso.
+Muchas gracias.
+
+572
+00:42:39,034 --> 00:42:40,019
+Lo siento.
+
+573
+00:42:43,439 --> 00:42:46,150
+Oh, no. ¡Detenlo!
+¡Para ahora!
+
+574
+00:42:47,193 --> 00:42:48,527
+- Gira a la izquierda.
+- ¡Izquierda!
+
+575
+00:42:50,488 --> 00:42:52,448
+¡Gira!
+¡Gira!
+
+576
+00:42:53,282 --> 00:42:54,492
+- ¡Pescado!
+- ¡Cuidado!
+
+577
+00:42:54,700 --> 00:42:56,327
+¡Salmón!
+Sushi.
+
+578
+00:42:56,994 --> 00:42:58,996
+Que haces, Número Cinco,
+nos vamos a matar.
+
+579
+00:42:59,705 --> 00:43:02,249
+- ¿Desmontar?
+- Sí, desmontar por todas partes.
+
+580
+00:43:03,042 --> 00:43:05,044
+Desmontar.
+¡No!
+
+581
+00:43:12,176 --> 00:43:13,844
+¡Escapar! ¡Escapar!
+
+582
+00:43:14,136 --> 00:43:16,514
+¡Huir! ¡Esconderse! ¡Refugiarse!
+
+583
+00:43:16,972 --> 00:43:18,933
+¿De qué tienes miedo?
+¿Qué pasa contigo?
+
+584
+00:43:19,225 --> 00:43:22,019
+Nova Robotics.
+Desmontar. Muerto.
+
+585
+00:43:22,311 --> 00:43:24,605
+Desmontar Número Cinco. Muerto.
+
+586
+00:43:24,705 --> 00:43:26,565
+Pero tú ni puedes morir.
+Eres una máquina.
+
+587
+00:43:26,649 --> 00:43:29,610
+- No.
+- ¿No, no eres una máquina?
+
+588
+00:43:29,944 --> 00:43:32,613
+- Sí.
+- ¿Sí, eres o no eres?
+
+589
+00:43:33,030 --> 00:43:34,573
+- Sí.
+- ¿Sí, qué?
+
+590
+00:43:34,699 --> 00:43:36,409
+Sí, no soy.
+
+591
+00:43:36,909 --> 00:43:38,536
+Realmente estás descompuesto.
+
+592
+00:43:38,661 --> 00:43:41,998
+No descompuesto,
+Stephanie.
+
+593
+00:43:42,540 --> 00:43:47,211
+Número Cinco está vivo.
+
+594
+00:43:49,213 --> 00:43:51,007
+Sólo sigue derecho.
+Sólo sigue derecho.
+
+595
+00:43:51,382 --> 00:43:52,675
+Ok, bien.
+
+596
+00:43:53,092 --> 00:43:54,844
+Nos estamos acercando.
+Ben, nos estamos acercando.
+
+597
+00:43:55,177 --> 00:43:56,387
+Puedo sentirlo,
+puedo sentirlo.
+
+598
+00:43:56,721 --> 00:43:58,472
+¡Allí están! ¿Los ves?
+Están justo ahí.
+
+599
+00:44:01,475 --> 00:44:03,602
+Nova.
+Desmontar.
+
+600
+00:44:03,686 --> 00:44:05,104
+Muerto.
+Desmontar Número Cinco.
+
+601
+00:44:05,354 --> 00:44:06,939
+Muerto.
+
+602
+00:44:07,398 --> 00:44:10,401
+¡Chica, chica, ven rápido!
+¡Chica, peligro! ¡Ven!
+
+603
+00:44:10,501 --> 00:44:12,278
+No, no desmontar.
+
+604
+00:44:12,570 --> 00:44:14,989
+No desmontar
+Número Cinco.
+
+605
+00:44:15,781 --> 00:44:17,199
+¡Ven, tú!
+
+606
+00:44:17,950 --> 00:44:20,036
+¿De qué planeta viene este tipo?
+
+607
+00:44:20,494 --> 00:44:22,538
+No desmontar.
+
+608
+00:44:22,705 --> 00:44:24,540
+Número Cinco, no tengas miedo.
+
+609
+00:44:24,749 --> 00:44:27,209
+Espera aquí un segundo.
+Vuelvo enseguida.
+
+610
+00:44:33,841 --> 00:44:36,969
+Abajo, Número Uno.
+Abajo. Muy bien.
+
+611
+00:44:37,261 --> 00:44:39,472
+Con cuidado. Moviéndote con cuidado.
+
+612
+00:44:39,555 --> 00:44:41,390
+Vaya, otro robot.
+
+613
+00:44:41,599 --> 00:44:43,559
+¿Cuántos de estos tienen?
+
+614
+00:44:43,601 --> 00:44:46,145
+- ¿Eres una chica, no?
+- Sí, hasta donde sé.
+
+615
+00:44:46,604 --> 00:44:49,357
+Hola.
+¿Cómo estás?
+
+616
+00:44:49,774 --> 00:44:51,776
+Tu hermanito está escondido
+en mi camioneta.
+
+617
+00:44:52,109 --> 00:44:54,403
+He visto en mi vida
+algunos conductores extraños...
+
+618
+00:44:54,737 --> 00:44:57,448
+pero tú te llevas todos los premios.
+
+619
+00:44:57,698 --> 00:45:00,409
+¿Yo? Háblale a tu robot.
+Él fue quien conducía.
+
+620
+00:45:00,701 --> 00:45:02,662
+¿Has dicho que el robot
+conducía la camioneta?
+
+621
+00:45:02,953 --> 00:45:05,498
+Sí, escuchaste bien, amiguito.
+Es exactamente lo que estoy diciendo.
+
+622
+00:45:05,831 --> 00:45:08,334
+Pavadas, su historia no tiene
+ni pies ni cabeza.
+
+623
+00:45:08,626 --> 00:45:10,252
+Eh, yo estaba ahí, ¿ok?
+
+624
+00:45:10,586 --> 00:45:12,922
+¿Estás segura que no movías
+el volante o algo como eso?
+
+625
+00:45:13,214 --> 00:45:14,965
+Sí, me encanta conducir
+hacia los acantilados.
+
+626
+00:45:15,299 --> 00:45:17,551
+- Mi robot no puede conducir.
+- ¿Me llamas mentirosa?
+
+627
+00:45:17,885 --> 00:45:21,722
+No, pero quizá tienes amnesia.
+
+628
+00:45:24,433 --> 00:45:26,769
+¡Newton! Estamos desperdiciando
+tiempo muy valioso.
+
+629
+00:45:26,869 --> 00:45:29,063
+Para que se usan estos muchachos,
+¿puedes decirme?
+
+630
+00:45:29,355 --> 00:45:31,732
+- Eso es una mierda secreta.
+- Tal cual me lo figuraba.
+
+631
+00:45:31,983 --> 00:45:34,110
+Doctora Amor, me gustaría
+recuperar mi robot.
+
+632
+00:45:34,402 --> 00:45:36,821
+Sí, él lo sabe,
+pero está asustado.
+
+633
+00:45:37,113 --> 00:45:39,031
+Es una máquina.
+No puede asustarse.
+
+634
+00:45:39,323 --> 00:45:41,325
+Ni ponerse alegre.
+Ni triste.
+
+635
+00:45:41,575 --> 00:45:44,829
+- Solamente procesa programas.
+- ¿Entonces cómo se explica eso?
+
+636
+00:45:46,038 --> 00:45:47,665
+"Número 5, VIVO,
+viviendo"
+
+637
+00:45:47,748 --> 00:45:50,334
+"Continúa,
+Sobrevive"
+
+638
+00:45:50,543 --> 00:45:51,961
+¿Ves?
+
+639
+00:45:52,253 --> 00:45:54,046
+Está asustado, cree que si lo
+desmontas va a morir.
+
+640
+00:45:54,338 --> 00:45:55,923
+- ¿Dónde escuchaste eso?
+- Número Cinco me lo ha dicho.
+
+641
+00:45:56,215 --> 00:45:57,758
+Y te lo diría a ti si sólo
+hablaras con él.
+
+642
+00:45:58,050 --> 00:45:59,593
+Eso es lo que he tratado
+de hacer por...
+
+643
+00:45:59,927 --> 00:46:02,013
+No, quiero decir con tu boca.
+Observa.
+
+644
+00:46:02,596 --> 00:46:04,098
+Ok, Ben,
+éste es el plan.
+
+645
+00:46:04,140 --> 00:46:05,433
+¡Número Cinco!
+
+646
+00:46:05,599 --> 00:46:07,101
+¡Número Cinco!
+Sal. No te preocupes.
+
+647
+00:46:07,309 --> 00:46:08,436
+- ¿Está todo bien?
+- Está bien.
+
+648
+00:46:08,728 --> 00:46:10,521
+Estos muchachos no van a
+lastimarte. Son amigos.
+
+649
+00:46:10,896 --> 00:46:13,607
+- ¿No desmontar?
+- No, no.
+
+650
+00:46:13,899 --> 00:46:15,568
+Ellos sólo quieren
+hablar contigo.
+
+651
+00:46:21,574 --> 00:46:23,617
+Ven hacia adelante.
+¿Te recuerdas de adelante?
+
+652
+00:46:24,035 --> 00:46:26,078
+- Adelante.
+- Eso es, ven.
+
+653
+00:46:26,412 --> 00:46:28,289
+No puedo creerlo.
+La obedece a ella, no a nosotros.
+
+654
+00:46:28,622 --> 00:46:30,666
+No salgo de mi asombro.
+
+655
+00:46:30,916 --> 00:46:32,126
+¡Ok!
+
+656
+00:46:32,752 --> 00:46:35,379
+Ahora sólo diles lo que
+me has dicho a mí.
+
+657
+00:46:36,005 --> 00:46:39,008
+Número Cinco
+no sólo robot.
+
+658
+00:46:39,759 --> 00:46:41,510
+¡Allí está!
+
+659
+00:46:43,554 --> 00:46:45,473
+¡Muévanse! Muévanse!
+
+660
+00:46:46,265 --> 00:46:47,725
+¡Salgan ya!
+
+661
+00:46:48,017 --> 00:46:50,478
+¡Vamos! ¡Vamos! ¡Vamos!
+¡Hoy, caballeros, hoy!
+
+662
+00:46:52,438 --> 00:46:54,482
+- ¡Abajo, chica!
+- ¿Qué, están locos?
+
+663
+00:47:04,283 --> 00:47:05,951
+¡Alto! Por favor.
+
+664
+00:47:06,243 --> 00:47:08,120
+Tengo autorización.
+Tengo autorización.
+
+665
+00:47:08,663 --> 00:47:10,164
+¡Quédese abajo!
+
+666
+00:47:10,247 --> 00:47:11,582
+¡Deja de hacer eso!
+
+667
+00:47:11,666 --> 00:47:13,959
+¿Crees que me divierte hacer esto?
+
+668
+00:47:30,518 --> 00:47:32,228
+¡Ve!
+
+669
+00:47:42,238 --> 00:47:44,573
+¡No, deténganse!
+
+670
+00:47:44,824 --> 00:47:46,409
+¡Stephanie!
+
+671
+00:47:48,536 --> 00:47:50,413
+¡Lo van a matar!
+
+672
+00:47:50,454 --> 00:47:52,164
+¡Alto el fuego!
+
+673
+00:47:52,748 --> 00:47:54,750
+¡Maldición, paren!
+¡No disparen!
+
+674
+00:47:55,042 --> 00:47:56,919
+¡Alto el fuego!
+
+675
+00:48:00,089 --> 00:48:02,216
+¡Número Cinco vivo!
+
+676
+00:48:03,551 --> 00:48:05,052
+¡Stephanie!
+
+677
+00:48:05,094 --> 00:48:07,054
+Número Cinco,
+lo siento.
+
+678
+00:48:07,763 --> 00:48:10,391
+Steph-an-ie...
+
+679
+00:48:10,558 --> 00:48:12,059
+Lo estás paralizando
+
+680
+00:48:12,643 --> 00:48:15,896
+Corté su energía por completo.
+Ahora pueden cargarlo en la camioneta.
+
+681
+00:48:16,188 --> 00:48:17,898
+Qué diablos pasa con ustedes...
+
+682
+00:48:18,065 --> 00:48:19,734
+idiotas de cuatro ojos.
+
+683
+00:48:19,984 --> 00:48:21,319
+Que imbécil.
+
+684
+00:48:21,610 --> 00:48:23,237
+Escuché eso.
+
+685
+00:48:23,529 --> 00:48:26,115
+¡Esperen un minuto! ¡Esperen un minuto!
+¿Qué hacen? ¿Dónde lo llevan?
+
+686
+00:48:26,490 --> 00:48:27,533
+Ok, muchachos quiero que...
+
+687
+00:48:27,908 --> 00:48:28,909
+¿El?, no es un él.
+
+688
+00:48:29,327 --> 00:48:32,163
+Es sólo cables y varios
+mecanismos y otros tales como...
+
+689
+00:48:32,455 --> 00:48:34,623
+varios mecanismos y
+aparatos que forman su máquina...
+
+690
+00:48:34,874 --> 00:48:36,459
+<i>...está en manos de Dios..</i>
+
+691
+00:48:36,792 --> 00:48:38,169
+Lo tienes que poner
+a funcionar de nuevo.
+
+692
+00:48:38,461 --> 00:48:40,588
+Antes estaba hablando
+como una persona real.
+
+693
+00:48:40,838 --> 00:48:42,006
+¿No lo puedes ver?
+
+694
+00:48:42,423 --> 00:48:44,258
+Todo lo que pude ver fue que
+algo mecánico...
+
+695
+00:48:44,550 --> 00:48:45,926
+se descompuso y yo
+lo voy a arreglar, ¿ok?
+
+696
+00:48:46,218 --> 00:48:47,762
+¡Muy bien! Repáralo, Einstein.
+
+697
+00:48:48,095 --> 00:48:49,263
+Eso planeo.
+
+698
+00:48:49,597 --> 00:48:51,098
+Y me llamo Crosby.
+Newton Crosby.
+
+699
+00:48:51,349 --> 00:48:52,683
+- Stephanie Speck.
+- Mucho gusto.
+
+700
+00:48:52,933 --> 00:48:53,851
+Lo mismo digo.
+
+701
+00:48:54,310 --> 00:48:55,394
+- ¿Ben? ¿Ben?
+- ¡Señor! ¡Stat!
+
+702
+00:48:55,728 --> 00:48:57,229
+Quiero que vayas con Número Cinco
+y que te asegures que no le...
+
+703
+00:48:57,563 --> 00:48:58,773
+borren la memoria.
+¿Entendiste?
+
+704
+00:48:59,065 --> 00:49:00,274
+- Absolutamente señor.
+- Ok.
+
+705
+00:49:00,524 --> 00:49:01,817
+Adiós, mujer boba.
+
+706
+00:49:02,193 --> 00:49:04,236
+Disfruté repetidamente
+tirándote al suelo.
+
+707
+00:49:04,612 --> 00:49:05,738
+No fue un error.
+Stat.
+
+708
+00:49:07,865 --> 00:49:09,325
+Puedes llamarme si quieres.
+
+709
+00:49:09,950 --> 00:49:11,160
+¿Llamarte?
+
+710
+00:49:11,410 --> 00:49:13,079
+Para hacerme saber
+si Número Cinco está bien.
+
+711
+00:49:13,954 --> 00:49:15,581
+Ok, puede que lo haga.
+
+712
+00:49:15,915 --> 00:49:17,625
+Bien, no me
+hagas favores, Jack.
+
+713
+00:49:27,343 --> 00:49:28,386
+Entonces allí estábamos.
+
+714
+00:49:28,678 --> 00:49:30,012
+Justo en la cumbre del
+Monte Santa Elena...
+
+715
+00:49:30,304 --> 00:49:32,932
+- y se nos pincharon dos neumáticos.
+- Dos, eso es malo.
+
+716
+00:49:33,224 --> 00:49:35,142
+Hazel corría como una loca
+por el terreno del estacionamiento.
+
+717
+00:49:35,476 --> 00:49:36,894
+Hazel.
+
+718
+00:49:37,228 --> 00:49:38,312
+<i>Ella agitaba su tarjeta de crédito...</i>
+
+719
+00:49:40,690 --> 00:49:41,983
+Es la vida.
+Es la vida.
+
+720
+00:49:42,316 --> 00:49:44,276
+Muy, muy gracioso
+nombre americano, Hazel.
+
+721
+00:49:45,236 --> 00:49:48,197
+Bueno, seguramente que no lo
+escuchas muy a menudo.
+
+722
+00:49:48,489 --> 00:49:50,116
+Nunca lo había oído
+antes de conocerla.
+
+723
+00:49:50,408 --> 00:49:53,119
+Todo excepto por Witchhazel,
+que creo fue su nombre más tarde.
+
+724
+00:49:55,579 --> 00:49:57,915
+- Pensé que era una nuez.
+- Es un nombre antiguo.
+
+725
+00:49:57,999 --> 00:49:59,458
+Es un antiguo nombre de familia.
+
+726
+00:49:59,500 --> 00:50:00,793
+Eran de algún
+lugar de Europa...
+
+727
+00:50:01,043 --> 00:50:03,963
+- y hay siempre una Hazel en ella.
+- En su familia.
+
+728
+00:50:05,297 --> 00:50:07,633
+Adivino que hay siempre alguna
+Hazel en Europa.
+
+729
+00:50:10,302 --> 00:50:13,347
+Ella estaba muy ocupada tratando
+de comprar alguna rueda de repuesto.
+
+730
+00:50:14,473 --> 00:50:17,476
+Ella mostraba su doc. de identidad para
+probar que los cheques eran buenos...
+
+731
+00:50:17,518 --> 00:50:19,520
+como si estuviera en
+una sucursal del banco.
+
+732
+00:50:20,980 --> 00:50:24,608
+Incluso trató de cambiar una rueda por
+algunos souvenirs que compramos.
+
+733
+00:50:25,151 --> 00:50:27,486
+Todos los cuales eran hechos
+de cenizas del volcán...
+
+734
+00:50:29,030 --> 00:50:31,449
+¿Alguna vez compraste un trozo de ceniza?
+
+735
+00:50:34,702 --> 00:50:36,787
+Por supuesto nadie iba a venderle
+una rueda de repuesto...
+
+736
+00:50:37,330 --> 00:50:38,831
+luego de que hubiésemos contado
+lo que nos había sucedido.
+
+737
+00:50:39,206 --> 00:50:40,916
+Especialmente por la manera
+como ella lo contaba.
+
+738
+00:50:41,292 --> 00:50:43,085
+Y estaba tratando de convencerlos
+de que yo no era un mal conductor...
+
+739
+00:50:43,419 --> 00:50:44,628
+Lo cual es cierto.
+
+740
+00:50:44,920 --> 00:50:48,007
+Pero, ella lo hacía contándoles
+lo angosta que era la ruta.
+
+741
+00:50:48,299 --> 00:50:49,800
+Tú sabes, y cuántas curvas y
+cuántas rocas había...
+
+742
+00:50:50,092 --> 00:50:51,552
+y cuán grandes y afiladas eran.
+
+743
+00:50:51,844 --> 00:50:53,637
+Y todo el tiempo yo sabía
+lo que esa gente estaba pensando.
+
+744
+00:50:53,929 --> 00:50:55,765
+Por qué tenían que bajar por la
+misma ruta que acabábamos de subir...
+
+745
+00:51:31,175 --> 00:51:32,677
+- ¿Señor?
+- ¿Sí, señor?
+
+746
+00:51:32,777 --> 00:51:33,803
+¿Señor?
+
+747
+00:51:34,720 --> 00:51:36,180
+¡No puedo creerlo!
+
+748
+00:51:36,847 --> 00:51:38,808
+No puede dispararnos
+con ese láser, ¿verdad?
+
+749
+00:51:38,849 --> 00:51:40,101
+No sabría decirlo.
+
+750
+00:51:40,393 --> 00:51:43,062
+- ¿Me matará si me detengo?
+- ¿Quién lo sabe?
+
+751
+00:51:43,562 --> 00:51:45,106
+¿Me matará si no me detengo?
+
+752
+00:51:45,147 --> 00:51:46,816
+Otra vez ni idea.
+
+753
+00:51:46,941 --> 00:51:48,317
+Me detendré.
+
+754
+00:51:50,528 --> 00:51:51,904
+Buena elección.
+
+755
+00:51:51,946 --> 00:51:54,907
+Número Cinco furioso,
+irritado, colérico.
+
+756
+00:51:55,533 --> 00:51:57,660
+Quieto ahí.
+
+757
+00:51:59,704 --> 00:52:01,956
+Colt 45.
+Semi-automática.
+
+758
+00:52:02,999 --> 00:52:04,667
+Plastilina.
+
+759
+00:52:04,709 --> 00:52:06,002
+¿Qué hacemos ahora?
+
+760
+00:52:06,419 --> 00:52:10,047
+No sé usted, pero lo que es yo
+planeo gritar y correr.
+
+761
+00:52:10,548 --> 00:52:11,590
+Buena respuesta.
+
+762
+00:52:21,100 --> 00:52:22,727
+¿Qué está haciendo?
+
+763
+00:53:00,056 --> 00:53:01,932
+Ahí va. Muy bien.
+
+764
+00:53:02,558 --> 00:53:03,768
+Usted ganó esa.
+
+765
+00:53:21,952 --> 00:53:24,288
+¡Hola, cariño!
+¿Qué hay para cenar?
+
+766
+00:53:46,560 --> 00:53:47,895
+¡Bingo!
+
+767
+00:53:55,111 --> 00:53:57,279
+<i>Practice, Easy Three,
+en tercer y cuarto lugar.</i>
+
+768
+00:53:57,613 --> 00:53:59,615
+<i>Lucky es séptimo y
+Pacer en último lugar.</i>
+
+769
+00:53:59,949 --> 00:54:01,993
+<i>Ahora es Double Trouble quien
+se mueve por afuera...</i>
+
+770
+00:54:02,284 --> 00:54:05,079
+<i>y Practice justo detrás.
+Jimmy's Folly está llamando...</i>
+
+771
+00:54:05,496 --> 00:54:08,207
+<i>Sirviendo al diablo
+y sobre él.</i>
+
+772
+00:54:08,624 --> 00:54:09,917
+<i>Y el diablo...</i>
+
+773
+00:55:02,511 --> 00:55:03,679
+¡Listos, apunten!
+
+774
+00:55:05,306 --> 00:55:06,640
+¿Qué sucede?
+
+775
+00:55:09,352 --> 00:55:11,729
+Espero que hayas sacado
+la hierba de la guantera.
+
+776
+00:55:12,647 --> 00:55:14,690
+¿Pasa algo malo, oficial?
+
+777
+00:55:15,691 --> 00:55:17,943
+Tiene que haber una explicación
+lógica para todo esto.
+
+778
+00:55:18,527 --> 00:55:21,238
+Podría ser, si fue programado
+para pensar que está vivo...
+
+779
+00:55:21,447 --> 00:55:22,907
+entonces podría actuar como vivo.
+
+780
+00:55:23,157 --> 00:55:25,618
+Puede que hayas creado
+otro monstruo como "Frankfurter".
+
+781
+00:55:26,118 --> 00:55:28,287
+Parezco la clase de hombre
+que puede realmente oír...
+
+782
+00:55:28,537 --> 00:55:30,915
+Howard, pienso que está sucediendo
+algo increíble.
+
+783
+00:55:31,165 --> 00:55:33,250
+Lo que está sucediendo es que
+tenemos un alerta roja entre manos.
+
+784
+00:55:33,668 --> 00:55:34,627
+No, no es peligroso.
+
+785
+00:55:34,835 --> 00:55:36,462
+Sólo tenemos que encontrar a Número
+Cinco y obtener algunas respuestas.
+
+786
+00:55:36,712 --> 00:55:37,880
+Hay sólo una respuesta.
+
+787
+00:55:38,339 --> 00:55:40,299
+Está bien, hacerlo desaparecer
+de la faz de la tierra, ¿no?
+
+788
+00:55:40,883 --> 00:55:42,259
+¿Cuántos chicos tiene?
+
+789
+00:55:42,968 --> 00:55:43,928
+Ninguno.
+
+790
+00:55:44,011 --> 00:55:45,221
+Bien, déjeme decirle algo Doctor.
+
+791
+00:55:45,321 --> 00:55:48,057
+Tengo tres.
+Tres pequeños Schroeders.
+
+792
+00:55:48,391 --> 00:55:50,309
+Y quiero que ellos sean adultos,
+no asados.
+
+793
+00:55:50,559 --> 00:55:52,311
+Por lo tanto no me diga
+nada de su mierda.
+
+794
+00:55:52,645 --> 00:55:54,355
+Habiéndose dicho esto, pienso
+que debemos alertar a los medios.
+
+795
+00:55:54,647 --> 00:55:56,148
+Desde ahora Schroeder
+va a manejar esto...
+
+796
+00:55:56,482 --> 00:55:57,525
+y ustedes se quedarán en su oficina.
+
+797
+00:55:57,566 --> 00:55:58,609
+Howard, esto es ridículo.
+
+798
+00:55:58,651 --> 00:56:00,361
+Piensa en esto como un ensayo
+de campo en escala real.
+
+799
+00:56:00,403 --> 00:56:01,988
+Dejen su oficina y pierden su trabajo.
+
+800
+00:56:02,071 --> 00:56:03,864
+Howard, tenemos que colocar
+algunos bloqueos de rutas...
+
+801
+00:56:04,115 --> 00:56:05,282
+y voy a necesitar algunos Hueys.
+
+802
+00:56:05,491 --> 00:56:06,450
+¿Algunos qué?
+
+803
+00:56:06,701 --> 00:56:08,911
+Helicópteros, Howard.
+¡Jesucristo!
+
+804
+00:56:09,011 --> 00:56:11,247
+- Pensé que eran choppers.
+- Ahora se los llama Hueys.
+
+805
+00:56:11,330 --> 00:56:12,915
+Bien, ¿por qué no me notificaron?
+
+806
+00:56:18,212 --> 00:56:19,672
+Ok, ahora escúchame...
+
+807
+00:56:32,018 --> 00:56:34,020
+- Stephanie Speck.
+- Sí.
+
+808
+00:56:34,353 --> 00:56:35,438
+Somos de KJMB Noticias.
+
+809
+00:56:35,521 --> 00:56:37,356
+¿Puede contarnos algo
+acerca del robot de Nova?
+
+810
+00:56:37,732 --> 00:56:39,734
+- ¿Estuvo asustada?
+- No, no.
+
+811
+00:56:39,859 --> 00:56:41,610
+<i>¿Trató de molestarla
+de alguna manera?</i>
+
+812
+00:56:41,861 --> 00:56:43,571
+<i>No, no es ese tipo de robot.</i>
+
+813
+00:56:43,671 --> 00:56:46,157
+<i>¿Sabe que hay una recompensa
+de 25.000 dólares?</i>
+
+814
+00:56:46,449 --> 00:56:47,950
+<i>No, no sé nada acerca de eso.</i>
+
+815
+00:56:47,992 --> 00:56:49,869
+<i>No sé dónde está.
+Por favor, déjenme sola.</i>
+
+816
+00:56:50,161 --> 00:56:51,454
+<i>¿Por qué no recurrió
+a la policía?</i>
+
+817
+00:56:52,204 --> 00:56:53,998
+Sí,... tú sabes dónde está.
+
+818
+00:56:55,499 --> 00:56:58,836
+Y por 25 mil dólares
+yo también voy a saber dónde está.
+
+819
+00:57:07,261 --> 00:57:08,846
+¿Frank?
+
+820
+00:57:11,140 --> 00:57:12,767
+¿Eres tú, Frank?
+
+821
+00:57:13,309 --> 00:57:15,519
+Te lo advierto,
+estoy armada y soy peligrosa.
+
+822
+00:57:20,149 --> 00:57:23,611
+Disfraz, camuflaje.
+¡Hola!
+
+823
+00:57:23,986 --> 00:57:26,280
+¡Número Cinco!
+¿Te escapaste?
+
+824
+00:57:26,614 --> 00:57:27,865
+Sí.
+
+825
+00:57:28,074 --> 00:57:29,533
+¡No puedes quedarte aquí!
+¡Te encontrarán!
+
+826
+00:57:29,909 --> 00:57:32,870
+Stephanie.
+Color cambiado.
+
+827
+00:57:36,123 --> 00:57:41,045
+Atractiva,
+lindo software.
+
+828
+00:57:42,129 --> 00:57:44,131
+Realmente no hablas
+como una máquina.
+
+829
+00:57:44,548 --> 00:57:47,385
+Vivo, Stephanie.
+Número Cinco vivo.
+
+830
+00:57:47,802 --> 00:57:49,220
+Sí, sé que piensas
+que estás vivo...
+
+831
+00:57:49,553 --> 00:57:51,305
+pero esos muchachos que te construyeron
+dicen que no es posible.
+
+832
+00:57:51,639 --> 00:57:53,224
+Ya no sé más qué pensar.
+
+833
+00:57:53,557 --> 00:57:54,850
+Lo que sé es que aquí
+no es seguro para ti.
+
+834
+00:57:55,184 --> 00:57:56,644
+Vamos.
+Vete de aquí.
+
+835
+00:57:58,562 --> 00:58:02,733
+Soledad, aislamiento.
+Solo.
+
+836
+00:58:03,234 --> 00:58:05,861
+¡Número Cinco, vamos!
+
+837
+00:58:06,529 --> 00:58:08,864
+Ermitaño solitario.
+
+838
+00:58:09,240 --> 00:58:10,700
+Número Cinco, por favor.
+
+839
+00:58:11,075 --> 00:58:13,411
+¿Si fuera a la cárcel, quién
+va a cuidar a mis animales?
+
+840
+00:58:13,911 --> 00:58:15,538
+Seguro que tú no lo harás.
+
+841
+00:58:16,414 --> 00:58:18,040
+¿Qué estás haciendo?
+
+842
+00:58:18,374 --> 00:58:20,710
+"Una lata de sopa,
+una comida en sí misma".
+
+843
+00:58:22,378 --> 00:58:25,548
+Está bien, puedes quedarte,
+pero sólo por esta noche.
+
+844
+00:58:25,631 --> 00:58:26,590
+¡Excelente!
+
+845
+00:58:26,716 --> 00:58:28,634
+Y si te atrapan
+yo no te conozco.
+
+846
+00:58:28,884 --> 00:58:30,177
+Está bien.
+
+847
+00:58:30,469 --> 00:58:31,679
+Ok, Ben, hagámoslo.
+
+848
+00:58:32,346 --> 00:58:34,765
+Este es el primer vehículo
+que he robado en los EEUU.
+
+849
+00:58:35,016 --> 00:58:36,142
+Yo también. Es emocionante, ¿no?
+
+850
+00:58:36,392 --> 00:58:37,935
+Con una emoción como ésta,
+¿quién necesita enemas?
+
+851
+00:58:38,185 --> 00:58:39,395
+Mira Ben, estamos haciendo
+lo correcto.
+
+852
+00:58:39,687 --> 00:58:41,564
+Si destrozan a Número Cinco, nunca
+descubriremos qué ha sucedido.
+
+853
+00:58:42,231 --> 00:58:44,775
+¡Dr. Marner!
+
+854
+00:58:45,109 --> 00:58:46,902
+Sabía que intentarían esto.
+
+855
+00:58:47,236 --> 00:58:48,529
+No van a hacerlo, compañeros.
+
+856
+00:58:48,821 --> 00:58:50,573
+Hay soldados allá afuera
+con bazukas y helicópteros...
+
+857
+00:58:50,823 --> 00:58:52,533
+o cómo diablos los llaman ahora.
+
+858
+00:58:52,867 --> 00:58:55,661
+Howard, de cualquier modo trataremos.
+Eres un científico, tú entiendes.
+
+859
+00:58:55,953 --> 00:58:57,788
+Soy un hombre de negocios.
+Ya no soy un científico.
+
+860
+00:58:58,080 --> 00:58:59,040
+Maldición, Howard.
+
+861
+00:58:59,332 --> 00:59:01,709
+Hace 20 años nos hubieras
+liderado en esta situación.
+
+862
+00:59:01,917 --> 00:59:03,294
+Los tiempos han cambiado.
+
+863
+00:59:03,502 --> 00:59:04,962
+Eso fue antes
+y esto es ahora.
+
+864
+00:59:05,254 --> 00:59:07,381
+Está bien, ahora vengan.
+Volvamos arriba.
+
+865
+00:59:08,090 --> 00:59:09,675
+Al diablo, Newton.
+
+866
+00:59:10,134 --> 00:59:12,553
+Démosle a la bolsa.
+Mañana será otro día.
+
+867
+00:59:12,928 --> 00:59:14,388
+No.
+
+868
+00:59:15,848 --> 00:59:17,391
+No.
+
+869
+00:59:17,683 --> 00:59:19,518
+No. Me voy.
+
+870
+00:59:20,978 --> 00:59:22,563
+Howard, dispárame
+si tienes que hacerlo.
+
+871
+00:59:22,855 --> 00:59:23,898
+No pienses que no lo haré.
+
+872
+00:59:24,190 --> 00:59:25,483
+Vamos, Howard,
+sabes que no lo harás.
+
+873
+00:59:25,691 --> 00:59:26,651
+Rama, Señor Rama.
+
+874
+00:59:27,234 --> 00:59:28,736
+Señor Rama,
+Señor Rama, concédeme mi deseo.
+
+875
+00:59:30,571 --> 00:59:32,031
+Está bien, no lo haré.
+
+876
+00:59:32,365 --> 00:59:33,991
+Gracias. Vamos, Ben,
+salgamos de aquí.
+
+877
+00:59:34,241 --> 00:59:35,242
+Muy bien.
+
+878
+00:59:37,453 --> 00:59:40,373
+De cualquier manera no importa, las
+puertas están selladas electrónicamente.
+
+879
+00:59:40,665 --> 00:59:41,499
+No estés tan seguro.
+
+880
+00:59:46,462 --> 00:59:48,506
+Entonces tendrás
+que pasar sobre mí.
+
+881
+00:59:48,589 --> 00:59:50,007
+Será de la manera
+que deba ser.
+
+882
+00:59:50,049 --> 00:59:51,592
+Esto va a ser
+muy desagradable.
+
+883
+00:59:52,051 --> 00:59:54,220
+Así es como obtuve mi fortuna.
+
+884
+01:00:26,794 --> 01:00:27,795
+Yeah.
+
+885
+01:00:59,785 --> 01:01:01,495
+¡Muy bien!
+
+886
+01:01:02,038 --> 01:01:03,456
+Grandioso.
+
+887
+01:01:03,831 --> 01:01:05,624
+Eh, gracias.
+
+888
+01:01:06,334 --> 01:01:08,711
+Ok, desconecta la TV.
+
+889
+01:01:09,003 --> 01:01:10,588
+- Es hora de dormir.
+- No.
+
+890
+01:01:17,011 --> 01:01:19,680
+No, apaga la TV.
+Es hora de ir a la cama.
+
+891
+01:01:20,097 --> 01:01:23,351
+Vamos Steph, anímate.
+Hagamos unos giros.
+
+892
+01:01:26,937 --> 01:01:30,441
+- Son las tres de la mañana.
+- Es temprano.
+
+893
+01:01:30,733 --> 01:01:32,193
+Quiero decir,
+¿nunca es suficiente para ti?
+
+894
+01:01:32,485 --> 01:01:34,820
+Lucha libre, Carrera de patinaje,
+Jimmy Swaggert...
+
+895
+01:01:35,154 --> 01:01:36,906
+Los Tres Chiflados.
+Date un descanso.
+
+896
+01:01:37,156 --> 01:01:39,784
+Larry, Curly, Moe.
+
+897
+01:01:40,951 --> 01:01:44,288
+Hey, ¿sabes qué?
+No bailas mal.
+
+898
+01:01:44,538 --> 01:01:45,956
+Loco por el baile.
+
+899
+01:01:49,502 --> 01:01:51,128
+- Gran final.
+- Está bien.
+
+900
+01:01:51,462 --> 01:01:53,839
+Y luego me voy a la cama
+y en la mañana...
+
+901
+01:01:54,173 --> 01:01:56,050
+tendrás que encontrar
+un nuevo hogar.
+
+902
+01:01:56,258 --> 01:01:58,803
+Este es hogar.
+Hogar de Stephanie.
+
+903
+01:01:59,345 --> 01:02:00,971
+Hogar de Número Cinco.
+
+904
+01:02:01,347 --> 01:02:03,099
+Número Cinco, no sabes
+lo que estás diciendo.
+
+905
+01:02:03,849 --> 01:02:06,018
+Número Cinco sabe.
+
+906
+01:02:13,359 --> 01:02:15,319
+"Más que una mujer. "
+
+907
+01:02:17,571 --> 01:02:20,408
+"Más que una mujer para mí. "
+
+908
+01:02:20,700 --> 01:02:22,201
+Oh, Número Cinco.
+
+909
+01:02:26,706 --> 01:02:28,833
+"Más que una mujer para mí. "
+
+910
+01:02:39,218 --> 01:02:41,220
+<i>Canturrearé</i>
+
+911
+01:02:41,971 --> 01:02:44,265
+<i>Una pequeña canción
+acerca de la luna</i>
+
+912
+01:02:45,850 --> 01:02:48,728
+<i>Y cuando haya terminado
+Con mi canturreo</i>
+
+913
+01:02:49,186 --> 01:02:51,063
+<i>Caeré sobre mis rodillas</i>
+
+914
+01:02:51,355 --> 01:02:54,066
+<i>Mi vida, mi amor, mi todo</i>
+
+915
+01:02:55,901 --> 01:03:00,072
+Ok, para hacer estos
+panqueques esponjosos y dorados...
+
+916
+01:03:00,448 --> 01:03:03,993
+agregue harina, leche y huevos.
+
+917
+01:03:12,752 --> 01:03:15,171
+Mezcle completamente.
+
+918
+01:03:20,551 --> 01:03:22,053
+Todavía grumoso.
+
+919
+01:03:28,309 --> 01:03:29,727
+Maravilloso.
+
+920
+01:03:30,728 --> 01:03:32,730
+Para papas crujientes,
+aunque húmedas...
+
+921
+01:03:33,189 --> 01:03:35,775
+dorar de un lado
+y entonces deles vuelta.
+
+922
+01:03:39,362 --> 01:03:41,906
+Esto hará una
+buen agua servida.
+
+923
+01:03:42,406 --> 01:03:44,200
+¿Se quema algo?
+
+924
+01:03:44,784 --> 01:03:46,077
+Buen día.
+
+925
+01:03:46,410 --> 01:03:47,411
+¡Número Cinco!
+
+926
+01:03:47,787 --> 01:03:49,080
+- Buenos días.
+- ¿Dormiste bien?
+
+927
+01:03:49,622 --> 01:03:51,666
+Me estás haciendo el desayuno,
+¿no es cierto?
+
+928
+01:03:51,957 --> 01:03:53,209
+Panqueques sorpresa.
+
+929
+01:03:53,793 --> 01:03:55,961
+Número Cinco,
+eres tan dulce.
+
+930
+01:03:57,546 --> 01:03:58,964
+Oh, no.
+
+931
+01:04:01,592 --> 01:04:03,469
+Es la venganza de las mutaciones.
+
+932
+01:04:03,844 --> 01:04:07,348
+Escucha, apaga esa hornalla,
+volveré en seguida.
+
+933
+01:04:07,848 --> 01:04:10,351
+¡Espera!
+Se va a enfriar.
+
+934
+01:04:13,270 --> 01:04:14,689
+¿Qué estás haciendo aquí,
+repugnante?
+
+935
+01:04:14,981 --> 01:04:16,023
+Buenos días.
+
+936
+01:04:16,399 --> 01:04:18,401
+Te vi anoche en las
+noticias en TV.
+
+937
+01:04:18,526 --> 01:04:20,027
+Sí, soy realmente una gran celebridad.
+
+938
+01:04:20,111 --> 01:04:22,029
+¿Sabes que hay una recompensa
+por ese robot?
+
+939
+01:04:22,196 --> 01:04:24,031
+Veinticinco mil dólares.
+
+940
+01:04:24,073 --> 01:04:25,658
+No sé nada
+acerca de eso.
+
+941
+01:04:25,741 --> 01:04:27,576
+¿Por qué no te vas
+de mi propiedad?
+
+942
+01:04:38,421 --> 01:04:40,381
+- Steph...
+- ¡Déjame sola!
+
+943
+01:04:40,840 --> 01:04:42,258
+- ¿Dónde está?
+- No está aquí.
+
+944
+01:04:42,550 --> 01:04:45,720
+- Vete o llamaré a la policía.
+- Stephanie, desayuno.
+
+945
+01:04:45,928 --> 01:04:48,597
+Panqueques,
+papas fritas doraditas.
+
+946
+01:04:49,390 --> 01:04:52,268
+Veinticinco mil dólares.
+
+947
+01:04:52,560 --> 01:04:54,812
+No te preocupes, lo repartiremos.
+Veinte para mí y cinco para ti.
+
+948
+01:04:55,021 --> 01:04:57,106
+Escucha, debes hablarle
+como una computadora.
+
+949
+01:04:57,315 --> 01:04:58,232
+Dile exactamente
+lo que estás haciendo...
+
+950
+01:04:58,524 --> 01:05:00,484
+exactamente adónde irás,
+o él no se moverá un centímetro.
+
+951
+01:05:00,776 --> 01:05:02,778
+Número Cinco,
+éste es Frank.
+
+952
+01:05:03,863 --> 01:05:07,283
+Jau, Robot.
+Yo amigo.
+
+953
+01:05:08,367 --> 01:05:10,369
+No, habla como computadora,
+no como apache.
+
+954
+01:05:10,870 --> 01:05:13,748
+¿Jugo de naranja natural?
+No de concentrado.
+
+955
+01:05:14,457 --> 01:05:17,543
+Gracias.
+
+956
+01:05:19,754 --> 01:05:21,380
+Escucha, qué dices
+si nos metemos en mi auto...
+
+957
+01:05:21,630 --> 01:05:23,424
+damos un paseo.
+Te llevaré a casa.
+
+958
+01:05:23,799 --> 01:05:25,426
+Dile dónde es su casa.
+
+959
+01:05:25,760 --> 01:05:27,595
+Casa es Nova.
+
+960
+01:05:28,095 --> 01:05:29,347
+¡Nova! ¡No!
+
+961
+01:05:30,014 --> 01:05:31,182
+¡No desmontar!
+
+962
+01:05:31,474 --> 01:05:32,725
+¡Número Cinco, corre!
+
+963
+01:05:33,017 --> 01:05:34,769
+Vamos, orugas,
+no me fallen ahora.
+
+964
+01:05:35,019 --> 01:05:36,729
+- ¡Corre, escapa ahora!
+- ¡Déjame!
+
+965
+01:05:38,606 --> 01:05:40,191
+¡Me engañaste, perra!
+
+966
+01:05:40,483 --> 01:05:42,568
+¿Eso quiere decir que no tendré
+mis cinco mil dólares?
+
+967
+01:05:42,777 --> 01:05:44,820
+¡Olvídalo! ¡Olvídalo!
+
+968
+01:05:45,071 --> 01:05:47,740
+Él puede ir a sesenta kilómetros por hora,
+gran estúpido.
+
+969
+01:05:47,823 --> 01:05:49,367
+Te mostraré
+cuán estúpido soy.
+
+970
+01:05:49,467 --> 01:05:51,160
+Adivina quién va a
+ayudarme a atraparlo.
+
+971
+01:05:51,369 --> 01:05:53,162
+¿Dónde diablos está mi auto?
+
+972
+01:05:55,623 --> 01:05:57,208
+¡Hola!
+
+973
+01:06:01,962 --> 01:06:03,798
+Muy fácil.
+
+974
+01:06:04,090 --> 01:06:05,716
+¡Oh, Dios mío!
+¡Mi auto!
+
+975
+01:06:06,801 --> 01:06:08,552
+Oh, bien hecho,
+Número Cinco.
+
+976
+01:06:13,140 --> 01:06:14,517
+¡Oh, Dios mío, no!
+
+977
+01:06:15,017 --> 01:06:16,519
+Número Cinco,
+¡ten cuidado!
+
+978
+01:06:18,646 --> 01:06:22,066
+"Peregrino, eso casi me despeina... "
+
+979
+01:06:22,483 --> 01:06:25,778
+<i>"Si quieres jugar duro
+verás con quién te metes. "</i>
+
+980
+01:06:28,239 --> 01:06:29,824
+¿Cómo puede hacer eso?
+
+981
+01:06:38,040 --> 01:06:39,417
+"Frankie...
+
+982
+01:06:39,709 --> 01:06:43,129
+...rompiste la ley no escrita.
+Denunciaste a tus amigos.
+
+983
+01:06:43,713 --> 01:06:44,797
+Y cuando haces eso, Frankie...
+
+984
+01:06:45,214 --> 01:06:47,383
+tus enemigos
+no te respetan...
+
+985
+01:06:47,675 --> 01:06:49,593
+no tienes más amigos.
+
+986
+01:06:49,885 --> 01:06:52,430
+No tienes a nadie Frankie. "
+
+987
+01:06:52,972 --> 01:06:54,432
+Bastante bien.
+
+988
+01:06:54,849 --> 01:06:56,559
+Increíble.
+
+989
+01:06:57,727 --> 01:06:59,145
+¡Ten cuidado!
+
+990
+01:07:00,896 --> 01:07:02,732
+¿Qué te pareció eso,
+maldito robot?
+
+991
+01:07:04,483 --> 01:07:06,694
+¡Stephanie, déjame!
+
+992
+01:07:07,069 --> 01:07:08,946
+Stephanie, eso es.
+
+993
+01:07:09,697 --> 01:07:11,949
+¡No!
+No desmontar Stephanie.
+
+994
+01:07:15,828 --> 01:07:17,038
+¡No!
+
+995
+01:07:41,187 --> 01:07:43,773
+Llamaré a Nova, y
+llamaré a la policía.
+
+996
+01:07:44,065 --> 01:07:45,691
+Y en cuanto a ti, pequeña infeliz...
+
+997
+01:07:46,025 --> 01:07:48,653
+mejor no vuelvas con el rabo entre
+las piernas, ¡porque hemos terminado!
+
+998
+01:07:48,861 --> 01:07:49,904
+Bien.
+
+999
+01:07:50,780 --> 01:07:51,947
+Ok, vamos.
+
+1000
+01:07:52,281 --> 01:07:53,949
+Van a perseguirte.
+Vamos a salir de aquí, ahora.
+
+1001
+01:07:58,329 --> 01:08:01,165
+Bueno, ahora no tengo un trabajo
+acerca del cual hablar.
+
+1002
+01:08:01,540 --> 01:08:03,167
+Tendré que vagar por las calles.
+
+1003
+01:08:03,542 --> 01:08:05,211
+No permitiré que eso pase.
+No vas a ser despedido...
+
+1004
+01:08:05,503 --> 01:08:06,754
+No voy a ser despedido...
+
+1005
+01:08:07,046 --> 01:08:09,173
+- porque vamos a encontrarlo intacto.
+- Muy bien.
+
+1006
+01:08:09,632 --> 01:08:11,133
+<i>Estás en lo cierto, Howard.</i>
+
+1007
+01:08:11,467 --> 01:08:13,386
+- Es Escroto?
+- Schroeder.
+
+1008
+01:08:13,719 --> 01:08:14,970
+Es lo mismo.
+
+1009
+01:08:15,680 --> 01:08:18,432
+<i>...su sola posibilidad es
+un camino auxiliar en las colinas.</i>
+
+1010
+01:08:18,766 --> 01:08:20,476
+<i>Concentraremos
+nuestra búsqueda allí.</i>
+
+1011
+01:08:25,189 --> 01:08:27,149
+¿Dónde diablos estamos?
+
+1012
+01:08:27,566 --> 01:08:29,026
+"New York City".
+
+1013
+01:08:29,360 --> 01:08:31,237
+No, no lo creo.
+Mira del otro lado.
+
+1014
+01:08:34,657 --> 01:08:35,866
+Texaco.
+
+1015
+01:08:36,158 --> 01:08:37,159
+Grandioso.
+
+1016
+01:08:37,660 --> 01:08:39,537
+Estoy perdida.
+No sé adónde ir.
+
+1017
+01:08:39,870 --> 01:08:41,622
+- Estrategia.
+- ¿Qué estrategia?
+
+1018
+01:08:41,831 --> 01:08:43,374
+Necesitamos alguna, rápido.
+
+1019
+01:08:43,749 --> 01:08:46,460
+Lo que necesitamos es alguien
+que haga que esos idiotas escuchen.
+
+1020
+01:08:47,545 --> 01:08:49,505
+- No idiotas.
+- ¿Qué?
+
+1021
+01:08:49,797 --> 01:08:51,007
+Un idiota.
+
+1022
+01:08:51,382 --> 01:08:53,426
+Newton Crosby, PhD.
+
+1023
+01:08:53,718 --> 01:08:56,012
+Estás averiado, él es el enemigo.
+No puede ayudar.
+
+1024
+01:08:56,387 --> 01:08:57,972
+Lo veremos.
+
+1025
+01:08:58,264 --> 01:09:00,016
+Comprendo porqué Número
+Cinco se ha aficionado a ella.
+
+1026
+01:09:00,349 --> 01:09:02,560
+Si él tuviera esa capacidad,
+la cual no tiene, pero si la tuviera.
+
+1027
+01:09:03,144 --> 01:09:05,354
+Quiero decir, la verdad que es bonita,
+¿no crees?
+
+1028
+01:09:05,730 --> 01:09:08,899
+Pienso que es virgen.
+O al menos lo era.
+
+1029
+01:09:09,275 --> 01:09:10,651
+<i>Hola, Crosby.</i>
+
+1030
+01:09:11,068 --> 01:09:12,320
+Creo que es Howard.
+
+1031
+01:09:12,420 --> 01:09:14,322
+<i>Sé que estás escuchando,
+toma el micrófono.</i>
+
+1032
+01:09:14,739 --> 01:09:16,741
+Soy Crosby.
+¿Cómo está tu espalda Howard?
+
+1033
+01:09:17,033 --> 01:09:18,409
+Perfectamente, gracias.
+
+1034
+01:09:18,617 --> 01:09:20,328
+Vengo de conseguir una
+orden de arresto para ti.
+
+1035
+01:09:20,619 --> 01:09:21,704
+Buen Dios.
+
+1036
+01:09:22,079 --> 01:09:24,707
+<i>Ya que soy un buen tipo,
+voy a darte una última oportunidad.</i>
+
+1037
+01:09:25,124 --> 01:09:27,710
+<i>Recibí una llamada de la lunática
+de la camioneta.</i>
+
+1038
+01:09:28,002 --> 01:09:29,253
+<i>Quiere verte.</i>
+
+1039
+01:09:29,420 --> 01:09:31,589
+<i>- Sólo a ti.
+- ¿De verdad?</i>
+
+1040
+01:09:32,006 --> 01:09:34,383
+Sus pantalones están incendiándose
+por ti, Newton Crosby.
+
+1041
+01:09:34,717 --> 01:09:37,261
+Deja de decir tonterías.
+Iré, pero con una condición.
+
+1042
+01:09:37,636 --> 01:09:39,013
+Que no vaya Schroeder.
+¿Es un trato?
+
+1043
+01:09:39,263 --> 01:09:40,389
+<i>Es un trato.</i>
+
+1044
+01:09:40,765 --> 01:09:42,767
+<i>- ¿Dónde quiere que nos encontremos?
+- En el León Negro.</i>
+
+1045
+01:09:53,569 --> 01:09:54,904
+Buena suerte, señor.
+
+1046
+01:10:17,593 --> 01:10:18,844
+Hola.
+
+1047
+01:10:19,887 --> 01:10:21,681
+Está escondido
+muy lejos de aquí.
+
+1048
+01:10:21,973 --> 01:10:23,557
+Tiene miedo de ustedes,
+¿sabes?
+
+1049
+01:10:24,892 --> 01:10:26,394
+¿Me lo darás o no?
+
+1050
+01:10:26,727 --> 01:10:28,896
+Primero hablaremos,
+adentro.
+
+1051
+01:10:32,400 --> 01:10:34,902
+Mi ex-novio
+solía traerme aquí.
+
+1052
+01:10:35,152 --> 01:10:37,071
+- Hola. ¿Cómo andan?
+- Bien, es bueno verte.
+
+1053
+01:10:37,363 --> 01:10:40,074
+- Sí, ex. ¿Y qué?
+- Nada.
+
+1054
+01:10:42,451 --> 01:10:44,328
+Ok, éste es el trato.
+
+1055
+01:10:44,662 --> 01:10:46,914
+Número Cinco está vivo.
+
+1056
+01:10:47,748 --> 01:10:51,127
+Quiero decir, está realmente vivo,
+como tú y yo, ¿entiendes?
+
+1057
+01:10:51,711 --> 01:10:53,713
+Entiendo. Ellos pueden parecer
+bastante "vivos"...
+
+1058
+01:10:54,005 --> 01:10:56,424
+pero son todavía máquinas.
+Como tu estéreo...
+
+1059
+01:10:56,674 --> 01:10:57,883
+o tu aspiradora.
+
+1060
+01:10:58,134 --> 01:10:59,427
+No, sé que es una máquina.
+
+1061
+01:10:59,802 --> 01:11:01,762
+Tú eres una máquina, yo soy una
+máquina. Pero estamos vivos.
+
+1062
+01:11:01,971 --> 01:11:04,598
+Cómo sucede, quién demonios lo sabe.
+Pero ha sucedido.
+
+1063
+01:11:04,974 --> 01:11:06,434
+Ok.
+
+1064
+01:11:06,934 --> 01:11:11,188
+Créeme, no estoy contra la idea
+de que ocurre, pero entiende...
+
+1065
+01:11:11,439 --> 01:11:13,566
+yo construí la máquina
+partiendo de cero.
+
+1066
+01:11:14,400 --> 01:11:16,444
+Y que esté vivo, vivo...
+
+1067
+01:11:16,777 --> 01:11:18,279
+no es lógico.
+
+1068
+01:11:18,654 --> 01:11:22,199
+Lo sé. No es algo que pase todos los
+días. Pero de algún modo, es verdad.
+
+1069
+01:11:24,452 --> 01:11:27,747
+Guerrero sale a batear.
+Golpea la bola...
+
+1070
+01:11:28,789 --> 01:11:32,209
+y es una muy larga hacia
+el centro a la izquierda.
+
+1071
+01:11:32,376 --> 01:11:34,628
+¡Hyde intenta recuperarla!
+Pero está...
+
+1072
+01:11:39,925 --> 01:11:42,470
+¡Alerta Robots!
+Número Cinco localizado.
+
+1073
+01:11:42,845 --> 01:11:45,097
+Emprendiendo la captura,
+no destruir.
+
+1074
+01:11:47,558 --> 01:11:49,393
+¿Has pensado en
+lo que estás haciendo?
+
+1075
+01:11:49,727 --> 01:11:51,228
+¿Tratando de esconder
+algo como esto?
+
+1076
+01:11:51,562 --> 01:11:54,899
+Si quieres ayudar a Número Cinco,
+deja que lo tenga de vuelta.
+
+1077
+01:11:55,358 --> 01:11:57,526
+No funciona bien.
+Necesita ser reparado.
+
+1078
+01:11:57,818 --> 01:12:00,488
+La vida no es un
+mal funcionamiento.
+
+1079
+01:12:05,826 --> 01:12:07,787
+Número Cinco posición
+cuatro veintinueve.
+
+1080
+01:12:08,162 --> 01:12:09,497
+Quédese donde está.
+
+1081
+01:12:10,081 --> 01:12:13,334
+- Strike tres.
+- Número Cinco, quédese donde está.
+
+1082
+01:12:16,170 --> 01:12:19,256
+Número Uno
+estás fuera de acción.
+
+1083
+01:12:22,134 --> 01:12:24,053
+Número Cinco, quédese
+donde está.
+
+1084
+01:12:25,638 --> 01:12:26,639
+Oh, Dios mío.
+
+1085
+01:12:32,144 --> 01:12:32,979
+Herramientas.
+
+1086
+01:12:33,187 --> 01:12:34,313
+¡Martillo! ¡Hacha!
+
+1087
+01:12:36,023 --> 01:12:37,066
+¡Cuerda!
+
+1088
+01:12:37,166 --> 01:12:39,860
+Tres cuartos de pulgada
+doble trenza. ¡Perfecto!
+
+1089
+01:12:40,820 --> 01:12:43,114
+"Robot Escapado Lucha por
+Su Vida. La Película a las Once. "
+
+1090
+01:12:43,781 --> 01:12:45,282
+Blanco a la vista.
+¡Fuego!
+
+1091
+01:12:49,161 --> 01:12:51,956
+Capturar y dominar.
+Elevación dieciséis grados.
+
+1092
+01:12:52,164 --> 01:12:56,585
+Visibilidad un metro y medio,
+medio metro, cero metro.
+
+1093
+01:12:56,877 --> 01:13:00,506
+¡Eh, labios de láser! Tu madre era
+un barrenieve.
+
+1094
+01:13:17,648 --> 01:13:20,443
+Esto acaba contigo,
+robot granuja.
+
+1095
+01:13:23,487 --> 01:13:26,991
+Blanco localizado. Elevación
+dieciséis grados. ¡Fuego!
+
+1096
+01:13:27,825 --> 01:13:29,076
+¡Santo cielo!
+
+1097
+01:13:33,205 --> 01:13:35,791
+- Elevación 22 grados.
+- ¡Dumbo!
+
+1098
+01:13:36,042 --> 01:13:37,376
+Posición perdida.
+
+1099
+01:13:43,466 --> 01:13:44,925
+¡Tibio, tibio!
+
+1100
+01:13:45,009 --> 01:13:46,302
+Tres grados.
+¡Fuego!
+
+1101
+01:13:56,562 --> 01:13:58,856
+No disparen.
+No enciendan ni un fósforo.
+
+1102
+01:14:00,316 --> 01:14:03,486
+Bien, cuando tienes que ir
+no le quites el encanto.
+
+1103
+01:14:25,925 --> 01:14:27,677
+Oh, no.
+¡Nova!
+
+1104
+01:14:27,802 --> 01:14:29,095
+Permíteme decirte algo.
+
+1105
+01:14:29,195 --> 01:14:31,222
+No me gustan más que a ti
+esos tipos de Nova.
+
+1106
+01:14:31,263 --> 01:14:33,391
+De hecho, no me importa si alguna vez
+atrapan a Número Cinco...
+
+1107
+01:14:33,599 --> 01:14:34,684
+pero quiero verlo.
+
+1108
+01:14:34,976 --> 01:14:37,019
+Si te muestro donde está,
+¿puedo tener tu palabra...
+
+1109
+01:14:37,895 --> 01:14:39,522
+de que no experimentarás
+con él?
+
+1110
+01:14:39,814 --> 01:14:41,190
+¿De que no lo desconectarás?
+
+1111
+01:14:41,482 --> 01:14:42,775
+¿Y de que no
+lo desmontarás?
+
+1112
+01:14:43,150 --> 01:14:44,652
+Absolutamente.
+Tienes mi palabra.
+
+1113
+01:14:46,737 --> 01:14:48,489
+Está en la parte de atrás.
+Te llevaré a él.
+
+1114
+01:14:48,823 --> 01:14:50,658
+Si está lista, jovencita,
+lléveme también a mí.
+
+1115
+01:14:50,908 --> 01:14:52,910
+- ¡Schroeder!
+- Muy buen trabajo, Crosby. Gracias.
+
+1116
+01:14:53,160 --> 01:14:54,662
+- No, no tengo nada...
+- ¡Bastardo!
+
+1117
+01:14:54,829 --> 01:14:56,247
+- Yo no...
+- Mentiroso.
+
+1118
+01:14:59,667 --> 01:15:01,335
+¡Stephanie, una trampa!
+
+1119
+01:15:01,460 --> 01:15:03,129
+¡Nova!
+¡Huye!
+
+1120
+01:15:04,046 --> 01:15:05,006
+<i>¡Ten cuidado!</i>
+
+1121
+01:15:16,600 --> 01:15:17,768
+Esta es su mesa señor.
+
+1122
+01:15:18,728 --> 01:15:21,647
+- ¡Pequeño bastardo!
+- Paco, por favor. Autógrafos no.
+
+1123
+01:15:22,690 --> 01:15:25,276
+Vamos Stephanie.
+Seremos alemanes.
+
+1124
+01:15:29,071 --> 01:15:29,989
+¡Bastardo!
+
+1125
+01:15:34,618 --> 01:15:35,578
+¡Paren!
+
+1126
+01:15:35,911 --> 01:15:37,038
+- ¡Deténganse!
+- ¡Vamos, vamos, vamos, vamos!
+
+1127
+01:15:47,131 --> 01:15:50,718
+Gran idea. Newton Crosby,
+estúpido doctor.
+
+1128
+01:15:57,767 --> 01:16:00,102
+- ¿Que haces?
+- Sigue conduciendo.
+
+1129
+01:16:12,448 --> 01:16:14,450
+- ¡Pisa el acelerador!
+- Ok, agárrate.
+
+1130
+01:16:24,669 --> 01:16:27,338
+¡Lo tenía!
+¡Lo tenía!
+
+1131
+01:16:27,672 --> 01:16:30,966
+- Esta era una operación de precisión.
+- ¡Schroeder, me engañó!
+
+1132
+01:16:31,217 --> 01:16:33,177
+Crosby, se lo digo ahora...
+
+1133
+01:16:33,469 --> 01:16:36,973
+ese pedito de robot comienza
+a inflamarme el culo.
+
+1134
+01:16:37,139 --> 01:16:40,434
+¿Dónde diablos están
+esos otros robots?
+
+1135
+01:16:40,810 --> 01:16:43,646
+Deberían haber cortado en pedazos
+al Número Cinco a estas alturas.
+
+1136
+01:16:47,066 --> 01:16:50,069
+- ¿Dónde van chicos?
+- ¿Quién pregunta?
+
+1137
+01:16:50,319 --> 01:16:51,612
+Oh, un gracioso.
+
+1138
+01:16:51,946 --> 01:16:53,406
+Perdona esto.
+
+1139
+01:16:54,240 --> 01:16:55,616
+Y esto.
+
+1140
+01:16:56,200 --> 01:16:58,035
+<i>¡Termínala!</i>
+
+1141
+01:16:58,619 --> 01:16:59,954
+<i>Estúpidos.</i>
+
+1142
+01:17:24,937 --> 01:17:27,189
+Autos.
+Máquinas tontas.
+
+1143
+01:17:28,190 --> 01:17:29,317
+Esos repugnantes.
+
+1144
+01:17:29,859 --> 01:17:32,028
+Debí haberlo sabido. Cada vez que pienso
+que un muchacho es el adecuado...
+
+1145
+01:17:32,361 --> 01:17:33,738
+resulta un verdadero idiota.
+
+1146
+01:17:34,030 --> 01:17:35,614
+¡Todos son iguales!
+¡Todos ellos!
+
+1147
+01:17:35,906 --> 01:17:37,116
+Stephanie...
+
+1148
+01:17:37,408 --> 01:17:39,452
+La próxima vez que se metan con
+nosotros, vamos a patearles el trasero.
+
+1149
+01:17:39,702 --> 01:17:42,330
+¿Patear trasero?
+Asno, mula, burro...
+
+1150
+01:17:42,705 --> 01:17:44,790
+¡Uno de ellos que pase cerca tuyo,
+lo golpeas!
+
+1151
+01:17:45,041 --> 01:17:46,792
+Sólo quema su culo
+con tu láser.
+
+1152
+01:17:47,084 --> 01:17:48,502
+- ¿Quemar?
+- ¡Sí!
+
+1153
+01:17:49,170 --> 01:17:52,173
+¡No!
+No desmontar.
+
+1154
+01:17:52,798 --> 01:17:55,217
+Número Cinco, vamos,
+se lo merecen.
+
+1155
+01:17:55,718 --> 01:17:57,261
+Stephanie.
+
+1156
+01:17:58,471 --> 01:18:00,181
+Jesús, lo siento.
+
+1157
+01:18:00,556 --> 01:18:01,515
+Yo solo...
+
+1158
+01:18:02,683 --> 01:18:03,684
+Yo solo...
+
+1159
+01:18:03,976 --> 01:18:05,144
+No sé qué más hacer.
+
+1160
+01:18:06,687 --> 01:18:08,481
+Ten coraje damita.
+
+1161
+01:18:08,981 --> 01:18:10,858
+Yo arreglaré su camión.
+
+1162
+01:18:31,796 --> 01:18:35,341
+Afortunados los ojos que te ven
+aunque tienes un aspecto horrible.
+
+1163
+01:18:35,675 --> 01:18:37,301
+Se te ve shockeado.
+
+1164
+01:18:37,510 --> 01:18:38,928
+¿Qué sucedió?
+¿Dónde está Número Cinco?
+
+1165
+01:18:39,220 --> 01:18:41,514
+Vi algo increíble.
+Vi tres robots...
+
+1166
+01:18:41,764 --> 01:18:43,349
+totalmente reprogramados en
+diez minutos.
+
+1167
+01:18:43,641 --> 01:18:45,559
+Vi a Número Cinco atravesar
+una pared, asir a la chica...
+
+1168
+01:18:45,851 --> 01:18:47,019
+Pienso que la estaba rescatando...
+
+1169
+01:18:47,311 --> 01:18:48,729
+atravesar otra pared
+y huir conduciendo.
+
+1170
+01:18:49,021 --> 01:18:50,439
+Estaba gritando su nombre.
+
+1171
+01:18:50,690 --> 01:18:51,816
+Espera un minuto.
+
+1172
+01:18:52,191 --> 01:18:53,651
+Si estás pensando, lo que estoy
+pensando que estás pensando...
+
+1173
+01:18:54,026 --> 01:18:55,987
+entonces estás pensando que
+esa chica es una clase de...
+
+1174
+01:18:56,320 --> 01:18:58,614
+- súper hacker o algo así.
+- Seguro. Ella es una súper hacker.
+
+1175
+01:18:59,031 --> 01:19:00,366
+Primeramente, crackea
+el código de acceso de Nova...
+
+1176
+01:19:00,658 --> 01:19:01,951
+luego, descifra
+el lenguaje...
+
+1177
+01:19:02,201 --> 01:19:03,661
+que yo inventé, todo eso
+sentada en el bar.
+
+1178
+01:19:04,912 --> 01:19:07,081
+- Lo que fue grandioso.
+- ¿Realmente? ¿Qué sucedió?
+
+1179
+01:19:07,748 --> 01:19:10,126
+Estuvimos comunicándonos, operando
+en la misma longitud de onda...
+
+1180
+01:19:10,376 --> 01:19:11,585
+Entonces mi consejo ayudó.
+
+1181
+01:19:13,337 --> 01:19:14,797
+¿Metió su lengua
+profundamente en tu garganta?
+
+1182
+01:19:15,381 --> 01:19:17,675
+- No, no.
+- Vamos, cuéntame. Quiero saber.
+
+1183
+01:19:17,925 --> 01:19:19,010
+Vamos, Newton.
+
+1184
+01:19:19,343 --> 01:19:20,303
+Oh, por Dios.
+
+1185
+01:19:20,594 --> 01:19:22,805
+Estoy experimentando una tremenda
+exitación en este momento.
+
+1186
+01:19:23,222 --> 01:19:24,473
+Vamos, cuéntame Newton.
+
+1187
+01:19:26,100 --> 01:19:28,185
+Nuestras manos estuvieron
+muy cerca de tocarse.
+
+1188
+01:19:28,561 --> 01:19:30,271
+Y dijo que yo tenía
+lindos ojos.
+
+1189
+01:19:30,563 --> 01:19:31,605
+Sí, tienes ojos marrones.
+
+1190
+01:19:31,897 --> 01:19:34,358
+Y Schroeder entró con
+su Gestapo y arruinó todo.
+
+1191
+01:19:34,650 --> 01:19:36,277
+Esos racimos de órganos masculinos.
+
+1192
+01:19:36,610 --> 01:19:38,362
+- Correcto.
+- Eso era lo que quería significar.
+
+1193
+01:19:39,905 --> 01:19:41,073
+Es el receptor de RF.
+
+1194
+01:19:41,365 --> 01:19:42,825
+Todavía está sintonizado a la longitud
+de onda de Número Cinco, ¿no?
+
+1195
+01:19:43,075 --> 01:19:44,660
+Sí, pero sólo si está a menos
+de siete metros.
+
+1196
+01:19:47,288 --> 01:19:49,790
+Hola, idiotas.
+
+1197
+01:19:50,791 --> 01:19:56,505
+<i>Muchachos, soy Howard.
+Si no vuelven con la camioneta en...</i>
+
+1198
+01:19:58,507 --> 01:20:01,552
+Benjamin Jhabutiyah,
+borrarse.
+
+1199
+01:20:01,844 --> 01:20:03,721
+¡No, espera!
+Reflexiona.
+
+1200
+01:20:04,013 --> 01:20:06,057
+Salir, marcharse, abandonar.
+
+1201
+01:20:06,641 --> 01:20:08,392
+¡Oye mi consejo, Newton Crosby!
+
+1202
+01:20:08,601 --> 01:20:09,644
+¡Déjanos arrancar!
+
+1203
+01:20:11,395 --> 01:20:14,482
+Newton Crosby,
+no correr, no hablar.
+
+1204
+01:20:14,899 --> 01:20:16,359
+Conducir.
+
+1205
+01:20:18,402 --> 01:20:20,613
+¡Hoy, Crosby, hoy!
+
+1206
+01:20:38,714 --> 01:20:40,132
+¿Número Cinco?
+
+1207
+01:20:41,634 --> 01:20:43,594
+Número Cinco,
+¿dónde estás?
+
+1208
+01:20:56,649 --> 01:20:58,067
+Bueno tonto...
+
+1209
+01:20:58,401 --> 01:21:00,319
+¿dónde está Número Cinco?
+¿Qué le has hecho?
+
+1210
+01:21:00,611 --> 01:21:02,655
+- Tienes que controlarte.
+- Hola.
+
+1211
+01:21:03,280 --> 01:21:04,573
+Hola.
+
+1212
+01:21:04,907 --> 01:21:06,742
+¿Lo secuestraste?
+
+1213
+01:21:06,784 --> 01:21:09,078
+Secuestrar,
+plagiar, raptar.
+
+1214
+01:21:09,370 --> 01:21:11,247
+¡Estupendo!
+
+1215
+01:21:11,580 --> 01:21:13,833
+¡Comunicarse!
+¡Necesito datos!
+
+1216
+01:21:14,166 --> 01:21:17,044
+Tengo preguntas,
+interrogantes, dudas.
+
+1217
+01:21:17,169 --> 01:21:18,713
+- Tú y yo, los dos.
+- Bien.
+
+1218
+01:21:19,046 --> 01:21:22,383
+Suban, siéntense,
+miren las estrellas...
+
+1219
+01:21:22,483 --> 01:21:25,886
+hablen uno con otro,
+conózcanse...
+
+1220
+01:21:26,220 --> 01:21:28,055
+- hombre a hombre.
+- Sí.
+
+1221
+01:21:28,306 --> 01:21:31,183
+Hermosas estrellas.
+Mejor vista.
+
+1222
+01:21:31,684 --> 01:21:34,687
+Hermosas estrellas.
+¿Mejor vista?
+
+1223
+01:21:34,979 --> 01:21:36,022
+Oh, Dios mío.
+
+1224
+01:21:36,272 --> 01:21:38,274
+¿Todos los genios son tan
+estúpidos como tú?
+
+1225
+01:21:38,607 --> 01:21:40,901
+Quiere decir que es una
+hermosa vista de las estrellas.
+
+1226
+01:21:41,193 --> 01:21:43,612
+Pienso que habla muy bien
+para tener cuatro días de edad.
+
+1227
+01:21:46,449 --> 01:21:49,785
+Venir. Venir.
+¡Datos! ¡Datos!
+
+1228
+01:21:50,953 --> 01:21:54,123
+Hermoso.
+
+1229
+01:21:54,415 --> 01:21:55,333
+Correcto.
+
+1230
+01:21:55,624 --> 01:21:57,084
+Una vez más,
+desde el principio.
+
+1231
+01:21:57,460 --> 01:21:58,794
+¿Quién es tu programador?
+
+1232
+01:21:59,295 --> 01:22:01,088
+Yo.
+
+1233
+01:22:05,259 --> 01:22:07,970
+Cambiaste los cables de
+todos tus interruptores.
+
+1234
+01:22:08,512 --> 01:22:10,640
+No me extraña que estés
+funcionando mal.
+
+1235
+01:22:12,683 --> 01:22:17,188
+No, interruptores son mis interruptores.
+Vida no es mal funcionamiento.
+
+1236
+01:22:17,647 --> 01:22:20,691
+No es mal funcionamiento.
+Estoy vivo.
+
+1237
+01:22:21,150 --> 01:22:23,361
+¡No, no lo estás!
+No puedes estarlo.
+
+1238
+01:22:24,153 --> 01:22:26,030
+Debe haber otra explicación.
+
+1239
+01:22:26,322 --> 01:22:28,282
+¡Ok!
+¿Cuál?
+
+1240
+01:22:31,786 --> 01:22:33,371
+Lo lamento,
+se te terminó el tiempo.
+
+1241
+01:22:33,663 --> 01:22:35,414
+Espera un minuto,
+estoy pensando.
+
+1242
+01:22:41,003 --> 01:22:43,172
+Puede haber un buen número
+de posibilidades mecánicas.
+
+1243
+01:22:43,631 --> 01:22:45,341
+Entrada de humedad
+en el sistema.
+
+1244
+01:22:46,008 --> 01:22:47,760
+- Expansión de calor.
+- Prueba otra vez.
+
+1245
+01:22:48,094 --> 01:22:50,137
+- Daño por vibración.
+- Nada de eso José.
+
+1246
+01:22:50,304 --> 01:22:52,264
+- Estoy afinado como un violín.
+- Ok.
+
+1247
+01:22:52,974 --> 01:22:55,309
+¿Entonces por qué ignoras
+tu programación?
+
+1248
+01:22:55,977 --> 01:22:58,312
+Programación dice "Destruya".
+
+1249
+01:22:58,646 --> 01:23:01,023
+Es desmontar.
+Hacer muertos.
+
+1250
+01:23:01,482 --> 01:23:03,025
+Número Cinco no puede.
+
+1251
+01:23:03,317 --> 01:23:04,360
+¿Por qué?
+
+1252
+01:23:05,319 --> 01:23:07,405
+¿Por qué no puede?
+
+1253
+01:23:07,738 --> 01:23:09,949
+Es malo. Incorrecto.
+
+1254
+01:23:10,282 --> 01:23:14,120
+¿Newton Crosby, doctor en ciencias,
+no saber esto?
+
+1255
+01:23:14,412 --> 01:23:17,289
+Por supuesto que sé que es malo matar,
+¿pero quién te lo dijo?
+
+1256
+01:23:19,166 --> 01:23:21,460
+Yo me lo dije.
+
+1257
+01:23:26,507 --> 01:23:29,510
+<i>Pattycake, pattycake
+Panadero</i>
+
+1258
+01:23:29,885 --> 01:23:33,347
+<i>Cocíname una torta
+Lo más rápido que puedas</i>
+
+1259
+01:23:33,889 --> 01:23:36,183
+Te traje algo de sopa.
+Se está enfriando.
+
+1260
+01:23:36,559 --> 01:23:38,519
+- Gracias.
+- ¿Ya te convenciste?
+
+1261
+01:23:41,522 --> 01:23:43,316
+Bien, tengo algo.
+
+1262
+01:23:49,071 --> 01:23:51,699
+<i>Aquí vamos.
+Pattycake, Pattycake</i>
+
+1263
+01:23:52,533 --> 01:23:55,411
+Número Cinco,
+¿qué ves aquí?
+
+1264
+01:23:57,038 --> 01:23:58,456
+Pulpa de madera.
+
+1265
+01:23:58,831 --> 01:24:01,000
+Planta, vegetal,
+tomate.
+
+1266
+01:24:01,334 --> 01:24:03,878
+Agua, sal,
+glutamato monosódico.
+
+1267
+01:24:04,253 --> 01:24:06,672
+Ok.
+Gracias.
+
+1268
+01:24:07,173 --> 01:24:09,133
+Ahora estás hablando
+como un robot.
+
+1269
+01:24:09,800 --> 01:24:12,720
+Y semeja,
+se parece...
+
+1270
+01:24:14,180 --> 01:24:16,098
+a mariposa.
+
+1271
+01:24:16,432 --> 01:24:18,017
+Pájaro.
+
+1272
+01:24:18,476 --> 01:24:20,645
+- Hoja de arce.
+- ¿Donde?
+
+1273
+01:24:23,773 --> 01:24:25,816
+¿Santa mierda!
+
+1274
+01:24:26,442 --> 01:24:29,612
+No mierda.
+¿Dónde ver mierda?
+
+1275
+01:24:32,490 --> 01:24:35,701
+Aquí está tu circuito de oscilación.
+Parece estar bien.
+
+1276
+01:24:35,993 --> 01:24:37,286
+Y aquí está...
+
+1277
+01:24:37,536 --> 01:24:38,996
+¿Por qué has hecho esto?
+
+1278
+01:24:39,622 --> 01:24:42,333
+No deberías funcionar
+si esto entra en...
+
+1279
+01:24:43,959 --> 01:24:45,461
+Permíteme que vaya por otro.
+
+1280
+01:25:19,954 --> 01:25:21,372
+¡Ya lo tengo!
+
+1281
+01:25:22,206 --> 01:25:24,792
+¡Ya lo tengo!
+
+1282
+01:25:25,084 --> 01:25:26,711
+¡Bien, esto es!
+
+1283
+01:25:26,877 --> 01:25:28,337
+Ahora, escucha con atención.
+
+1284
+01:25:28,629 --> 01:25:30,089
+Hay un cura, un pastor
+y un rabino.
+
+1285
+01:25:30,381 --> 01:25:32,925
+Están jugando al golf
+y tratando de decidir...
+
+1286
+01:25:33,217 --> 01:25:34,218
+cuanto dar a la caridad.
+
+1287
+01:25:34,468 --> 01:25:35,970
+Entonces el cura dice, dibujaremos
+un círculo en el suelo...
+
+1288
+01:25:36,220 --> 01:25:38,306
+...tiraremos el dinero al aire
+y lo que caiga...
+
+1289
+01:25:38,514 --> 01:25:39,682
+dentro del círculo,
+lo daremos a la caridad.
+
+1290
+01:25:39,849 --> 01:25:41,851
+El pastor dice "no", dibujaremos
+un círculo en el suelo...
+
+1291
+01:25:42,184 --> 01:25:43,811
+tiraremos el dinero al aire
+y lo que caiga afuera...
+
+1292
+01:25:44,103 --> 01:25:46,188
+...es lo que daremos a la caridad.
+El rabino dice "no, no, no"...
+
+1293
+01:25:46,522 --> 01:25:48,232
+tiraremos el dinero al aire...
+
+1294
+01:25:48,482 --> 01:25:50,526
+y lo que Dios quiera,
+se lo puede quedar.
+
+1295
+01:25:57,199 --> 01:25:59,702
+Oh, ya entiendo.
+
+1296
+01:26:15,593 --> 01:26:17,136
+¿Qué le sucede?
+
+1297
+01:26:19,597 --> 01:26:21,641
+- ¿Se está riendo?
+- Sí.
+
+1298
+01:26:23,768 --> 01:26:25,978
+Y eso que el chiste ni siquiera
+era muy gracioso.
+
+1299
+01:26:26,354 --> 01:26:28,064
+Y conté bastante mal el final.
+
+1300
+01:26:28,397 --> 01:26:30,733
+Lo que Dios quiera
+que se lo quede.
+
+1301
+01:26:31,484 --> 01:26:33,235
+Bueno, pareces shockeado.
+
+1302
+01:26:33,444 --> 01:26:35,237
+Sí, es realmente verdad.
+
+1303
+01:26:35,613 --> 01:26:38,115
+Respuesta emocional
+espontánea.
+
+1304
+01:26:38,366 --> 01:26:39,825
+Estoy vivo. ¿Sí?
+
+1305
+01:26:40,201 --> 01:26:42,203
+Sí, lo estás.
+¡Sí! ¡Sí!
+
+1306
+01:26:49,001 --> 01:26:50,127
+¡Eh!
+
+1307
+01:26:50,503 --> 01:26:52,421
+Espero que tengas
+suficiente para todos.
+
+1308
+01:26:52,713 --> 01:26:54,215
+Dame también uno, Steph.
+
+1309
+01:26:56,467 --> 01:26:58,511
+Oh, justo sobre el sensor.
+
+1310
+01:27:03,265 --> 01:27:05,351
+¡Peligro!
+¡Nova!
+
+1311
+01:27:09,814 --> 01:27:11,273
+Bien, vamos,
+ven abajo.
+
+1312
+01:27:12,608 --> 01:27:14,235
+¿Por qué?
+Sólo diles que está vivo.
+
+1313
+01:27:14,527 --> 01:27:15,903
+Mira, no parece
+como que quisieran oír eso.
+
+1314
+01:27:16,112 --> 01:27:16,988
+¿Qué? Espera un minuto.
+
+1315
+01:27:17,279 --> 01:27:18,823
+El plan era: nosotros te convencemos,
+y tú los convences a ellos.
+
+1316
+01:27:19,115 --> 01:27:20,741
+Maldición, Crosby,
+me mentiste otra vez.
+
+1317
+01:27:46,267 --> 01:27:47,727
+¡Despliéguense!
+
+1318
+01:27:48,019 --> 01:27:50,271
+¡Vamos, vamos, vamos!
+¡Despliéguense!
+
+1319
+01:27:54,150 --> 01:27:56,485
+¡El ejército!
+¡El verdadero ejército!
+
+1320
+01:27:56,819 --> 01:27:59,447
+Su blanco está allí,
+caballeros.
+
+1321
+01:28:00,531 --> 01:28:02,199
+Crosby...
+
+1322
+01:28:02,491 --> 01:28:04,493
+si yo fuera tú saldría de allí.
+
+1323
+01:28:05,369 --> 01:28:07,246
+Stat
+
+1324
+01:28:07,496 --> 01:28:09,999
+¡Jesús, esos tipos
+son realmente severos!
+
+1325
+01:28:10,291 --> 01:28:12,626
+Armas. Ametralladoras M-16.
+
+1326
+01:28:12,918 --> 01:28:15,504
+- Lanzagranadas de 40mm.
+- Déjame manejarlo.
+
+1327
+01:28:17,965 --> 01:28:19,592
+Hola, Howard.
+
+1328
+01:28:19,967 --> 01:28:21,802
+Schroeder.
+¿Cómo está?
+
+1329
+01:28:24,055 --> 01:28:27,058
+Nosotros estamos bien. Número Cinco
+está aquí con nosotros.
+
+1330
+01:28:27,391 --> 01:28:29,810
+Está completamente
+bajo mi control.
+
+1331
+01:28:30,061 --> 01:28:32,313
+- Otra mentira.
+- Les miento a ellos, no a ti.
+
+1332
+01:28:32,563 --> 01:28:33,814
+No deja de ser una mentira.
+
+1333
+01:28:34,482 --> 01:28:36,817
+Vamos a salir ahora.
+
+1334
+01:28:39,779 --> 01:28:41,781
+Están tramando algo.
+Puedo olerlo.
+
+1335
+01:28:42,156 --> 01:28:43,991
+Vamos a dispararles ahora,
+Howard.
+
+1336
+01:28:45,409 --> 01:28:47,953
+No se atrevan a disparar
+sus estúpidas armas.
+
+1337
+01:28:48,329 --> 01:28:51,082
+- ¿Dónde está Número Cinco?
+- Él está bien. Está en la camioneta.
+
+1338
+01:28:51,332 --> 01:28:52,625
+Ok. Ok.
+
+1339
+01:28:53,209 --> 01:28:56,629
+¿Por qué no se apartan de la camioneta
+tú y la damita...
+
+1340
+01:28:56,879 --> 01:28:58,422
+y nos dejan manejar esto?
+
+1341
+01:28:58,714 --> 01:29:01,300
+Sí, Stephanie, apártate.
+Peligro.
+
+1342
+01:29:01,592 --> 01:29:03,094
+Ahora escuchen...
+
+1343
+01:29:03,511 --> 01:29:06,347
+He logrado activar el módulo
+de comando vocal.
+
+1344
+01:29:06,722 --> 01:29:07,890
+¡Maldición!
+
+1345
+01:29:08,182 --> 01:29:10,726
+Estoy enfermo y cansado de escuchar
+esa mierda técnica.
+
+1346
+01:29:11,185 --> 01:29:13,062
+Cállese, Schroeder,
+yo manejaré esto.
+
+1347
+01:29:13,396 --> 01:29:14,563
+Nos está demorando.
+
+1348
+01:29:16,607 --> 01:29:21,445
+Crosby, tendremos que pedirte
+que rindas al robot.
+
+1349
+01:29:23,531 --> 01:29:24,532
+¡No!
+
+1350
+01:29:25,366 --> 01:29:27,952
+- ¿Stat?
+- ¡Stat!
+
+1351
+01:29:28,619 --> 01:29:31,789
+- Por cierto, ¿qué quiere decir Stat?
+- No lo sé.
+
+1352
+01:29:32,373 --> 01:29:34,083
+Pero ese no es el punto.
+
+1353
+01:29:34,458 --> 01:29:37,169
+Necesitamos ese robot.
+
+1354
+01:29:37,420 --> 01:29:38,796
+Howard, escucha...
+
+1355
+01:29:39,088 --> 01:29:41,132
+Yo sé lo que está funcionando mal.
+
+1356
+01:29:41,590 --> 01:29:42,925
+Disculpa, Crosby...
+
+1357
+01:29:43,217 --> 01:29:44,677
+no podemos arriesgarnos más.
+
+1358
+01:29:45,052 --> 01:29:47,013
+No vamos a perder
+de nuevo esa cosa.
+
+1359
+01:29:47,346 --> 01:29:50,474
+Howard, si tú solo vinieras
+e inspeccionaras la unidad...
+
+1360
+01:29:53,185 --> 01:29:54,979
+¡Son una pandilla
+de mentirosos!
+
+1361
+01:29:55,271 --> 01:29:57,565
+¡Tan pronto como se despeje,
+abran fuego!
+
+1362
+01:29:57,857 --> 01:29:59,734
+- ¡Schroeder!
+- Yo me ocuparé de esto.
+
+1363
+01:29:59,984 --> 01:30:01,694
+No, no va a tomar el mando.
+Ahora escuchen...
+
+1364
+01:30:04,196 --> 01:30:05,948
+¡Banzai!
+
+1365
+01:30:10,161 --> 01:30:11,912
+<i>¡No tiren!
+¡No tiren!</i>
+
+1366
+01:30:12,204 --> 01:30:14,081
+¡Está vivo!
+¡Está vivo!
+
+1367
+01:30:17,418 --> 01:30:18,502
+Detenlos, Howard.
+
+1368
+01:30:18,753 --> 01:30:20,338
+¡Estás cometiendo el más grande
+error de la historia!
+
+1369
+01:30:20,588 --> 01:30:22,298
+¡Está vivo!
+Puedo probarlo.
+
+1370
+01:30:25,217 --> 01:30:27,470
+No, mira, está bien.
+¡Va a lograrlo!
+
+1371
+01:31:18,229 --> 01:31:19,480
+¡No!
+
+1372
+01:31:34,578 --> 01:31:36,414
+¡Número Cinco!
+
+1373
+01:31:59,270 --> 01:32:02,898
+Oh, Dios mío.
+Sácame de aquí.
+
+1374
+01:32:14,118 --> 01:32:16,370
+¡Magnífico! ¡Magnífico!
+
+1375
+01:32:16,704 --> 01:32:19,206
+¡De esa manera es como
+se da una lección!
+
+1376
+01:32:19,540 --> 01:32:22,585
+Se perdieron años de investigación
+y usted feliz como cerdo en albañal.
+
+1377
+01:32:22,835 --> 01:32:24,879
+Sólo hice mi trabajo, señor.
+
+1378
+01:32:25,796 --> 01:32:28,591
+A partir de ahora
+podrá hacerlo en otro lugar.
+
+1379
+01:32:56,786 --> 01:32:58,412
+¿Vas a estar bien?
+
+1380
+01:32:59,705 --> 01:33:01,624
+No lo creo.
+
+1381
+01:33:01,999 --> 01:33:03,834
+No por un tiempo.
+
+1382
+01:33:07,380 --> 01:33:09,298
+Lamento que hayas perdido tu trabajo.
+
+1383
+01:33:09,966 --> 01:33:12,426
+Pero estoy contenta de
+que hayas dejado Nova.
+
+1384
+01:33:14,679 --> 01:33:17,098
+- ¿Qué vas a hacer ahora?
+- Aún no lo sé.
+
+1385
+01:33:18,224 --> 01:33:20,810
+Mi padre me dejó
+unos pocos acres en Montana.
+
+1386
+01:33:21,477 --> 01:33:23,688
+He oído que es maravilloso el lugar
+en esta época del año.
+
+1387
+01:33:24,105 --> 01:33:25,523
+¡Gran idea!
+
+1388
+01:33:25,982 --> 01:33:28,401
+Digo que demos una vuelta por allí
+e investiguemos.
+
+1389
+01:33:31,362 --> 01:33:33,447
+¡Hola, cariño!
+¡Estoy en casa!
+
+1390
+01:33:33,948 --> 01:33:35,408
+¿Número Cinco?
+
+1391
+01:33:38,285 --> 01:33:40,746
+¡Detente, detente,
+rápido, detente!
+
+1392
+01:33:49,171 --> 01:33:51,465
+- ¡Número Cinco!
+- ¡Stephanie!
+
+1393
+01:33:51,799 --> 01:33:54,343
+Es tan bueno verte.
+Pensé que te habían volado.
+
+1394
+01:33:54,719 --> 01:33:57,263
+Duplicado. Facsímil.
+¡Réplica!
+
+1395
+01:33:58,597 --> 01:34:01,267
+Hizo un duplicado de sí mismo
+con todos estos repuestos.
+
+1396
+01:34:01,600 --> 01:34:03,352
+¡Es increíble!
+¡Este tipo es un genio!
+
+1397
+01:34:03,728 --> 01:34:06,230
+- Por encima del promedio.
+- ¡Eres grandioso!
+
+1398
+01:34:06,522 --> 01:34:08,524
+¡Eres estupendamente
+grandioso!
+
+1399
+01:34:09,650 --> 01:34:11,277
+¿Qué hacemos ahora?
+
+1400
+01:34:11,569 --> 01:34:13,279
+Vamos, hagamos lo que él dice.
+Vamos a Montana.
+
+1401
+01:34:14,613 --> 01:34:16,991
+Tengo cuarenta acres allí.
+El lugar ideal para esconderlo...
+
+1402
+01:34:17,199 --> 01:34:18,534
+y absorber datos.
+
+1403
+01:34:18,868 --> 01:34:20,369
+No lo sé. Tengo
+responsabilidades aquí.
+
+1404
+01:34:20,661 --> 01:34:22,830
+- ¿Y qué hay de mis animales?
+- Vamos, Stephanie.
+
+1405
+01:34:23,164 --> 01:34:25,541
+Espera un minuto.
+¿Dijiste cuarenta acres?
+
+1406
+01:34:26,000 --> 01:34:28,294
+¿Escucha, te gustan los animales?
+
+1407
+01:34:29,211 --> 01:34:31,339
+Sí. ¿De cuántos animales
+estamos hablando?
+
+1408
+01:34:31,672 --> 01:34:34,508
+Grandioso. Yo conduzco, ustedes dos
+solucionan esto.
+
+1409
+01:34:46,812 --> 01:34:49,815
+Número Cinco
+nombre estúpido.
+
+1410
+01:34:50,274 --> 01:34:54,445
+- Quiero ser Kevin o Dave.
+- Sólo observa el camino, ¿ok?
+
+1411
+01:34:54,904 --> 01:34:57,073
+Puede ser Johnny.
+Sí.
+
+1412
+01:34:57,448 --> 01:35:00,159
+Johnny Cinco.
+Es excelente.
+
+1413
+01:35:03,287 --> 01:35:04,455
+<i>Choca esos cinco.</i>
+

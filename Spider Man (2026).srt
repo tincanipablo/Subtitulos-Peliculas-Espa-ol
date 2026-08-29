@@ -1,0 +1,9218 @@
+1
+00:01:09,541 --> 00:01:11,583
+<b>Hola, mi nombre es Peter Parker.</b>
+
+2
+00:01:14,083 --> 00:01:15,750
+<b>No me recuerdas, pero yo sí</b>
+
+3
+00:01:15,833 --> 00:01:17,000
+<b>algo que decirte</b>
+
+4
+00:01:17,083 --> 00:01:18,291
+<b>Eso va a parecer una locura.</b>
+
+5
+00:01:21,750 --> 00:01:22,791
+<b>Pero es la verdad.</b>
+
+6
+00:01:24,791 --> 00:01:26,666
+<b>Y sé que me vas a creer</b>
+
+7
+00:01:26,750 --> 00:01:27,416
+<b>porque eres muy bueno</b>
+
+8
+00:01:27,500 --> 00:01:29,458
+<b>a saber cuando estoy mintiendo.</b>
+
+9
+00:01:31,625 --> 00:01:32,541
+<b>E.V., ¿puedes comprobar el</b>
+
+10
+00:01:32,625 --> 00:01:34,208
+<b>¿calibración de mi matriz de orientación?</b>
+
+11
+00:01:34,291 --> 00:01:35,708
+<b>No siento que eso sea algo que esté dentro de mí.</b>
+
+12
+00:01:35,958 --> 00:01:37,458
+<b>Comprobación de la calibración del objetivo.</b>
+
+13
+00:01:47,000 --> 00:01:47,958
+<b>Hola E.V., toma cinco.</b>
+
+14
+00:01:49,000 --> 00:01:49,750
+<b>En espera.</b>
+
+15
+00:01:55,875 --> 00:01:56,958
+<b>Nos conocíamos.</b>
+
+16
+00:01:58,666 --> 00:02:01,916
+<b>Estábamos juntos, pero</b>
+
+17
+00:02:02,000 --> 00:02:03,250
+<b>algo malo iba a pasar.</b>
+
+18
+00:02:03,583 --> 00:02:05,583
+<b>Y la única manera de detenerlo</b>
+
+19
+00:02:05,666 --> 00:02:07,791
+<b>era hacer que todos me olvidaran.</b>
+
+20
+00:02:12,166 --> 00:02:14,333
+<b>Primer día en el MIT, ¡vamos!</b>
+
+21
+00:02:14,416 --> 00:02:16,750
+<b>¡Dios mío, estamos aquí, lo logramos!</b>
+
+22
+00:02:17,708 --> 00:02:18,583
+<b>MJ, vamos.</b>
+
+23
+00:02:18,666 --> 00:02:19,375
+<b>Incluyéndote a ti.</b>
+
+24
+00:02:19,625 --> 00:02:20,708
+<b>Finge que no eres el más feliz</b>
+
+25
+00:02:20,791 --> 00:02:21,333
+<b>alguna vez has estado</b>
+
+26
+00:02:21,416 --> 00:02:22,583
+<b>toda tu vida ahora mismo.</b>
+
+27
+00:02:23,916 --> 00:02:24,291
+<b>No puedo.</b>
+
+28
+00:02:24,750 --> 00:02:25,750
+<b>¡Lo acabas de hacer!</b>
+
+29
+00:02:25,833 --> 00:02:26,416
+<b>Está bien, está bien, está bien.</b>
+
+30
+00:02:26,500 --> 00:02:27,208
+<b>¡Te voy a abrazar!</b>
+
+31
+00:02:27,916 --> 00:02:29,500
+<b>Porque no soy sólo Peter Parker.</b>
+
+32
+00:02:31,750 --> 00:02:32,708
+<b>Soy Spider-Man.</b>
+
+33
+00:02:32,958 --> 00:02:33,625
+<b>Estoy realmente, realmente</b>
+
+34
+00:02:33,708 --> 00:02:34,916
+<b>comprender la cultura aquí</b>
+
+35
+00:02:35,000 --> 00:02:36,416
+<b>de Boston, es muy diferente.</b>
+
+36
+00:02:36,500 --> 00:02:38,125
+<b>Y a veces Spider-Man</b>
+
+37
+00:02:38,208 --> 00:02:39,333
+<b>tiene que hacer lo difícil</b>
+
+38
+00:02:39,416 --> 00:02:41,208
+<b>incluso si le rompe el corazón a Peter Parker.</b>
+
+39
+00:02:41,291 --> 00:02:42,166
+<b>Cuando todos escuchen me gusta,</b>
+
+40
+00:02:42,250 --> 00:02:45,500
+<b>"Pahk el cah por el hahba"</b>
+
+41
+00:02:46,041 --> 00:02:47,708
+<b>Y tal vez esa sea mi responsabilidad.</b>
+
+42
+00:02:49,208 --> 00:02:50,375
+<b>Vivir solo con la verdad.</b>
+
+43
+00:02:52,166 --> 00:02:55,750
+<b>Pero la verdad, MJ, es que te amo.</b>
+
+44
+00:02:57,541 --> 00:02:58,125
+<b>Y espero que en lo profundo</b>
+
+45
+00:02:58,208 --> 00:02:59,458
+<b>abajo, algo dentro de ti</b>
+
+46
+00:02:59,541 --> 00:03:00,958
+<b>Recuerda que tú también me amas.</b>
+
+47
+00:03:02,833 --> 00:03:05,458
+<b>El sospechoso mide 5'8", 5'10", de complexión media.</b>
+
+48
+00:03:05,583 --> 00:03:07,083
+<b>Pero hasta entonces,</b>
+
+49
+00:03:07,166 --> 00:03:08,208
+<b>simplemente será Spider-Man.</b>
+
+50
+00:03:14,208 --> 00:03:14,666
+<b>¡Entrante!</b>
+
+51
+00:03:21,445 --> 00:03:22,570
+<b>¡Oye, oye, oye, espera, espera, espera!</b>
+
+52
+00:03:36,166 --> 00:03:38,208
+<b>Miembros del sindicato criminal Manfredi</b>
+
+53
+00:03:38,291 --> 00:03:40,583
+<b>fueron detenidos ayer por Spider-Man.</b>
+
+54
+00:04:03,625 --> 00:04:05,625
+<b>Oye, vivimos en el mismo piso.</b>
+
+55
+00:04:06,458 --> 00:04:08,041
+<b>Genial.</b>
+
+56
+00:04:12,250 --> 00:04:13,666
+<b>¿Alguien viene alguna vez aquí?</b>
+
+57
+00:04:14,416 --> 00:04:15,875
+<b>No, a menos que les guste el amianto.</b>
+
+58
+00:04:17,000 --> 00:04:19,000
+<b>Solo lo hemos estado usando para almacenamiento.</b>
+
+59
+00:04:20,541 --> 00:04:21,083
+<b>Es perfecto.</b>
+
+60
+00:04:23,381 --> 00:04:25,750
+<b>Hola a todos, Ned, estudiante de segundo año, ha vuelto.</b>
+
+61
+00:04:26,375 --> 00:04:30,541
+<b>Mayor, más sabio, volador, jaja, ¡vamos!</b>
+
+62
+00:04:31,083 --> 00:04:31,458
+<b>Vaya.</b>
+
+63
+00:04:31,833 --> 00:04:31,916
+<b>¿Qué?</b>
+
+64
+00:04:32,000 --> 00:04:32,166
+<b>¿Qué?</b>
+
+65
+00:04:32,250 --> 00:04:33,041
+<b>Está en tu cara.</b>
+
+66
+00:04:33,125 --> 00:04:33,916
+<b>¿Cómo te sientes al respecto?</b>
+
+67
+00:04:34,291 --> 00:04:35,666
+<b>Quiero decir, pareces un entrenador asistente.</b>
+
+68
+00:04:38,916 --> 00:04:42,000
+<b>¿Seguro que quieres hacer esto, Escorpión?</b>
+
+69
+00:04:42,750 --> 00:04:43,750
+<b>¿Me extrañaste, Spidey?</b>
+
+70
+00:04:48,291 --> 00:04:51,375
+<b>Si te dejo desde aquí,</b>
+
+71
+00:04:51,458 --> 00:04:52,166
+<b>cuanto tiempo lo piensas</b>
+
+72
+00:04:52,250 --> 00:04:53,375
+<b>¿Te llevaría tirar al suelo?</b>
+
+73
+00:04:54,708 --> 00:04:55,916
+<b>No lo sé, dímelo tú.</b>
+
+74
+00:04:57,416 --> 00:04:58,708
+<b>¿Vamos a terminar esto con una nota alta?</b>
+
+75
+00:05:04,791 --> 00:05:07,041
+<b>Oye, Lonnie, ¿qué pasó?</b>
+
+76
+00:05:07,833 --> 00:05:09,083
+<b>DeWolff, todos los</b>
+
+77
+00:05:09,166 --> 00:05:09,958
+<b>evidencia que vas a necesitar</b>
+
+78
+00:05:10,041 --> 00:05:11,166
+<b>está en el maletero de su coche.</b>
+
+79
+00:05:11,666 --> 00:05:13,375
+<b>¿Estás intentando quitarme el trabajo, Spider-Man?</b>
+
+80
+00:05:13,458 --> 00:05:14,750
+<b>Oigan, ustedes son los profesionales,</b>
+
+81
+00:05:14,916 --> 00:05:15,916
+<b>Solo soy el voluntario.</b>
+
+82
+00:05:26,916 --> 00:05:28,291
+<b>Es una nueva Nueva York.</b>
+
+83
+00:05:28,833 --> 00:05:29,958
+<b>Gracias a Spider-Man,</b>
+
+84
+00:05:30,041 --> 00:05:31,083
+<b>las tasas de criminalidad han disminuido</b>
+
+85
+00:05:31,250 --> 00:05:32,291
+<b>a un mínimo histórico.</b>
+
+86
+00:05:32,791 --> 00:05:33,583
+<b>Policía y daños</b>
+
+87
+00:05:33,666 --> 00:05:35,041
+<b>el control da gran parte del crédito</b>
+
+88
+00:05:35,125 --> 00:05:36,166
+<b>al héroe enmascarado.</b>
+
+89
+00:05:36,250 --> 00:05:37,083
+<b>Iniciar pruebas de HUD.</b>
+
+90
+00:05:37,541 --> 00:05:39,458
+<b>Robo a mano armada en Civic Union Bank.</b>
+
+91
+00:05:39,875 --> 00:05:41,833
+<b>En los últimos seis meses, ha eliminado</b>
+
+92
+00:05:42,041 --> 00:05:43,541
+<b>todos los principales señores del crimen</b>
+
+93
+00:05:43,625 --> 00:05:45,041
+<b>en los cinco condados,</b>
+
+94
+00:05:45,125 --> 00:05:46,250
+<b>incluido el</b>
+
+95
+00:05:46,333 --> 00:05:48,333
+<b>grupo ninja superpoderoso, The Hand.</b>
+
+96
+00:05:52,333 --> 00:05:54,208
+<b>Él es el orgullo de la ciudad de Nueva York,</b>
+
+97
+00:05:54,416 --> 00:05:56,583
+<b>el héroe en el que todo adulto confía</b>
+
+98
+00:05:57,250 --> 00:05:58,708
+<b>y todo niño quiere serlo.</b>
+
+99
+00:06:00,291 --> 00:06:01,708
+<b>Último semestre, MIT.</b>
+
+100
+00:06:02,458 --> 00:06:04,791
+<b>Dios mío, nos graduaremos en un mes.</b>
+
+101
+00:06:05,416 --> 00:06:06,791
+<b>Hemos creado tantos recuerdos.</b>
+
+102
+00:06:07,041 --> 00:06:08,000
+<b>¿Por dónde empiezo?</b>
+
+103
+00:06:08,916 --> 00:06:09,666
+<b>Natación nocturna en el</b>
+
+104
+00:06:09,750 --> 00:06:11,458
+<b>Charles River con Jim y Wylie,</b>
+
+105
+00:06:12,000 --> 00:06:13,041
+<b>la comida infame</b>
+
+106
+00:06:13,125 --> 00:06:14,625
+<b>pelea en el Banana Lounge,</b>
+
+107
+00:06:15,125 --> 00:06:16,666
+<b>pasando toda la noche en semental</b>
+
+108
+00:06:16,750 --> 00:06:18,791
+<b>cinco con MJ y Nate Dawg.</b>
+
+109
+00:06:19,750 --> 00:06:20,625
+<b>Se siente como ayer</b>
+
+110
+00:06:20,708 --> 00:06:21,541
+<b>Estaba sentado en un techo</b>
+
+111
+00:06:21,625 --> 00:06:22,458
+<b>con MJ soñando</b>
+
+112
+00:06:22,541 --> 00:06:23,583
+<b>sobre venir aquí juntos</b>
+
+113
+00:06:23,666 --> 00:06:25,375
+<b>y todavía no puedo creer que lo hayamos logrado.</b>
+
+114
+00:06:25,833 --> 00:06:27,333
+<b>Estoy muy agradecido por todo</b>
+
+115
+00:06:27,416 --> 00:06:28,291
+<b>los amigos que he hecho.</b>
+
+116
+00:06:28,666 --> 00:06:29,583
+<b>No podía imaginarme yendo</b>
+
+117
+00:06:29,666 --> 00:06:30,750
+<b>a través de esto con cualquier otra persona.</b>
+
+118
+00:06:31,250 --> 00:06:32,875
+<b>Ned, ¿quién crees que está viendo esto realmente?</b>
+
+119
+00:06:33,125 --> 00:06:35,416
+<b>No lo sé, tal vez alguien.</b>
+
+120
+00:06:35,958 --> 00:06:36,875
+<b>Está bien, adiós alguien.</b>
+
+121
+00:06:36,958 --> 00:06:37,958
+<b>¿Qué? Adiós, hemos terminado.</b>
+
+122
+00:06:38,333 --> 00:06:38,541
+<b>¡No!</b>
+
+123
+00:06:57,208 --> 00:06:57,708
+<b>Quiero decir, estamos hablando</b>
+
+124
+00:06:57,791 --> 00:06:59,041
+<b>sobre el centro de Brooklyn</b>
+
+125
+00:06:59,250 --> 00:07:00,333
+<b>a plena luz del día.</b>
+
+126
+00:07:00,416 --> 00:07:01,666
+<b>Un trabajo de alto perfil como ese,</b>
+
+127
+00:07:01,750 --> 00:07:03,000
+<b>Sabes que Foswell estuvo involucrado.</b>
+
+128
+00:07:03,250 --> 00:07:05,291
+<b>Sí, te escucho, pero ¿puedes demostrarlo?</b>
+
+129
+00:07:05,583 --> 00:07:06,083
+<b>Sí, me voy</b>
+
+130
+00:07:06,166 --> 00:07:07,333
+<b>a través de sus registros financieros</b>
+
+131
+00:07:07,500 --> 00:07:08,916
+<b>y sigo a su equipo todas las noches.</b>
+
+132
+00:07:09,791 --> 00:07:11,416
+<b>¿Haces algo además de trabajar?</b>
+
+133
+00:07:12,000 --> 00:07:12,708
+<b>Ya conoces el dicho</b>
+
+134
+00:07:12,791 --> 00:07:13,625
+<b>haces algo que amas,</b>
+
+135
+00:07:13,708 --> 00:07:14,791
+<b>No trabajas ni un día de tu vida.</b>
+
+136
+00:07:15,708 --> 00:07:16,250
+<b>No puede estar en eso.</b>
+
+137
+00:07:16,500 --> 00:07:17,333
+<b>Mamá, ¿dónde está mi calculadora?</b>
+
+138
+00:07:17,791 --> 00:07:18,291
+<b>No lo sé.</b>
+
+139
+00:07:18,666 --> 00:07:19,625
+<b>Confía en mí, ¿de acuerdo?</b>
+
+140
+00:07:20,041 --> 00:07:21,958
+<b>Estar casado con el trabajo nunca termina bien.</b>
+
+141
+00:07:22,625 --> 00:07:23,916
+<b>No te preocupes, estaré bien.</b>
+
+142
+00:07:24,541 --> 00:07:24,833
+<b>¿Sí?</b>
+
+143
+00:07:25,500 --> 00:07:26,750
+<b>¿Aún tienes dolores de cabeza?</b>
+
+144
+00:07:28,625 --> 00:07:30,791
+<b>Sí, pero estaré bien.</b>
+
+145
+00:07:31,250 --> 00:07:32,000
+<b>No lo sé, hombre.</b>
+
+146
+00:07:32,083 --> 00:07:32,666
+<b>Creo que tu cuerpo</b>
+
+147
+00:07:32,750 --> 00:07:33,625
+<b>tratando de decirte algo.</b>
+
+148
+00:07:34,250 --> 00:07:35,458
+<b>Como si necesitaras quitarte ese traje</b>
+
+149
+00:07:35,541 --> 00:07:36,375
+<b>de vez en cuando.</b>
+
+150
+00:07:36,791 --> 00:07:38,583
+<b>Mamá, ¿sabes dónde está mi calculadora?</b>
+
+151
+00:07:38,666 --> 00:07:39,291
+<b>No lo sé, papi.</b>
+
+152
+00:07:40,125 --> 00:07:41,041
+<b>Lo que necesitas es algo</b>
+
+153
+00:07:41,125 --> 00:07:42,250
+<b>conexión humana real.</b>
+
+154
+00:07:42,833 --> 00:07:43,916
+<b>¿Qué? ¿Y no nos conectamos?</b>
+
+155
+00:07:44,500 --> 00:07:45,041
+<b>No, amigo.</b>
+
+156
+00:07:45,541 --> 00:07:47,000
+<b>No sé tu nombre, tu</b>
+
+157
+00:07:47,083 --> 00:07:48,750
+<b>cara, o nada sobre ti.</b>
+
+158
+00:07:49,250 --> 00:07:50,375
+<b>Creo que nunca me lo has preguntado</b>
+
+159
+00:07:50,458 --> 00:07:51,708
+<b>una pregunta sobre mi vida.</b>
+
+160
+00:07:51,791 --> 00:07:52,541
+<b>Claro que sí.</b>
+
+161
+00:07:52,791 --> 00:07:54,000
+<b>Sí, ¿cómo se llaman mis hijos?</b>
+
+162
+00:07:54,708 --> 00:07:55,458
+<b>Bueno, para empezar,</b>
+
+163
+00:07:55,541 --> 00:07:56,541
+<b>el nombre de tu hijo es Poppy.</b>
+
+164
+00:07:57,625 --> 00:07:59,208
+<b>¿Es Spider-Man?</b>
+
+165
+00:07:59,541 --> 00:08:01,166
+<b>No puedo decirte eso, cariño.</b>
+
+166
+00:08:01,750 --> 00:08:02,916
+<b>¿Eso significa que es Spider-Man?</b>
+
+167
+00:08:04,000 --> 00:08:04,250
+<b>Dios.</b>
+
+168
+00:08:07,166 --> 00:08:08,208
+<b>Se dirige un tanque secuestrado</b>
+
+169
+00:08:08,291 --> 00:08:09,833
+<b>en dirección sur pasando la calle 34.</b>
+
+170
+00:08:10,000 --> 00:08:11,333
+<b>Todas las unidades disponibles responden.</b>
+
+171
+00:08:11,916 --> 00:08:12,750
+<b>Oye, ¿entiendes esto?</b>
+
+172
+00:08:13,166 --> 00:08:14,375
+<b>Más trabajo, qué suerte tienes.</b>
+
+173
+00:08:14,833 --> 00:08:15,791
+<b>Está bien, nos vemos allí.</b>
+
+174
+00:08:15,875 --> 00:08:16,791
+<b>Lo siento mucho, me tengo que ir.</b>
+
+175
+00:08:25,958 --> 00:08:26,333
+<b>¡Vaya!</b>
+
+176
+00:08:32,041 --> 00:08:34,083
+<b>Espera, espera, espera.</b>
+
+177
+00:09:35,333 --> 00:09:36,375
+<b>¡Te tengo, Spidey!</b>
+
+178
+00:09:36,666 --> 00:09:37,791
+<b>No, no, no te necesito.</b>
+
+179
+00:09:52,666 --> 00:09:53,166
+<b>¡Oye, cabeza arriba!</b>
+
+180
+00:09:55,375 --> 00:09:55,916
+<b>¿Estás bien, chico?</b>
+
+181
+00:09:56,541 --> 00:09:57,166
+<b>Sí, estás bien.</b>
+
+182
+00:09:57,791 --> 00:09:58,291
+<b>Hasta luego.</b>
+
+183
+00:10:00,583 --> 00:10:03,583
+<b>No lo sabrías</b>
+
+184
+00:10:03,666 --> 00:10:04,416
+<b>con sólo mirarlo,</b>
+
+185
+00:10:04,500 --> 00:10:05,666
+<b>pero esta misma calle</b>
+
+186
+00:10:05,750 --> 00:10:07,000
+<b>fue completamente destruido</b>
+
+187
+00:10:07,083 --> 00:10:08,333
+<b>en la Batalla de Nueva York.</b>
+
+188
+00:10:16,166 --> 00:10:17,166
+<b>¡Vamos, vamos!</b>
+
+189
+00:10:33,250 --> 00:10:33,708
+<b>¡Dios!</b>
+
+190
+00:10:40,083 --> 00:10:43,125
+<b>Vamos.</b>
+
+191
+00:10:44,416 --> 00:10:47,208
+<b>¿Qué diablos, Frank?</b>
+
+192
+00:10:47,291 --> 00:10:48,208
+<b>¡Me acabas de atropellar con una furgoneta!</b>
+
+193
+00:10:48,583 --> 00:10:49,416
+<b>Deja de lloriquear.</b>
+
+194
+00:10:49,916 --> 00:10:51,083
+<b>No volveremos a hacer eso, Frank.</b>
+
+195
+00:10:51,375 --> 00:10:52,500
+<b>Tienes toda la razón, no lo somos.</b>
+
+196
+00:10:52,875 --> 00:10:53,416
+<b>Esta vez vas a</b>
+
+197
+00:10:53,500 --> 00:10:54,583
+<b>Apártate de mi camino.</b>
+
+198
+00:10:55,000 --> 00:10:55,333
+<b>Qué quieres decir</b>
+
+199
+00:10:55,416 --> 00:10:56,333
+<b>¿en lugar de salvar tu vida?</b>
+
+200
+00:10:56,791 --> 00:10:57,833
+<b>No, tienes que hablar</b>
+
+201
+00:10:57,916 --> 00:10:58,916
+<b>sobre esa Staten Island</b>
+
+202
+00:10:59,041 --> 00:10:59,791
+<b>¿tonterías otra vez?</b>
+
+203
+00:11:00,208 --> 00:11:01,291
+<b>No, bueno, lo dijiste tú, no yo.</b>
+
+204
+00:11:01,708 --> 00:11:02,166
+<b>Lo es.</b>
+
+205
+00:11:02,250 --> 00:11:03,291
+<b>Mira, hombre, no puedes simplemente pegarte un tiro</b>
+
+206
+00:11:03,375 --> 00:11:04,333
+<b>fuera de cada situación.</b>
+
+207
+00:11:04,625 --> 00:11:05,625
+<b>Las personas inocentes resultan heridas.</b>
+
+208
+00:11:05,958 --> 00:11:06,500
+<b>¿Qué crees</b>
+
+209
+00:11:06,583 --> 00:11:07,916
+<b>rango inferior en ese tanque, ¿tonto?</b>
+
+210
+00:11:13,791 --> 00:11:14,541
+<b>Haz lo que quieras.</b>
+
+211
+00:11:18,416 --> 00:11:18,916
+<b>Imbécil.</b>
+
+212
+00:11:20,250 --> 00:11:21,291
+<b>Este maldito tipo.</b>
+
+213
+00:11:35,686 --> 00:11:36,264
+<b>Madre.....</b>
+
+214
+00:11:37,875 --> 00:11:39,041
+<b>Vete a casa, Frank.</b>
+
+215
+00:11:43,958 --> 00:11:45,000
+<b>Voy a matar a este niño.</b>
+
+216
+00:11:50,416 --> 00:11:51,500
+<b>¿DeWolff? -¿Vas a</b>
+
+217
+00:11:51,583 --> 00:11:52,625
+<b>¿Detener esa cosa o qué?</b>
+
+218
+00:11:53,083 --> 00:11:54,625
+<b>Dirigiéndose directamente al control de daños</b>
+
+219
+00:11:54,708 --> 00:11:55,666
+<b>centro de detención.</b>
+
+220
+00:11:55,750 --> 00:11:56,333
+<b>Lo estoy intentando.</b>
+
+221
+00:11:56,750 --> 00:11:58,708
+<b>Esfuérzate más, hay muchos tipos que dan miedo</b>
+
+222
+00:11:58,791 --> 00:11:59,666
+<b>Encerrado allí.</b>
+
+223
+00:11:59,875 --> 00:12:01,166
+<b>¿Quién crees que los puso ahí?</b>
+
+224
+00:12:02,250 --> 00:12:03,416
+<b>Vamos, escorpión.</b>
+
+225
+00:12:04,750 --> 00:12:05,125
+<b>Día de mudanza.</b>
+
+226
+00:12:17,958 --> 00:12:19,500
+<b>Vamos.</b>
+
+227
+00:12:33,875 --> 00:12:35,333
+<b>Congelate, déjanos ahora.</b>
+
+228
+00:12:36,791 --> 00:12:37,833
+<b>Muy bien, váyanse todos.</b>
+
+229
+00:12:37,916 --> 00:12:39,250
+<b>Este tipo está armado y es peligroso.</b>
+
+230
+00:12:48,166 --> 00:12:52,791
+<b>Bájese del vehículo, señora.</b>
+
+231
+00:12:53,583 --> 00:12:55,916
+<b>Yo estaba pensando lo mismo.</b>
+
+232
+00:13:04,208 --> 00:13:04,708
+<b>¿El Hombre Araña?</b>
+
+233
+00:13:06,958 --> 00:13:07,583
+<b>¿Dónde estoy?</b>
+
+234
+00:13:13,375 --> 00:13:15,625
+<b>¿Qué?</b>
+
+235
+00:13:20,000 --> 00:13:21,375
+<b>Mantenla para interrogarla. Despeja el edificio.</b>
+
+236
+00:13:24,666 --> 00:13:26,041
+<b>Disfruta el viaje, escorpión.</b>
+
+237
+00:13:26,666 --> 00:13:27,333
+<b>No lo verás</b>
+
+238
+00:13:27,416 --> 00:13:28,750
+<b>mucha luz del día en Supermax.</b>
+
+239
+00:13:30,250 --> 00:13:31,625
+<b>Los escorpiones son nocturnos, amigo.</b>
+
+240
+00:13:35,000 --> 00:13:36,083
+<b>El edificio está siendo atacado.</b>
+
+241
+00:13:36,541 --> 00:13:37,750
+<b>Saca al prisionero de aquí ahora mismo.</b>
+
+242
+00:13:42,916 --> 00:13:43,375
+<b>¡Señor!</b>
+
+243
+00:14:02,458 --> 00:14:03,583
+<b>Tienes que despegar ahora.</b>
+
+244
+00:14:03,958 --> 00:14:05,833
+<b>El edificio no tiene ninguna brecha, vamos, vamos.</b>
+
+245
+00:14:06,375 --> 00:14:08,916
+<b>Muy bien, enciende, vamos, vamos.</b>
+
+246
+00:14:17,041 --> 00:14:17,750
+<b>¡Cambio de planes!</b>
+
+247
+00:14:18,708 --> 00:14:20,333
+<b>Llévalo al helipuerto de Bellevue.</b>
+
+248
+00:14:21,333 --> 00:14:21,500
+<b>¿Qué?</b>
+
+249
+00:14:22,041 --> 00:14:23,208
+<b>Esa es una orden del</b>
+
+250
+00:14:23,291 --> 00:14:24,875
+<b>Director Metzger, ¡váyase ahora!</b>
+
+251
+00:14:25,541 --> 00:14:25,958
+<b>Copia eso.</b>
+
+252
+00:14:37,833 --> 00:14:38,750
+<b>Oye, ¿qué?</b>
+
+253
+00:14:39,291 --> 00:14:40,458
+<b>¿Cómo llegué aquí?</b>
+
+254
+00:14:45,333 --> 00:14:47,958
+<b>Spider-Man, sálvame, ¿quieres?</b>
+
+255
+00:14:52,458 --> 00:14:54,750
+<b>¿Quién eres?</b>
+
+256
+00:14:56,458 --> 00:14:57,250
+<b>Puedes verme.</b>
+
+257
+00:14:57,875 --> 00:14:59,375
+<b>Dime quién eres.</b>
+
+258
+00:15:00,750 --> 00:15:01,250
+<b>Tú primero.</b>
+
+259
+00:15:04,958 --> 00:15:07,000
+<b>Oye, nombre.</b>
+
+260
+00:15:10,791 --> 00:15:15,500
+<b>Me echaste, interesante.</b>
+
+261
+00:15:16,291 --> 00:15:17,458
+<b>¿Qué diablos fue eso?</b>
+
+262
+00:15:18,083 --> 00:15:19,541
+<b>¿Acabas de intentar saltar a mi mente?</b>
+
+263
+00:15:20,583 --> 00:15:22,291
+<b>Ya sabes, todo el tiempo</b>
+
+264
+00:15:22,375 --> 00:15:23,625
+<b>Me has estado persiguiendo,</b>
+
+265
+00:15:24,291 --> 00:15:25,250
+<b>te olvidaste preguntarte</b>
+
+266
+00:15:25,333 --> 00:15:26,833
+<b>una pregunta muy importante.</b>
+
+267
+00:15:29,000 --> 00:15:29,750
+<b>¿Qué hay en el tanque?</b>
+
+268
+00:15:32,416 --> 00:15:32,666
+<b>¡Vamos!</b>
+
+269
+00:15:48,500 --> 00:15:48,833
+<b>¿El Hombre Araña?</b>
+
+270
+00:15:50,666 --> 00:15:51,208
+<b>¿Qué acaba de pasar?</b>
+
+271
+00:15:54,750 --> 00:15:55,250
+<b>No lo sé.</b>
+
+272
+00:15:58,208 --> 00:16:00,958
+<b>Oye, así se hace, Spidey. ¿Están bien chicos? ¿Estás bien?</b>
+
+273
+00:16:01,791 --> 00:16:03,541
+<b>Te lo juro, todo lo que dije lo hice,</b>
+
+274
+00:16:03,708 --> 00:16:04,750
+<b>No recuerdo haber hecho nada.</b>
+
+275
+00:16:04,833 --> 00:16:05,708
+<b>Está bien, está bien, mira,</b>
+
+276
+00:16:05,791 --> 00:16:06,875
+<b>Deja que estas personas te cuiden bien.</b>
+
+277
+00:16:06,956 --> 00:16:07,750
+<b>Nunca te haría daño.</b>
+
+278
+00:16:08,416 --> 00:16:09,250
+<b>Te amo, Spider-Man.</b>
+
+279
+00:16:09,458 --> 00:16:10,500
+<b>Sí, está bien, amigo, está bien.</b>
+
+280
+00:16:11,000 --> 00:16:11,541
+<b>Oye, ¿qué tienes?</b>
+
+281
+00:16:11,791 --> 00:16:12,500
+<b>Toma, toma esto.</b>
+
+282
+00:16:13,208 --> 00:16:14,750
+<b>Chopper llevó a Scorpion a Bellevue,</b>
+
+283
+00:16:14,833 --> 00:16:15,833
+<b>Diez minutos después, un guardia</b>
+
+284
+00:16:15,916 --> 00:16:16,916
+<b>Lo acompañé hasta la puerta.</b>
+
+285
+00:16:17,166 --> 00:16:17,375
+<b>¿Qué?</b>
+
+286
+00:16:18,500 --> 00:16:19,125
+<b>¿Qué pasa con el tanque?</b>
+
+287
+00:16:19,708 --> 00:16:20,458
+<b>Robado del daño</b>
+
+288
+00:16:20,541 --> 00:16:21,916
+<b>almacén de control en Brooklyn,</b>
+
+289
+00:16:22,166 --> 00:16:24,041
+<b>El conductor era un conserje que trabajaba allí.</b>
+
+290
+00:16:24,541 --> 00:16:25,083
+<b>¿Tienes un motivo?</b>
+
+291
+00:16:25,625 --> 00:16:27,416
+<b>Nada. Y sin antecedentes penales.</b>
+
+292
+00:16:28,041 --> 00:16:29,333
+<b>Scorpion debe haber llegado a ella de alguna manera.</b>
+
+293
+00:16:30,916 --> 00:16:31,541
+<b>Sí, tal vez.</b>
+
+294
+00:16:32,416 --> 00:16:33,125
+<b>¿Qué quieres decir con tal vez?</b>
+
+295
+00:16:33,791 --> 00:16:35,666
+<b>Quiero decir, no lo sé</b>
+
+296
+00:16:36,500 --> 00:16:37,666
+<b>pero conozco a alguien que podría hacerlo.</b>
+
+297
+00:16:38,208 --> 00:16:38,666
+<b>¿Adónde vas?</b>
+
+298
+00:16:39,125 --> 00:16:40,625
+<b>Sigues las pistas sobre Scorpion.</b>
+
+299
+00:16:40,875 --> 00:16:41,708
+<b>Voy a ir a hablar con alguien.</b>
+
+300
+00:16:57,708 --> 00:17:00,916
+<b>Hola, ¿es este 3250 Brighton Beach?</b>
+
+301
+00:17:05,958 --> 00:17:09,333
+<b>Está bien, creo que sé lo que eso significa.</b>
+
+302
+00:17:13,916 --> 00:17:14,916
+<b>Quítate la ropa.</b>
+
+303
+00:17:17,541 --> 00:17:18,625
+<b>¿Qué?</b>
+
+304
+00:17:19,833 --> 00:17:21,500
+<b>No llevas ropa en la banya.</b>
+
+305
+00:17:23,000 --> 00:17:23,875
+<b>Deshazte del leotardo.</b>
+
+306
+00:17:25,500 --> 00:17:26,750
+<b>Esto no es un leotardo.</b>
+
+307
+00:17:27,750 --> 00:17:29,541
+<b>Tu mensaje de texto decía que esta era tu oficina.</b>
+
+308
+00:17:31,083 --> 00:17:32,000
+<b>Esta es mi oficina.</b>
+
+309
+00:17:33,250 --> 00:17:33,750
+<b>Entra.</b>
+
+310
+00:17:35,291 --> 00:17:36,625
+<b>Estoy bien, gracias.</b>
+
+311
+00:17:36,833 --> 00:17:37,291
+<b>Yo sólo--</b>
+
+312
+00:17:37,375 --> 00:17:39,625
+<b>Wah, wah, mi oficina, mis reglas.</b>
+
+313
+00:17:40,125 --> 00:17:41,500
+<b>De esta manera llegas a</b>
+
+314
+00:17:41,583 --> 00:17:43,625
+<b>disfruta de un agradable y relajante baño,</b>
+
+315
+00:17:43,958 --> 00:17:45,041
+<b>y puedo ver eso</b>
+
+316
+00:17:45,125 --> 00:17:46,250
+<b>no tienes armas,</b>
+
+317
+00:17:46,458 --> 00:17:47,250
+<b>y ambos ganamos.</b>
+
+318
+00:17:50,416 --> 00:17:50,541
+<b>Está bien.</b>
+
+319
+00:18:00,500 --> 00:18:00,708
+<b>¿En serio?</b>
+
+320
+00:18:01,250 --> 00:18:02,708
+<b>¿Nunca te lo quitarías?</b>
+
+321
+00:18:03,041 --> 00:18:04,083
+<b>No, ya sabes, derrota</b>
+
+322
+00:18:04,166 --> 00:18:05,500
+<b>todo el asunto del anonimato.</b>
+
+323
+00:18:05,583 --> 00:18:07,208
+<b>Incluso para tu novia,</b>
+
+324
+00:18:07,458 --> 00:18:09,666
+<b>¿o novio, o lo que sea?</b>
+
+325
+00:18:10,625 --> 00:18:12,708
+<b>Hay muchas conjeturas en línea.</b>
+
+326
+00:18:13,125 --> 00:18:15,458
+<b>Y arte súper gráfico, ¿lo has visto?</b>
+
+327
+00:18:16,041 --> 00:18:18,166
+<b>El que está contigo y los diez Mysterios--</b>
+
+328
+00:18:18,791 --> 00:18:20,666
+<b>Sí, sí, sí, lo he visto.</b>
+
+329
+00:18:21,250 --> 00:18:22,750
+<b>Para ser honesto, es difícil no verlo</b>
+
+330
+00:18:22,833 --> 00:18:23,833
+<b>pero mira, no tengo a nadie.</b>
+
+331
+00:18:23,916 --> 00:18:24,875
+<b>Me guardo un poco para mí mismo.</b>
+
+332
+00:18:25,625 --> 00:18:27,000
+<b>¿Solo todo el tiempo?</b>
+
+333
+00:18:27,375 --> 00:18:28,625
+<b>Con razón estás tan triste.</b>
+
+334
+00:18:29,333 --> 00:18:30,291
+<b>No estoy tan triste.</b>
+
+335
+00:18:30,541 --> 00:18:31,250
+<b>Un poco.</b>
+
+336
+00:18:31,333 --> 00:18:32,125
+<b>¿Podríamos simplemente hablar de</b>
+
+337
+00:18:32,208 --> 00:18:33,125
+<b>lo que vine a hablar contigo</b>
+
+338
+00:18:33,208 --> 00:18:34,666
+<b>¿sobre el ataque al control de daños?</b>
+
+339
+00:18:35,250 --> 00:18:38,708
+<b>Sí, entonces esa es más tu área.</b>
+
+340
+00:18:39,541 --> 00:18:41,833
+<b>Como patatas pequeñas.</b>
+
+341
+00:18:42,625 --> 00:18:44,708
+<b>Mientras que los nuevos Vengadores son</b>
+
+342
+00:18:44,791 --> 00:18:48,583
+<b>centrándonos en cosas importantes de la papa.</b>
+
+343
+00:18:50,083 --> 00:18:50,916
+<b>Bien, está bien, bueno</b>
+
+344
+00:18:51,000 --> 00:18:52,583
+<b>Hay más que eso.</b>
+
+345
+00:18:52,666 --> 00:18:55,083
+<b>Ya sabes, el conductor y</b>
+
+346
+00:18:55,166 --> 00:18:56,541
+<b>los demás que estaban ayudando,</b>
+
+347
+00:18:56,916 --> 00:18:57,791
+<b>era como si alguien estuviera</b>
+
+348
+00:18:57,875 --> 00:18:59,041
+<b>hablándome a través de ellos.</b>
+
+349
+00:18:59,291 --> 00:19:00,166
+<b>Como si alguien estuviera mirando</b>
+
+350
+00:19:00,250 --> 00:19:01,375
+<b>a través de sus ojos.</b>
+
+351
+00:19:02,041 --> 00:19:02,916
+<b>Y te estás preguntando</b>
+
+352
+00:19:03,000 --> 00:19:03,958
+<b>si es control mental.</b>
+
+353
+00:19:04,250 --> 00:19:04,625
+<b>Exactamente.</b>
+
+354
+00:19:04,916 --> 00:19:06,708
+<b>Como lo usaron conmigo en la Sala Roja.</b>
+
+355
+00:19:06,791 --> 00:19:07,166
+<b>Exactamente.</b>
+
+356
+00:19:07,250 --> 00:19:08,166
+<b>Y las demás viudas.</b>
+
+357
+00:19:08,458 --> 00:19:08,666
+<b>Correcto.</b>
+
+358
+00:19:08,916 --> 00:19:10,208
+<b>Cierto, no, no lo creo.</b>
+
+359
+00:19:10,541 --> 00:19:12,041
+<b>En realidad creo que es</b>
+
+360
+00:19:12,125 --> 00:19:14,041
+<b>probablemente más bien posesión.</b>
+
+361
+00:19:14,916 --> 00:19:15,541
+<b>¿Posesión?</b>
+
+362
+00:19:17,208 --> 00:19:18,666
+<b>Como un fantasma o un demonio</b>
+
+363
+00:19:18,750 --> 00:19:20,833
+<b>o en Rusia tenemos a Leshy.</b>
+
+364
+00:19:20,916 --> 00:19:24,250
+<b>Leshy gobierna el bosque y puede poseer.</b>
+
+365
+00:19:26,916 --> 00:19:27,166
+<b>Lo siento.</b>
+
+366
+00:19:28,125 --> 00:19:29,041
+<b>Sea lo que sea, ellos</b>
+
+367
+00:19:29,125 --> 00:19:29,833
+<b>estás buscando algo.</b>
+
+368
+00:19:30,375 --> 00:19:31,500
+<b>Este es el cuarto ataque</b>
+
+369
+00:19:31,583 --> 00:19:32,458
+<b>sobre el control de daños</b>
+
+370
+00:19:32,541 --> 00:19:33,458
+<b>instalación este mes.</b>
+
+371
+00:19:34,541 --> 00:19:35,625
+<b>¿Qué crees que están buscando?</b>
+
+372
+00:19:36,166 --> 00:19:36,791
+<b>No lo sé.</b>
+
+373
+00:19:37,666 --> 00:19:38,416
+<b>¿Pero sabes qué?</b>
+
+374
+00:19:39,083 --> 00:19:40,291
+<b>Después del ataque de hoy,</b>
+
+375
+00:19:41,166 --> 00:19:41,666
+<b>había una cruz</b>
+
+376
+00:19:41,750 --> 00:19:43,708
+<b>alerta de ciberseguridad de la agencia</b>
+
+377
+00:19:43,791 --> 00:19:44,541
+<b>eso se activó.</b>
+
+378
+00:19:45,500 --> 00:19:47,000
+<b>Alguien accedió al daño</b>
+
+379
+00:19:47,083 --> 00:19:48,416
+<b>controlar servidores restringidos</b>
+
+380
+00:19:48,833 --> 00:19:50,416
+<b>usando credenciales de 30</b>
+
+381
+00:19:50,500 --> 00:19:51,916
+<b>empleados de la estación de residuos.</b>
+
+382
+00:19:52,458 --> 00:19:54,833
+<b>Todos buscaron lo mismo.</b>
+
+383
+00:19:56,041 --> 00:19:56,333
+<b>VMAX.</b>
+
+384
+00:19:58,666 --> 00:19:59,125
+<b>¿VMAX?</b>
+
+385
+00:20:01,000 --> 00:20:01,708
+<b>Bueno, ¿qué significa eso?</b>
+
+386
+00:20:02,416 --> 00:20:04,791
+<b>Quiero decir, podría ser tecnología alienígena</b>
+
+387
+00:20:05,208 --> 00:20:07,583
+<b>o arma secreta</b>
+
+388
+00:20:07,666 --> 00:20:11,833
+<b>programas o códigos de inicio o...</b>
+
+389
+00:20:13,000 --> 00:20:14,000
+<b>No lo sé, esto es</b>
+
+390
+00:20:14,083 --> 00:20:15,166
+<b>para que lo descubras.</b>
+
+391
+00:20:15,250 --> 00:20:16,625
+<b>Esta es una patata pequeña</b>
+
+392
+00:20:16,702 --> 00:20:18,795
+<b>cosas, no grandes cosas de cerebro de papa.</b>
+
+393
+00:20:18,838 --> 00:20:19,609
+<b>No tienes que gritar por ello. Dios mío.</b>
+
+394
+00:20:20,041 --> 00:20:20,791
+<b>Tal vez simplemente vaya a preguntar</b>
+
+395
+00:20:20,875 --> 00:20:21,791
+<b>controlar los daños yo mismo.</b>
+
+396
+00:20:24,458 --> 00:20:24,958
+<b>Sabes, no lo eres</b>
+
+397
+00:20:25,041 --> 00:20:26,583
+<b>ya no es completamente anónimo.</b>
+
+398
+00:20:27,250 --> 00:20:28,791
+<b>Te he visto el ombligo.</b>
+
+399
+00:20:30,291 --> 00:20:31,458
+<b>Está bien, adiós.</b>
+
+400
+00:20:57,583 --> 00:20:58,041
+<b>Dios.</b>
+
+401
+00:20:59,875 --> 00:21:01,166
+<b>Hola, tengo una cita con...</b>
+
+402
+00:21:01,541 --> 00:21:02,708
+<b>Director Metzger, sí.</b>
+
+403
+00:21:03,083 --> 00:21:04,000
+<b>Pase por el escáner.</b>
+
+404
+00:21:07,750 --> 00:21:09,208
+<b>Humano mejorado detectado.</b>
+
+405
+00:21:10,791 --> 00:21:11,375
+<b>Fuerza superior.</b>
+
+406
+00:21:12,916 --> 00:21:13,500
+<b>Agilidad superior.</b>
+
+407
+00:21:14,625 --> 00:21:15,541
+<b>Sentidos agudizados.</b>
+
+408
+00:21:16,708 --> 00:21:17,750
+<b>ADN exógeno.</b>
+
+409
+00:21:18,458 --> 00:21:18,958
+<b>Arácnido.</b>
+
+410
+00:21:20,250 --> 00:21:21,208
+<b>Por favor, quítate la cara</b>
+
+411
+00:21:21,291 --> 00:21:22,750
+<b>cobertura para escaneo de identidad.</b>
+
+412
+00:21:23,000 --> 00:21:23,625
+<b>No, no puedo hacerlo</b>
+
+413
+00:21:23,708 --> 00:21:24,333
+<b>Eso, eso no es posible.</b>
+
+414
+00:21:24,416 --> 00:21:26,000
+<b>No quitarse la mascarilla</b>
+
+415
+00:21:26,208 --> 00:21:28,125
+<b>dará lugar a medidas defensivas.</b>
+
+416
+00:21:28,541 --> 00:21:30,000
+<b>Medidas defensivas, ¿a qué te refieres?</b>
+
+417
+00:21:30,416 --> 00:21:31,250
+<b>Espera, espera, espera, espera, espera,</b>
+
+418
+00:21:31,333 --> 00:21:32,208
+<b>vaya, vaya, chicos, chicos, chicos.</b>
+
+419
+00:21:32,291 --> 00:21:33,625
+<b>No puedo quitarme la mascarilla.</b>
+
+420
+00:21:33,708 --> 00:21:34,458
+<b>Soy Spider-Man.</b>
+
+421
+00:21:36,000 --> 00:21:37,291
+<b>Está bien, tranquilo.</b>
+
+422
+00:21:42,791 --> 00:21:43,333
+<b>Mis disculpas.</b>
+
+423
+00:21:44,625 --> 00:21:45,750
+<b>Estamos muy contentos de que estés aquí.</b>
+
+424
+00:21:46,416 --> 00:21:47,708
+<b>Bill Metzger, director de</b>
+
+425
+00:21:47,791 --> 00:21:48,958
+<b>control de daños, ¿cómo estás?</b>
+
+426
+00:21:49,166 --> 00:21:50,041
+<b>Estoy bien, gracias.</b>
+
+427
+00:21:50,625 --> 00:21:52,125
+<b>Tuvimos que reforzar la seguridad por aquí</b>
+
+428
+00:21:52,208 --> 00:21:53,375
+<b>pero espero que no te hayamos dado un susto.</b>
+
+429
+00:21:53,458 --> 00:21:54,375
+<b>No, en absoluto.</b>
+
+430
+00:21:54,458 --> 00:21:55,250
+<b>Está bien, ven por aquí.</b>
+
+431
+00:21:57,166 --> 00:21:58,083
+<b>Este piso es mayoritariamente</b>
+
+432
+00:21:58,166 --> 00:21:59,250
+<b>investigación y administración.</b>
+
+433
+00:22:00,250 --> 00:22:01,875
+<b>Abajo tenemos limpieza de incidentes,</b>
+
+434
+00:22:02,333 --> 00:22:03,708
+<b>laboratorios, formación de agentes.</b>
+
+435
+00:22:04,125 --> 00:22:06,250
+<b>Oye, ¿qué están haciendo aquí?</b>
+
+436
+00:22:06,333 --> 00:22:06,750
+<b>Está bien.</b>
+
+437
+00:22:08,000 --> 00:22:09,250
+<b>La mano trabaja para nosotros ahora.</b>
+
+438
+00:22:10,208 --> 00:22:11,291
+<b>Después de que los trajiste, yo</b>
+
+439
+00:22:11,375 --> 00:22:12,333
+<b>Me di cuenta de que fundamentalmente</b>
+
+440
+00:22:12,791 --> 00:22:14,291
+<b>son un grupo de niños sin líder.</b>
+
+441
+00:22:14,958 --> 00:22:16,208
+<b>Todo lo que necesitaban era un poco de dirección.</b>
+
+442
+00:22:16,708 --> 00:22:17,375
+<b>Y de repente todos los</b>
+
+443
+00:22:17,458 --> 00:22:18,458
+<b>cosas que los hacían peligrosos</b>
+
+444
+00:22:18,541 --> 00:22:19,291
+<b>los convirtió en un</b>
+
+445
+00:22:19,375 --> 00:22:21,125
+<b>parte invaluable de nuestro equipo de seguridad.</b>
+
+446
+00:22:26,791 --> 00:22:27,875
+<b>Puedes ver las muchas amenazas</b>
+
+447
+00:22:27,958 --> 00:22:29,458
+<b>que nos miran y sólo ven peligro,</b>
+
+448
+00:22:30,791 --> 00:22:31,666
+<b>o puedes ver una oportunidad.</b>
+
+449
+00:22:34,166 --> 00:22:34,416
+<b>Está bien.</b>
+
+450
+00:22:39,291 --> 00:22:40,041
+<b>Vaya, mira eso.</b>
+
+451
+00:22:41,250 --> 00:22:41,916
+<b>En manos de</b>
+
+452
+00:22:42,000 --> 00:22:43,125
+<b>Qué sorpresa, son una molestia.</b>
+
+453
+00:22:45,375 --> 00:22:46,083
+<b>Pero eso no significa que nosotros</b>
+
+454
+00:22:46,166 --> 00:22:47,125
+<b>no puedo aprender de la tecnología</b>
+
+455
+00:22:47,208 --> 00:22:48,208
+<b>o respetar la innovación.</b>
+
+456
+00:22:49,458 --> 00:22:50,208
+<b>Nuestra misión es</b>
+
+457
+00:22:50,291 --> 00:22:51,458
+<b>redirigir la energía destructiva</b>
+
+458
+00:22:51,541 --> 00:22:52,875
+<b>en algo útil.</b>
+
+459
+00:22:53,416 --> 00:22:53,875
+<b>Esa es la verdad</b>
+
+460
+00:22:53,958 --> 00:22:54,958
+<b>significado de control de daños.</b>
+
+461
+00:23:00,458 --> 00:23:01,250
+<b>Ten cuidado con eso.</b>
+
+462
+00:23:02,416 --> 00:23:03,041
+<b>Por aquí.</b>
+
+463
+00:23:06,833 --> 00:23:08,125
+<b>Quería hablar contigo</b>
+
+464
+00:23:08,208 --> 00:23:09,791
+<b>sobre los recientes ataques a la agencia.</b>
+
+465
+00:23:10,333 --> 00:23:11,166
+<b>Han sido cuatro, ¿verdad?</b>
+
+466
+00:23:12,250 --> 00:23:12,958
+<b>Por favor, tome asiento.</b>
+
+467
+00:23:14,666 --> 00:23:15,291
+<b>Tienes razón.</b>
+
+468
+00:23:16,083 --> 00:23:16,958
+<b>Parece que nos enfrentamos a</b>
+
+469
+00:23:17,041 --> 00:23:18,333
+<b>una amenaza que no podemos controlar.</b>
+
+470
+00:23:18,916 --> 00:23:20,041
+<b>Uno que ni siquiera podemos ver.</b>
+
+471
+00:23:22,916 --> 00:23:23,416
+<b>Pero puedes.</b>
+
+472
+00:23:24,916 --> 00:23:26,208
+<b>Vi las imágenes de seguridad.</b>
+
+473
+00:23:28,083 --> 00:23:29,916
+<b>También leí el informe del detective DeWolf.</b>
+
+474
+00:23:31,250 --> 00:23:32,041
+<b>Creo que lo entiendes</b>
+
+475
+00:23:32,125 --> 00:23:33,291
+<b>exactamente a qué nos enfrentamos.</b>
+
+476
+00:23:34,875 --> 00:23:35,750
+<b>Alguien o algo que</b>
+
+477
+00:23:35,833 --> 00:23:37,291
+<b>puede saltar a la mente de las personas.</b>
+
+478
+00:23:38,916 --> 00:23:39,500
+<b>Pero no el tuyo.</b>
+
+479
+00:23:40,291 --> 00:23:42,083
+<b>No, quiero decir que lo intentó, pero no pudo.</b>
+
+480
+00:23:51,875 --> 00:23:53,000
+<b>Voy a ser honesto contigo.</b>
+
+481
+00:23:54,333 --> 00:23:55,666
+<b>Estamos pisándonos los talones en este momento.</b>
+
+482
+00:23:56,833 --> 00:23:58,208
+<b>Dios no lo quiera si entramos aquí</b>
+
+483
+00:23:58,291 --> 00:23:59,916
+<b>y encontrar lo que sea que esté buscando,</b>
+
+484
+00:24:00,000 --> 00:24:03,000
+<b>las consecuencias podrían ser inimaginables.</b>
+
+485
+00:24:06,625 --> 00:24:07,291
+<b>Bueno, déjame adivinar, es</b>
+
+486
+00:24:07,375 --> 00:24:08,291
+<b>lo que sea que esté buscando</b>
+
+487
+00:24:08,375 --> 00:24:09,250
+<b>¿en esa bóveda gigante?</b>
+
+488
+00:24:12,666 --> 00:24:13,375
+<b>Hay algunas cosas</b>
+
+489
+00:24:13,458 --> 00:24:14,833
+<b>por la naturaleza de mi trabajo</b>
+
+490
+00:24:14,916 --> 00:24:16,250
+<b>No puedo decírtelo.</b>
+
+491
+00:24:16,833 --> 00:24:17,750
+<b>Pero creo que eres nuestro</b>
+
+492
+00:24:17,833 --> 00:24:19,000
+<b>la mejor defensa contra esto.</b>
+
+493
+00:24:19,666 --> 00:24:21,208
+<b>Eres el único que puede sentirlo.</b>
+
+494
+00:24:21,791 --> 00:24:23,291
+<b>Tú eres el único que es inmune a ello.</b>
+
+495
+00:24:23,791 --> 00:24:25,541
+<b>Cuento contigo para derrotarlo.</b>
+
+496
+00:24:29,541 --> 00:24:30,791
+<b>Es un discurso bastante bueno, director.</b>
+
+497
+00:24:31,250 --> 00:24:31,791
+<b>Haré todo lo que pueda,</b>
+
+498
+00:24:32,416 --> 00:24:32,666
+<b>Lo prometo.</b>
+
+499
+00:24:35,708 --> 00:24:36,458
+<b>Bueno, entonces considérate a ti mismo</b>
+
+500
+00:24:36,541 --> 00:24:37,541
+<b>un amigo del control de daños.</b>
+
+501
+00:24:38,000 --> 00:24:38,458
+<b>Gracias.</b>
+
+502
+00:24:39,833 --> 00:24:40,583
+<b>Estaré en contacto.</b>
+
+503
+00:24:42,291 --> 00:24:43,625
+<b>Quería preguntar.</b>
+
+504
+00:24:45,208 --> 00:24:46,333
+<b>La frase VMAX no</b>
+
+505
+00:24:46,416 --> 00:24:47,583
+<b>significa algo para ti, ¿verdad?</b>
+
+506
+00:24:49,458 --> 00:24:49,750
+<b>No.</b>
+
+507
+00:24:50,916 --> 00:24:51,541
+<b>¿Dónde escuchaste eso?</b>
+
+508
+00:24:52,541 --> 00:24:53,583
+<b>Es sólo que, ya sabes,</b>
+
+509
+00:24:54,291 --> 00:24:55,291
+<b>naturaleza de ser un superhéroe,</b>
+
+510
+00:24:55,500 --> 00:24:55,916
+<b>hay algunas cosas</b>
+
+511
+00:24:56,000 --> 00:24:56,875
+<b>Simplemente no puedo decírtelo.</b>
+
+512
+00:24:58,166 --> 00:24:59,250
+<b>De todos modos, te veré más tarde.</b>
+
+513
+00:25:00,458 --> 00:25:01,000
+<b>Lo están haciendo muy bien, sigan así.</b>
+
+514
+00:25:01,958 --> 00:25:03,333
+<b>No creo que Metzger</b>
+
+515
+00:25:03,416 --> 00:25:04,500
+<b>sabe más que nosotros,</b>
+
+516
+00:25:04,583 --> 00:25:05,375
+<b>pero le dije que lo haría</b>
+
+517
+00:25:05,458 --> 00:25:06,333
+<b>Todo lo que pueda para ayudar.</b>
+
+518
+00:25:06,583 --> 00:25:07,250
+<b>¿Quieres ayudar?</b>
+
+519
+00:25:07,583 --> 00:25:08,333
+<b>Lo mejor que tienes</b>
+
+520
+00:25:08,416 --> 00:25:09,708
+<b>Lo que puedo hacer es encontrar a Scorpion.</b>
+
+521
+00:25:10,041 --> 00:25:11,041
+<b>Él es nuestra única pista.</b>
+
+522
+00:25:11,125 --> 00:25:11,750
+<b>Sí, lo sé.</b>
+
+523
+00:25:11,833 --> 00:25:12,791
+<b>Tengo todas las cámaras de la ciudad</b>
+
+524
+00:25:12,875 --> 00:25:13,416
+<b>realizar un tratamiento facial</b>
+
+525
+00:25:13,500 --> 00:25:14,708
+<b>escaneo de reconocimiento para él.</b>
+
+526
+00:25:15,208 --> 00:25:17,250
+<b>Eso suena súper ilegal, Spider-Man.</b>
+
+527
+00:25:17,333 --> 00:25:18,541
+<b>Voy a fingir que no escuché eso.</b>
+
+528
+00:25:18,625 --> 00:25:19,708
+<b>Sí, probablemente sea lo mejor.</b>
+
+529
+00:25:20,083 --> 00:25:20,625
+<b>Pero mira, si se muestra</b>
+
+530
+00:25:20,708 --> 00:25:21,458
+<b>su cara, lo sabremos.</b>
+
+531
+00:25:21,541 --> 00:25:22,750
+<b>¿Tienes minibarriles?</b>
+
+532
+00:25:23,708 --> 00:25:24,333
+<b>Abajo al final.</b>
+
+533
+00:25:25,166 --> 00:25:25,208
+<b>Gracias.</b>
+
+534
+00:25:28,375 --> 00:25:29,708
+<b>Te devolveré la llamada.</b>
+
+535
+00:25:32,625 --> 00:25:33,250
+<b>Ja.</b>
+
+536
+00:25:35,083 --> 00:25:35,375
+<b>Fácil.</b>
+
+537
+00:25:40,250 --> 00:25:43,250
+<b>Oye, ¿también tienes energía de Sharkfire?</b>
+
+538
+00:25:43,875 --> 00:25:44,083
+<b>Sí.</b>
+
+539
+00:25:45,958 --> 00:25:48,291
+<b>No, no, no, no quiero ninguno.</b>
+
+540
+00:25:48,375 --> 00:25:49,166
+<b>Esas cosas te matarán.</b>
+
+541
+00:25:49,708 --> 00:25:50,208
+<b>Todos mis amigos eran</b>
+
+542
+00:25:50,291 --> 00:25:51,166
+<b>beberlos durante la final</b>
+
+543
+00:25:51,250 --> 00:25:52,166
+<b>y ahora son adictos.</b>
+
+544
+00:25:52,583 --> 00:25:55,250
+<b>Así que necesitaré que no me vendas nada.</b>
+
+545
+00:25:55,583 --> 00:25:56,291
+<b>Memoriza mi cara.</b>
+
+546
+00:25:57,625 --> 00:25:58,916
+<b>Por favor, no vender</b>
+
+547
+00:25:59,000 --> 00:26:01,000
+<b>este tipo es Sharkfire.</b>
+
+548
+00:26:02,166 --> 00:26:02,916
+<b>Claro, lo que sea.</b>
+
+549
+00:26:04,125 --> 00:26:05,125
+<b>En realidad, me quedo con uno.</b>
+
+550
+00:26:06,166 --> 00:26:06,500
+<b>El último.</b>
+
+551
+00:26:07,291 --> 00:26:08,000
+<b>Tal vez dos.</b>
+
+552
+00:26:08,625 --> 00:26:10,666
+<b>Y luego nunca me vendas nada.</b>
+
+553
+00:26:12,250 --> 00:26:12,583
+<b>Maldita sea.</b>
+
+554
+00:26:47,500 --> 00:26:48,208
+<b>Hombre.</b>
+
+555
+00:26:48,750 --> 00:26:49,250
+<b>Hombre.</b>
+
+556
+00:26:49,750 --> 00:26:50,333
+<b>Hombre. Hombre.</b>
+
+557
+00:26:50,958 --> 00:26:51,875
+<b>Chico, te lo agradezco.</b>
+
+558
+00:26:51,958 --> 00:26:52,375
+<b>Vamos.</b>
+
+559
+00:26:52,979 --> 00:26:55,971
+<b>¿A qué hora llegaron aquí?
+-Llegamos aquí hace como media hora.</b>
+
+560
+00:27:30,166 --> 00:27:32,166
+<b>Necesitas un trago. Toma esto, toma esto.</b>
+
+561
+00:28:24,666 --> 00:28:26,333
+<b>Um, entonces has</b>
+
+562
+00:28:26,416 --> 00:28:27,541
+<b>tropecé con mi tablero.</b>
+
+563
+00:28:28,750 --> 00:28:30,041
+<b>No soy uno de esos bichos raros, lo juro.</b>
+
+564
+00:28:30,750 --> 00:28:31,416
+<b>Él realmente me salvó</b>
+
+565
+00:28:31,500 --> 00:28:31,916
+<b>y la vida de mis amigos</b>
+
+566
+00:28:32,000 --> 00:28:32,916
+<b>algunas veces en la escuela secundaria.</b>
+
+567
+00:28:34,166 --> 00:28:34,708
+<b>Genial.</b>
+
+568
+00:28:35,125 --> 00:28:35,625
+<b>Sí, sí.</b>
+
+569
+00:28:35,791 --> 00:28:37,083
+<b>Y desde entonces lo he estado intentando</b>
+
+570
+00:28:37,166 --> 00:28:38,666
+<b>para descubrir quién es.</b>
+
+571
+00:28:38,833 --> 00:28:40,208
+<b>No desenmascararlo</b>
+
+572
+00:28:40,291 --> 00:28:40,916
+<b>el mundo o cualquier cosa,</b>
+
+573
+00:28:41,000 --> 00:28:42,375
+<b>sólo para saber, ¿sabes?</b>
+
+574
+00:28:42,833 --> 00:28:43,625
+<b>Y luego, con suerte</b>
+
+575
+00:28:43,708 --> 00:28:44,875
+<b>agradécele cara a cara.</b>
+
+576
+00:28:47,500 --> 00:28:48,875
+<b>De hecho, creé esta aplicación</b>
+
+577
+00:28:48,958 --> 00:28:50,458
+<b>que monitorea sus avistamientos.</b>
+
+578
+00:28:51,291 --> 00:28:52,541
+<b>¿Dónde creaste Spidey Tracker?</b>
+
+579
+00:28:52,875 --> 00:28:54,041
+<b>Ya has oído hablar de ello, qué bien.</b>
+
+580
+00:28:55,416 --> 00:28:56,458
+<b>¿Dónde está Spider-Man?</b>
+
+581
+00:28:56,958 --> 00:28:58,083
+<b>Hay una pequeña sala de chat justo ahí.</b>
+
+582
+00:28:59,000 --> 00:29:01,083
+<b>Ahora sabemos que definitivamente es de Queens,</b>
+
+583
+00:29:01,500 --> 00:29:02,666
+<b>No es la mayor revelación.</b>
+
+584
+00:29:03,125 --> 00:29:05,541
+<b>Pero he podido reducirlo</b>
+
+585
+00:29:05,708 --> 00:29:06,916
+<b>a dos principales sospechosos.</b>
+
+586
+00:29:11,541 --> 00:29:13,458
+<b>Sí, si supieras quiénes son,</b>
+
+587
+00:29:13,541 --> 00:29:14,458
+<b>Realmente te dejaría boquiabierto.</b>
+
+588
+00:29:15,083 --> 00:29:15,541
+<b>Estoy seguro.</b>
+
+589
+00:29:17,083 --> 00:29:17,708
+<b>Ned, por cierto.</b>
+
+590
+00:29:18,708 --> 00:29:19,791
+<b>Estoy... um.</b>
+
+591
+00:29:20,083 --> 00:29:20,833
+<b>Dios, hay como 50</b>
+
+592
+00:29:20,916 --> 00:29:21,750
+<b>personas en nuestro apartamento.</b>
+
+593
+00:29:22,291 --> 00:29:23,000
+<b>Estadísticamente hablando,</b>
+
+594
+00:29:23,083 --> 00:29:23,916
+<b>eso significa al menos dos de ellos</b>
+
+595
+00:29:24,041 --> 00:29:26,708
+<b>son sociópatas, lo cual es genial.</b>
+
+596
+00:29:29,541 --> 00:29:29,958
+<b>Bonitas flores.</b>
+
+597
+00:29:31,666 --> 00:29:34,625
+<b>Son un regalo de inauguración de la casa.</b>
+
+598
+00:29:34,833 --> 00:29:35,083
+<b>¿En serio?</b>
+
+599
+00:29:35,416 --> 00:29:35,750
+<b>Sí.</b>
+
+600
+00:29:36,333 --> 00:29:36,791
+<b>Está bien.</b>
+
+601
+00:29:37,458 --> 00:29:38,708
+<b>La mayoría de la gente solo trajo cerveza y patatas fritas.</b>
+
+602
+00:29:38,791 --> 00:29:39,250
+<b>Es muy bonito.</b>
+
+603
+00:29:40,041 --> 00:29:40,708
+<b>Soy MJ.</b>
+
+604
+00:29:42,125 --> 00:29:45,208
+<b>Soy, soy un Maynard.</b>
+
+605
+00:29:46,583 --> 00:29:47,125
+<b>Un Maynard.</b>
+
+606
+00:29:48,750 --> 00:29:50,500
+<b>¿Ustedes dos no se conocen?</b>
+
+607
+00:29:51,458 --> 00:29:52,625
+<b>No, soy vecino.</b>
+
+608
+00:29:53,416 --> 00:29:53,916
+<b>¿Un vecino amigable?</b>
+
+609
+00:29:58,250 --> 00:29:58,375
+<b>Lo siento.</b>
+
+610
+00:29:59,708 --> 00:30:00,791
+<b>Entonces, ¿cómo estuvo la entrevista?</b>
+
+611
+00:30:01,916 --> 00:30:02,958
+<b>Voy a ponerlos en agua.</b>
+
+612
+00:30:03,665 --> 00:30:04,915
+<b>Fue un placer conocerte, Maynard.</b>
+
+613
+00:30:05,166 --> 00:30:05,875
+<b>Nerd, Maynard.</b>
+
+614
+00:30:06,291 --> 00:30:06,500
+<b>Sí.</b>
+
+615
+00:30:07,791 --> 00:30:09,666
+<b>¿Fuiste?</b>
+
+616
+00:30:10,458 --> 00:30:11,791
+<b>Por favor, dime que fuiste.</b>
+
+617
+00:30:12,083 --> 00:30:12,833
+<b>Sí, no, fui.</b>
+
+618
+00:30:13,208 --> 00:30:13,416
+<b>¿Y?</b>
+
+619
+00:30:14,208 --> 00:30:15,500
+<b>Y conseguí el trabajo.</b>
+
+620
+00:30:16,333 --> 00:30:17,541
+<b>Dios mío, MJ, eso es increíble.</b>
+
+621
+00:30:18,708 --> 00:30:19,250
+<b>Lo rechacé.</b>
+
+622
+00:30:20,375 --> 00:30:20,583
+<b>¿Qué?</b>
+
+623
+00:30:21,458 --> 00:30:22,375
+<b>Sí, no quiero trabajar para nadie</b>
+
+624
+00:30:22,458 --> 00:30:23,291
+<b>corporación sin alma.</b>
+
+625
+00:30:24,875 --> 00:30:26,333
+<b>No todos son desalmados.</b>
+
+626
+00:30:27,666 --> 00:30:29,625
+<b>Está bien, en su mayoría todos son desalmados.</b>
+
+627
+00:30:29,708 --> 00:30:30,250
+<b>Pero no quieres</b>
+
+628
+00:30:30,333 --> 00:30:31,250
+<b>¿Un seguro médico?</b>
+
+629
+00:30:31,750 --> 00:30:33,416
+<b>Sí, claro que sí, pero ¿cuánto cuesta?</b>
+
+630
+00:30:34,166 --> 00:30:35,000
+<b>Depende de su deducible.</b>
+
+631
+00:30:36,833 --> 00:30:38,125
+<b>Te refieres a tus principios.</b>
+
+632
+00:30:38,583 --> 00:30:38,958
+<b>Sí.</b>
+
+633
+00:30:39,041 --> 00:30:39,291
+<b>Lo siento.</b>
+
+634
+00:30:39,791 --> 00:30:40,333
+<b>No lo sé, lo sé</b>
+
+635
+00:30:40,416 --> 00:30:41,291
+<b>suena cursi, pero</b>
+
+636
+00:30:42,750 --> 00:30:43,416
+<b>algo me dice</b>
+
+637
+00:30:43,500 --> 00:30:44,708
+<b>yo que se supone que debo ser</b>
+
+638
+00:30:44,875 --> 00:30:45,875
+<b>esperando algo.</b>
+
+639
+00:30:46,625 --> 00:30:47,250
+<b>Genial, ¿sabes?</b>
+
+640
+00:30:48,541 --> 00:30:48,916
+<b>Está bien.</b>
+
+641
+00:30:50,166 --> 00:30:52,333
+<b>A esperar algo grandioso.</b>
+
+642
+00:30:53,083 --> 00:30:54,208
+<b>Esperando algo grandioso.</b>
+
+643
+00:30:54,833 --> 00:30:56,541
+<b>Bueno, la espera ha terminado.</b>
+
+644
+00:30:58,166 --> 00:30:58,791
+<b>Tu nuevo hogar.</b>
+
+645
+00:30:59,375 --> 00:31:00,458
+<b>Amigo, esto es de primera categoría.</b>
+
+646
+00:31:00,958 --> 00:31:01,541
+<b>Igual que tú.</b>
+
+647
+00:31:05,166 --> 00:31:05,791
+<b>Quiero ocultar esto.</b>
+
+648
+00:31:08,666 --> 00:31:09,833
+<b>Le quité esto de nuevo.</b>
+
+649
+00:31:11,875 --> 00:31:12,833
+<b>Pero ¿y si Ned necesita el</b>?
+
+650
+00:31:12,916 --> 00:31:14,666
+<b>¿fuego de mil tiburones?</b>
+
+651
+00:31:14,750 --> 00:31:15,666
+<b>Te refieres a palpitaciones del corazón.</b>
+
+652
+00:31:18,000 --> 00:31:19,041
+<b>No puedes salvar a todos.</b>
+
+653
+00:31:19,125 --> 00:31:19,541
+<b>Puedo intentarlo.</b>
+
+654
+00:31:22,375 --> 00:31:23,000
+<b>Esa es mi chica.</b>
+
+655
+00:31:40,541 --> 00:31:40,916
+<b>Lo siento.</b>
+
+656
+00:31:41,000 --> 00:31:41,375
+<b>Lo tengo.</b>
+
+657
+00:32:02,666 --> 00:32:03,375
+<b>Cuando entremos en el MIT,</b>
+
+658
+00:32:04,208 --> 00:32:05,375
+<b>debemos vivir juntos.</b>
+
+659
+00:32:06,208 --> 00:32:06,958
+<b>Sí, seguro.</b>
+
+660
+00:32:07,041 --> 00:32:07,666
+<b>Sí, me encanta.</b>
+
+661
+00:32:08,416 --> 00:32:10,250
+<b>Sé un nuevo comienzo y</b>
+
+662
+00:32:10,333 --> 00:32:11,166
+<b>estaremos todos juntos.</b>
+
+663
+00:32:12,916 --> 00:32:13,750
+<b>Sí, no, tienes razón.</b>
+
+664
+00:32:13,833 --> 00:32:14,958
+<b>Sí, un nuevo comienzo.</b>
+
+665
+00:32:18,750 --> 00:32:19,875
+<b>Vas a olvidar quién soy.</b>
+
+666
+00:32:20,875 --> 00:32:21,833
+<b>Vale, ¿de qué estás hablando?</b>
+
+667
+00:32:22,625 --> 00:32:23,083
+<b>Está bien.</b>
+
+668
+00:32:23,958 --> 00:32:25,041
+<b>Voy a ir a buscarte</b>
+
+669
+00:32:25,125 --> 00:32:26,583
+<b>y te lo explicaré todo.</b>
+
+670
+00:32:27,791 --> 00:32:28,583
+<b>Voy a esperar.</b>
+
+671
+00:32:30,291 --> 00:32:31,000
+<b>Espera, dímelo.</b>
+
+672
+00:32:31,333 --> 00:32:31,916
+<b>¿Puedes verme de nuevo?</b>
+
+673
+00:32:36,750 --> 00:32:37,166
+<b>Mi nombre es Pedro</b>
+
+674
+00:32:37,250 --> 00:32:40,666
+<b>A Parker y a mí nos gusta tomar un café.</b>
+
+675
+00:32:42,416 --> 00:32:43,958
+<b>¿Hay algo más?</b>
+
+676
+00:32:53,833 --> 00:32:54,041
+<b>No.</b>
+
+677
+00:33:55,416 --> 00:33:55,625
+<b>Hola.</b>
+
+678
+00:33:57,875 --> 00:33:58,083
+<b>Hola.</b>
+
+679
+00:34:01,291 --> 00:34:03,291
+<b>Piensan que no tienes que escucharme</b>
+
+680
+00:34:03,375 --> 00:34:04,375
+<b>ahora que tienes poderes.</b>
+
+681
+00:34:10,250 --> 00:34:13,041
+<b>Ya sabes, todo esto</b>
+
+682
+00:34:13,125 --> 00:34:15,166
+<b>La cosa puede volverse realmente aterradora.</b>
+
+683
+00:34:16,208 --> 00:34:16,708
+<b>¿Lo sabías?</b>
+
+684
+00:34:18,708 --> 00:34:20,166
+<b>Bueno, sí, ya da bastante miedo.</b>
+
+685
+00:34:22,666 --> 00:34:26,833
+<b>Sí, y las cosas pueden cambiar muy rápidamente.</b>
+
+686
+00:34:27,708 --> 00:34:28,541
+<b>Maneras que no podemos</b>
+
+687
+00:34:28,625 --> 00:34:29,875
+<b>Imagínese ahora mismo.</b>
+
+688
+00:34:30,333 --> 00:34:31,291
+<b>Créeme, lo sé.</b>
+
+689
+00:34:33,916 --> 00:34:35,083
+<b>No creo que lo sepas.</b>
+
+690
+00:34:35,250 --> 00:34:36,125
+<b>No creo que lo sepas.</b>
+
+691
+00:34:39,375 --> 00:34:39,791
+<b>¿Qué quieres decir?</b>
+
+692
+00:35:48,083 --> 00:35:48,291
+<b>¿Qué?</b>
+
+693
+00:36:07,416 --> 00:36:11,500
+<b>Vivo aquí, solo, um,</b>
+
+694
+00:36:13,416 --> 00:36:14,208
+<b>Voy a coger mis cosas.</b>
+
+695
+00:36:30,416 --> 00:36:33,083
+<b>¿Esa es mi camisa?</b>
+
+696
+00:36:33,166 --> 00:36:39,666
+<b>No. Lindo perro.</b>
+
+697
+00:36:40,291 --> 00:36:40,833
+<b>Shh.</b>
+
+698
+00:37:09,125 --> 00:37:12,000
+<b>Hola Peter, tienes 107 alertas nuevas.</b>
+
+699
+00:37:12,541 --> 00:37:13,375
+<b>Por favor, consulte el trabajo pendiente.</b>
+
+700
+00:37:21,208 --> 00:37:23,666
+<b>¿Qué está pasando?</b>
+
+701
+00:37:25,250 --> 00:37:26,166
+<b>Los resultados de tu</b>
+
+702
+00:37:26,250 --> 00:37:27,625
+<b>El escaneo corporal muestra un aumento</b>
+
+703
+00:37:27,708 --> 00:37:28,291
+<b>en las hormonas</b>
+
+704
+00:37:28,375 --> 00:37:30,583
+<b>asociado con tu ADN arácnido,</b>
+
+705
+00:37:31,250 --> 00:37:32,375
+<b>resultando en la formación</b>
+
+706
+00:37:32,458 --> 00:37:34,041
+<b>de hileras web orgánicas</b>
+
+707
+00:37:34,125 --> 00:37:34,708
+<b>y peligrosamente</b>
+
+708
+00:37:34,791 --> 00:37:36,500
+<b>receptores sensoriales intensificados.</b>
+
+709
+00:37:37,375 --> 00:37:39,083
+<b>Está bien, pero me siento bien.</b>
+
+710
+00:37:39,666 --> 00:37:42,000
+<b>Aislamiento prolongado o trauma emocional</b>
+
+711
+00:37:42,083 --> 00:37:42,958
+<b>podría estar contribuyendo</b>
+
+712
+00:37:43,041 --> 00:37:44,333
+<b>a este cambio repentino.</b>
+
+713
+00:37:44,875 --> 00:37:46,041
+<b>¿Ha experimentado alguna</b>
+
+714
+00:37:46,125 --> 00:37:47,458
+<b>¿Eventos traumáticos recientes?</b>
+
+715
+00:37:50,708 --> 00:37:50,958
+<b>¿Pedro?</b>
+
+716
+00:37:52,375 --> 00:37:53,375
+<b>Estoy bien, E.V..</b>
+
+717
+00:37:53,708 --> 00:37:54,708
+<b>No pareces estar bien.</b>
+
+718
+00:37:55,000 --> 00:37:55,958
+<b>Te recomiendo que tomes</b>
+
+719
+00:37:56,041 --> 00:37:57,250
+<b>algo de tiempo para reequilibrar.</b>
+
+720
+00:37:57,708 --> 00:37:59,416
+<b>Bueno, esa no es realmente una opción, ¿verdad?</b>
+
+721
+00:38:16,000 --> 00:38:18,041
+<b>Disparadores de telarañas mecánicos y telarañas orgánicas</b>
+
+722
+00:38:18,125 --> 00:38:19,625
+<b>no se puede utilizar simultáneamente.</b>
+
+723
+00:38:21,958 --> 00:38:22,625
+<b>Vamos, Pedro.</b>
+
+724
+00:38:42,416 --> 00:38:44,166
+<b>Alerta, los sentidos están sobrecargados.</b>
+
+725
+00:38:46,750 --> 00:38:48,750
+<b>Alerta, los sentidos están sobrecargados.</b>
+
+726
+00:38:51,291 --> 00:38:53,208
+<b>Alerta, los sentidos están sobrecargados.</b>
+
+727
+00:38:54,750 --> 00:38:59,083
+<b>¿Qué diablos fue eso?</b>
+
+728
+00:39:00,041 --> 00:39:01,666
+<b>Tus sentidos intensificados están asimilando</b>
+
+729
+00:39:01,750 --> 00:39:03,125
+<b>demasiada información a la vez.</b>
+
+730
+00:39:04,458 --> 00:39:07,666
+<b>Está bien, está bien, está bien.</b>
+
+731
+00:39:08,166 --> 00:39:09,375
+<b>Muy bien, webs orgánicas.</b>
+
+732
+00:39:09,833 --> 00:39:11,250
+<b>Pedro Dos los tenía. Era genial.</b>
+
+733
+00:39:11,750 --> 00:39:12,083
+<b>Eres genial.</b>
+
+734
+00:39:20,500 --> 00:39:22,291
+<b>Dios mío, eso es horrible.</b>
+
+735
+00:39:23,458 --> 00:39:24,250
+<b>Bien, allá vamos.</b>
+
+736
+00:39:26,625 --> 00:39:27,250
+<b>Vale, eso no funcionó.</b>
+
+737
+00:39:28,791 --> 00:39:31,291
+<b>Redes orgánicas, vamos y bam.</b>
+
+738
+00:39:38,666 --> 00:39:39,208
+<b>Detente.</b>
+
+739
+00:39:43,500 --> 00:39:44,750
+<b>¿Qué pasa, E.V.?</b>
+
+740
+00:39:45,500 --> 00:39:46,375
+<b>Disparos contra el</b>
+
+741
+00:39:46,458 --> 00:39:47,708
+<b>Centro de datos de control de daños</b>
+
+742
+00:39:47,791 --> 00:39:48,375
+<b>en Manhattan.</b>
+
+743
+00:39:49,041 --> 00:39:50,916
+<b>Sospechosa coincidencia facial con Escorpión.</b>
+
+744
+00:39:51,791 --> 00:39:52,666
+<b>Está bien, estoy en camino.</b>
+
+745
+00:39:53,541 --> 00:39:55,708
+<b>Vamos, tres, dos, uno.</b>
+
+746
+00:39:55,791 --> 00:39:56,416
+<b>Parada web.</b>
+
+747
+00:40:00,375 --> 00:40:01,000
+<b>Parada web.</b>
+
+748
+00:40:04,666 --> 00:40:05,250
+<b>Parada web.</b>
+
+749
+00:40:05,833 --> 00:40:06,375
+<b>¡Pájaros, pájaros, pájaros!</b>
+
+750
+00:40:07,875 --> 00:40:08,333
+<b>Parada web.</b>
+
+751
+00:40:13,041 --> 00:40:14,208
+<b>Lo siento, lo siento.</b>
+
+752
+00:40:15,291 --> 00:40:16,041
+<b>Parada web.</b>
+
+753
+00:40:16,875 --> 00:40:17,500
+<b>Dios.</b>
+
+754
+00:40:18,791 --> 00:40:19,916
+<b>Web parada parada parada.</b>
+
+755
+00:40:41,166 --> 00:40:47,041
+<b>No sé lo que estás buscando.</b>
+
+756
+00:40:47,916 --> 00:40:49,208
+<b>Estoy buscando V-Max.</b>
+
+757
+00:40:52,166 --> 00:40:53,541
+<b>No sé nada.</b>
+
+758
+00:40:54,458 --> 00:40:55,500
+<b>Lo comprobaré por mí mismo.</b>
+
+759
+00:41:08,875 --> 00:41:09,750
+<b>Lamento llegar tarde.</b>
+
+760
+00:41:09,958 --> 00:41:11,250
+<b>He tenido un día realmente loco.</b>
+
+761
+00:41:29,333 --> 00:41:30,416
+<b>Escorpión, ¿de verdad?</b>
+
+762
+00:41:30,500 --> 00:41:31,375
+<b>¿Tienes que seguir haciendo esto?</b>
+
+763
+00:41:31,458 --> 00:41:32,875
+<b>Mi cabeza me está matando.</b>
+
+764
+00:41:33,916 --> 00:41:34,916
+<b>¿Crees que soy Escorpión?</b>
+
+765
+00:41:37,291 --> 00:41:37,750
+<b>Parada web.</b>
+
+766
+00:41:40,041 --> 00:41:41,250
+<b>¿Qué te pasa?</b>
+
+767
+00:41:47,375 --> 00:41:50,416
+<b>Ya no puedes sentirme.</b>
+
+768
+00:41:54,333 --> 00:41:56,833
+<b>Tú, ¿qué te pasa Spider-Man?</b>
+
+769
+00:42:06,166 --> 00:42:08,166
+<b>Atención, las hormonas arácnidas aumentan.</b>
+
+770
+00:42:23,666 --> 00:42:24,416
+<b>¿Quién eres?</b>
+
+771
+00:42:25,541 --> 00:42:26,583
+<b>¿Sabes quién eres?</b>
+
+772
+00:42:50,125 --> 00:42:51,541
+<b>Necesitamos ayuda aquí.</b>
+
+773
+00:42:51,625 --> 00:42:52,291
+<b>Vamos, ven y vete.</b>
+
+774
+00:43:01,666 --> 00:43:02,125
+<b>El Hombre Araña.</b>
+
+775
+00:43:05,208 --> 00:43:06,083
+<b>¿Qué diablos?</b>
+
+776
+00:43:06,750 --> 00:43:07,791
+<b>Que alguien busque un médico.</b>
+
+777
+00:43:29,125 --> 00:43:30,000
+<b>DeWolff, ¿está herida?</b>
+
+778
+00:43:31,375 --> 00:43:31,958
+<b>¿Está bien?</b>
+
+779
+00:43:32,916 --> 00:43:33,458
+<b>¿Está bien?</b>
+
+780
+00:43:33,750 --> 00:43:34,625
+<b>No. Sólo déjame ir.</b>
+
+781
+00:43:35,041 --> 00:43:36,416
+<b>¿Qué está pasando allí?</b>
+
+782
+00:43:36,500 --> 00:43:37,500
+<b>Ese no fue Scorpion, ¿vale?</b>
+
+783
+00:43:37,583 --> 00:43:39,208
+<b>Quiero decir, lo era, pero él</b>
+
+784
+00:43:39,291 --> 00:43:40,291
+<b>estaba poseído por lo que sea.</b>
+
+785
+00:43:40,541 --> 00:43:41,583
+<b>Secuestramos ese tanque, ¿de acuerdo?</b>
+
+786
+00:43:41,916 --> 00:43:42,916
+<b>Mira, por favor, ¿puedo simplemente...</b>
+
+787
+00:43:43,583 --> 00:43:43,916
+<b>Reduzca la velocidad.</b>
+
+788
+00:43:46,833 --> 00:43:48,500
+<b>Escucha, no sé qué es esto,</b>
+
+789
+00:43:48,583 --> 00:43:50,375
+<b>pero necesito que lo recuperes.</b>
+
+790
+00:43:51,041 --> 00:43:52,583
+<b>Casi matas a un policía.</b>
+
+791
+00:43:55,541 --> 00:43:56,291
+<b>Este no eres tú.</b>
+
+792
+00:43:57,250 --> 00:43:58,041
+<b>Lo sé, lo siento.</b>
+
+793
+00:43:58,916 --> 00:43:59,750
+<b>Si actúas así</b>
+
+794
+00:43:59,833 --> 00:44:01,416
+<b>Nuevamente, no puedo protegerte.</b>
+
+795
+00:44:02,625 --> 00:44:05,208
+<b>Sea lo que sea, debes solucionarlo.</b>
+
+796
+00:44:27,250 --> 00:44:28,916
+<b>A través de la cromodinámica reticular,</b>
+
+797
+00:44:30,708 --> 00:44:33,708
+<b>podemos organizar el tiempo y el espacio en una cuadrícula,</b>
+
+798
+00:44:34,291 --> 00:44:36,125
+<b>que nos permite simular</b>
+
+799
+00:44:36,833 --> 00:44:39,041
+<b>los quarks se unen a los protones.</b>
+
+800
+00:44:40,125 --> 00:44:42,208
+<b>Cindy, ¿esta pregunta es sobre protones?</b>
+
+801
+00:44:42,291 --> 00:44:43,500
+<b>¿O más cosas sobre los Vengadores?</b>
+
+802
+00:44:45,125 --> 00:44:45,416
+<b>Está bien.</b>
+
+803
+00:44:46,458 --> 00:44:48,208
+<b>Me encanta contar historias, pero ya sabes,</b>
+
+804
+00:44:48,291 --> 00:44:49,208
+<b>Tengo que enseñarte algo</b>
+
+805
+00:44:49,291 --> 00:44:50,541
+<b>física en algún momento, sí.</b>
+
+806
+00:44:55,041 --> 00:44:56,500
+<b>Está bien, déjalo arrancar, Cindy.</b>
+
+807
+00:44:57,208 --> 00:44:58,208
+<b>Si Thanos fuera así</b>
+
+808
+00:44:58,291 --> 00:44:59,375
+<b>preocupado por la superpoblación,</b>
+
+809
+00:45:00,208 --> 00:45:01,166
+<b>¿Por qué no usó simplemente el</b>?
+
+810
+00:45:01,250 --> 00:45:02,750
+<b>¿guante mágico para hacer más comida?</b>
+
+811
+00:45:07,083 --> 00:45:08,875
+<b>Arthur, ¿quieres responder esa pregunta?</b>
+
+812
+00:45:10,791 --> 00:45:11,000
+<b>¡Hulk!</b>
+
+813
+00:45:17,000 --> 00:45:17,750
+<b>Hola, Tyler.</b>
+
+814
+00:45:19,875 --> 00:45:20,958
+<b>¿Disculpe, doctor Banner?</b>
+
+815
+00:45:22,583 --> 00:45:24,291
+<b>¿Estás bien?</b>
+
+816
+00:45:24,666 --> 00:45:25,666
+<b>Sí, lo siento, es sólo un dolor de cabeza.</b>
+
+817
+00:45:26,125 --> 00:45:26,708
+<b>¿Tienes un minuto?</b>
+
+818
+00:45:26,833 --> 00:45:27,458
+<b>Quería hablar con</b>
+
+819
+00:45:27,541 --> 00:45:28,166
+<b>con usted acerca de su inhibidor.</b>
+
+820
+00:45:29,250 --> 00:45:30,333
+<b>Claro.</b>
+
+821
+00:45:31,166 --> 00:45:33,083
+<b>No te preocupes, tiene seguridad,</b>
+
+822
+00:45:33,166 --> 00:45:34,000
+<b>así que no me voy a convertir</b>
+
+823
+00:45:34,083 --> 00:45:35,583
+<b>el gran monstruo verde furioso</b>
+
+824
+00:45:35,708 --> 00:45:36,791
+<b>máquina en la cafetería.</b>
+
+825
+00:45:37,708 --> 00:45:38,625
+<b>Pero si me ves</b>
+
+826
+00:45:38,708 --> 00:45:39,916
+<b>Deja esto, corre.</b>
+
+827
+00:45:43,625 --> 00:45:44,583
+<b>No, pero estás usando</b>
+
+828
+00:45:44,666 --> 00:45:45,541
+<b>corto específico de destino</b>
+
+829
+00:45:45,625 --> 00:45:46,750
+<b>y un ARN temeroso, ¿verdad?</b>
+
+830
+00:45:48,625 --> 00:45:49,583
+<b>Es como el silenciamiento genético</b>
+
+831
+00:45:49,666 --> 00:45:50,416
+<b>recién te estás incorporando</b>
+
+832
+00:45:50,500 --> 00:45:51,375
+<b>la radiación gamma.</b>
+
+833
+00:45:54,333 --> 00:45:55,291
+<b>¿Cómo dijiste que te llamabas?</b>
+
+834
+00:45:57,250 --> 00:45:59,250
+<b>Ned, por favor.</b>
+
+835
+00:46:00,166 --> 00:46:01,291
+<b>Entonces encontraste una manera de</b>
+
+836
+00:46:01,375 --> 00:46:03,208
+<b>suprimir la expresión del ADN,</b>
+
+837
+00:46:03,291 --> 00:46:04,916
+<b>incluso mientras está sufriendo la mutación</b>
+
+838
+00:46:05,125 --> 00:46:06,375
+<b>debido a la radiación gamma, ¿verdad?</b>
+
+839
+00:46:06,583 --> 00:46:06,833
+<b>Sí.</b>
+
+840
+00:46:07,041 --> 00:46:08,333
+<b>Bien, entonces mi pregunta</b>
+
+841
+00:46:08,416 --> 00:46:10,875
+<b>es, ¿sería lo mismo?</b>
+
+842
+00:46:10,958 --> 00:46:13,208
+<b>ser posible con ADN que</b>
+
+843
+00:46:13,291 --> 00:46:14,708
+<b>¿mutar por otra razón?</b>
+
+844
+00:46:17,041 --> 00:46:17,541
+<b>¿Cuál es el motivo?</b>
+
+845
+00:46:20,000 --> 00:46:20,416
+<b>No lo sé.</b>
+
+846
+00:46:22,041 --> 00:46:24,000
+<b>Digamos que el genoma del huésped es mixto</b>
+
+847
+00:46:24,083 --> 00:46:24,875
+<b>con algún tipo de</b>
+
+848
+00:46:24,958 --> 00:46:26,708
+<b>ADN extraño, en teoría.</b>
+
+849
+00:46:28,416 --> 00:46:30,875
+<b>En teoría, sí, es posible, sí.</b>
+
+850
+00:46:32,125 --> 00:46:33,708
+<b>Entonces, ¿podrías suprimir sólo algunas partes?</b>
+
+851
+00:46:33,791 --> 00:46:34,833
+<b>¿de esa expresión de ADN?</b>
+
+852
+00:46:35,416 --> 00:46:36,541
+<b>Me gustan los aspectos malos, pero</b>
+
+853
+00:46:36,625 --> 00:46:37,708
+<b>¿conservar todo lo bueno?</b>
+
+854
+00:46:39,125 --> 00:46:40,208
+<b>Quieres decir como si yo</b>
+
+855
+00:46:40,291 --> 00:46:41,541
+<b>quería conservar algunas partes</b>
+
+856
+00:46:41,625 --> 00:46:42,458
+<b>¿de Hulk pero no de otros?</b>
+
+857
+00:46:42,833 --> 00:46:43,125
+<b>Correcto.</b>
+
+858
+00:46:43,791 --> 00:46:44,750
+<b>Sería enormemente</b>
+
+859
+00:46:44,833 --> 00:46:46,958
+<b>peligroso y complejo,</b>
+
+860
+00:46:47,500 --> 00:46:51,291
+<b>pero si pudieras apuntar al</b>
+
+861
+00:46:51,375 --> 00:46:52,833
+<b>cadena correcta de ARNm,</b>
+
+862
+00:46:53,958 --> 00:46:54,333
+<b>posiblemente.</b>
+
+863
+00:46:55,166 --> 00:46:55,833
+<b>Espera, así podrías</b>
+
+864
+00:46:55,916 --> 00:46:57,083
+<b>girar el gen mutante</b>
+
+865
+00:46:57,166 --> 00:46:58,458
+<b>encendido y apagado mientras lo hagas</b>
+
+866
+00:46:58,541 --> 00:46:59,791
+<b>¿antes de la transcripción del ARNm?</b>
+
+867
+00:47:00,875 --> 00:47:01,166
+<b>Tal vez.</b>
+
+868
+00:47:04,166 --> 00:47:05,625
+<b>Quiero decir, si aplicas el mismo pensamiento,</b>
+
+869
+00:47:05,708 --> 00:47:07,791
+<b>incluso podrías desarrollar algunos</b>
+
+870
+00:47:07,875 --> 00:47:09,166
+<b>tipo de inhibidor automático</b>
+
+871
+00:47:09,250 --> 00:47:10,666
+<b>eso simplemente ajustaría</b>
+
+872
+00:47:10,750 --> 00:47:12,083
+<b>a cualquier tipo de mutación.</b>
+
+873
+00:47:13,625 --> 00:47:14,250
+<b>Bueno, ahora estás hablando</b>
+
+874
+00:47:14,333 --> 00:47:15,875
+<b>sobre un inhibidor universal</b>
+
+875
+00:47:16,500 --> 00:47:17,083
+<b>eso controlaría</b>
+
+876
+00:47:17,166 --> 00:47:19,333
+<b>cualquiera que tenga poderes.</b>
+
+877
+00:47:21,125 --> 00:47:22,000
+<b>Es una idea peligrosa.</b>
+
+878
+00:47:23,666 --> 00:47:25,333
+<b>Bueno, sí, pero es teórico, ¿no?</b>
+
+879
+00:47:28,291 --> 00:47:29,666
+<b>No eres uno de mis alumnos, ¿verdad?</b>
+
+880
+00:47:32,208 --> 00:47:33,375
+<b>No, soy un estudiante de posgrado.</b>
+
+881
+00:47:34,416 --> 00:47:37,625
+<b>Ya te he quitado suficiente tiempo.</b>
+
+882
+00:47:37,708 --> 00:47:38,166
+<b>Tengo que conseguir algunos</b>
+
+883
+00:47:38,250 --> 00:47:39,208
+<b>libros de vuelta a la biblioteca.</b>
+
+884
+00:47:40,083 --> 00:47:40,958
+<b>La biblioteca está por ahí.</b>
+
+885
+00:47:43,208 --> 00:47:44,208
+<b>Bien, bien.</b>
+
+886
+00:47:45,083 --> 00:47:46,125
+<b>¿Cómo decidirías?</b>
+
+887
+00:47:47,916 --> 00:47:48,291
+<b>¿Qué es eso?</b>
+
+888
+00:47:49,583 --> 00:47:50,166
+<b>Bueno, ¿qué partes de</b>
+
+889
+00:47:50,250 --> 00:47:51,208
+<b>¿La naturaleza es buena o mala?</b>
+
+890
+00:47:52,166 --> 00:47:52,750
+<b>¿Y si lo intentas?</b>
+
+891
+00:47:52,833 --> 00:47:54,000
+<b>para controlar la expresión</b>
+
+892
+00:47:54,083 --> 00:47:55,500
+<b>¿de algo que necesita ser expresado?</b>
+
+893
+00:48:01,750 --> 00:48:03,083
+<b>Buena suerte con tus estudios, Ned.</b>
+
+894
+00:48:05,250 --> 00:48:05,833
+<b>Gracias, profesor.</b>
+
+895
+00:48:07,833 --> 00:48:08,500
+<b>Como reptiles,</b>
+
+896
+00:48:08,916 --> 00:48:10,166
+<b>anfibios y artrópodos</b>
+
+897
+00:48:10,916 --> 00:48:12,583
+<b>las arañas mudan piel en la llave</b>
+
+898
+00:48:12,666 --> 00:48:13,875
+<b>señala sus ciclos de vida.</b>
+
+899
+00:48:14,458 --> 00:48:15,708
+<b>El proceso se conoce como muda.</b>
+
+900
+00:48:16,916 --> 00:48:18,708
+<b>Cuarto prototipo de inhibidor completo.</b>
+
+901
+00:48:19,250 --> 00:48:20,166
+<b>Si bien la carga es una parte</b>
+
+902
+00:48:20,250 --> 00:48:21,833
+<b>del ciclo de vida de la araña,</b>
+
+903
+00:48:22,458 --> 00:48:23,125
+<b>puede salir del</b>
+
+904
+00:48:23,208 --> 00:48:24,458
+<b>araña vulnerable por a--</b>
+
+905
+00:48:24,791 --> 00:48:26,958
+<b>Sube la versión siete del inhibidor beta.</b>
+
+906
+00:48:28,541 --> 00:48:30,250
+<b>Subido, ¿te gustaría ejecutar una prueba?</b>
+
+907
+00:48:31,000 --> 00:48:31,833
+<b>Sí, ejecútalo.</b>
+
+908
+00:48:34,041 --> 00:48:34,833
+<b>Las arañas tienen tres</b>
+
+909
+00:48:34,916 --> 00:48:36,291
+<b>etapas de su ciclo de vida.</b>
+
+910
+00:48:37,541 --> 00:48:38,250
+<b>Cada etapa es</b>
+
+911
+00:48:38,333 --> 00:48:40,083
+<b>caracterizado por cambios físicos</b>
+
+912
+00:48:40,250 --> 00:48:42,375
+<b>con los mayores cambios ocurriendo</b>
+
+913
+00:48:42,458 --> 00:48:43,416
+<b>durante la bella</b>
+
+914
+00:48:43,500 --> 00:48:45,333
+<b>transición a la edad adulta.</b>
+
+915
+00:48:48,000 --> 00:48:49,333
+<b>Para aquellos que lo logran,</b>
+
+916
+00:48:50,083 --> 00:48:52,208
+<b>Motear equivale a una especie de pitido--</b>
+
+917
+00:48:52,333 --> 00:48:53,708
+<b>¿Puedes apagar esa cosa de araña?</b>
+
+918
+00:48:53,791 --> 00:48:54,875
+<b>Desactivar vídeo.</b>
+
+919
+00:48:55,916 --> 00:48:56,625
+<b>Inhibidor activo.</b>
+
+920
+00:48:56,916 --> 00:48:58,750
+<b>Aquí estamos, vamos, vamos.</b>
+
+921
+00:49:00,583 --> 00:49:01,625
+<b>Vigila mis signos vitales.</b>
+
+922
+00:49:04,666 --> 00:49:06,083
+<b>Inhibidor activado.</b>
+
+923
+00:49:10,500 --> 00:49:11,500
+<b>Supresión de arácnidos</b>
+
+924
+00:49:11,583 --> 00:49:13,750
+<b>hormonas a sus niveles iniciales.</b>
+
+925
+00:49:17,125 --> 00:49:17,375
+<b>Está bien.</b>
+
+926
+00:49:19,708 --> 00:49:23,416
+<b>Muy bien, E.V., hagamos esto.</b>
+
+927
+00:49:23,833 --> 00:49:25,625
+<b>Iniciando prueba de campo uno.</b>
+
+928
+00:49:27,708 --> 00:49:28,125
+<b>Eso está funcionando.</b>
+
+929
+00:49:29,041 --> 00:49:31,416
+<b>Alerta, el inhibidor se está sobrecalentando.</b>
+
+930
+00:49:31,791 --> 00:49:32,833
+<b>Reducción de funcionalidad.</b>
+
+931
+00:49:33,291 --> 00:49:34,541
+<b>Sí, lo estoy sintiendo.</b>
+
+932
+00:49:35,041 --> 00:49:36,666
+<b>Alerta, los sentidos están sobrecargados.</b>
+
+933
+00:49:37,166 --> 00:49:38,958
+<b>Alerta, sentidos, sentidos, sentidos,</b>
+
+934
+00:49:39,041 --> 00:49:40,166
+<b>alerta, sobre alerta.</b>
+
+935
+00:49:41,708 --> 00:49:43,250
+<b>Granadas web activadas.</b>
+
+936
+00:49:45,750 --> 00:49:46,250
+<b>Mierda.</b>
+
+937
+00:49:59,083 --> 00:50:01,458
+<b>Prueba uno de campo del inhibidor, falla.</b>
+
+938
+00:50:05,041 --> 00:50:05,791
+<b>Oye, Spider-Man.</b>
+
+939
+00:50:06,916 --> 00:50:07,250
+<b>¿Estás bien?</b>
+
+940
+00:50:08,125 --> 00:50:10,166
+<b>Sí, solo estoy probando alguna tecnología nueva.</b>
+
+941
+00:50:10,833 --> 00:50:11,333
+<b>Sí.</b>
+
+942
+00:50:11,916 --> 00:50:13,750
+<b>¿Para deshacerte de ese monstruo que llevas dentro?</b>
+
+943
+00:50:19,250 --> 00:50:20,333
+<b>¿Aún no puedes sentirme?</b>
+
+944
+00:50:22,333 --> 00:50:24,041
+<b>Supongo que tu tecnología no funciona.</b>
+
+945
+00:50:25,416 --> 00:50:26,958
+<b>Sabes, eres la única persona que conocí</b>
+
+946
+00:50:27,041 --> 00:50:29,500
+<b>al que no puedo acceder.</b>
+
+947
+00:50:30,958 --> 00:50:31,375
+<b>Estoy seguro de que</b>
+
+948
+00:50:31,458 --> 00:50:32,583
+<b>realmente frustrante para ti.</b>
+
+949
+00:50:33,125 --> 00:50:34,208
+<b>Bueno, algún día entraré allí.</b>
+
+950
+00:50:34,583 --> 00:50:35,208
+<b>¿Qué quieres?</b>
+
+951
+00:50:37,500 --> 00:50:38,375
+<b>Bueno, ya sé por qué</b>
+
+952
+00:50:38,458 --> 00:50:40,166
+<b>mitad humano, mitad araña</b>
+
+953
+00:50:40,250 --> 00:50:42,375
+<b>decidiría trabajar para una organización</b>
+
+954
+00:50:42,458 --> 00:50:44,500
+<b>cuya misión jurada es cazar</b>
+
+955
+00:50:44,583 --> 00:50:45,708
+<b>cualquiera que sea diferente.</b>
+
+956
+00:50:47,333 --> 00:50:48,708
+<b>El control de daños no está detrás de usted</b>
+
+957
+00:50:48,791 --> 00:50:49,583
+<b>porque eres diferente,</b>
+
+958
+00:50:50,583 --> 00:50:51,375
+<b>Te están persiguiendo</b>
+
+959
+00:50:51,458 --> 00:50:52,416
+<b>porque eres peligroso.</b>
+
+960
+00:50:52,625 --> 00:50:53,833
+<b>Ahora, ¿qué quieres?</b>
+
+961
+00:50:54,791 --> 00:50:56,625
+<b>Ya que eres una Araña muy simple,</b>
+
+962
+00:50:57,625 --> 00:50:59,000
+<b>Déjame explicártelo.</b>
+
+963
+00:50:59,875 --> 00:51:01,916
+<b>El control de daños tiene algo que necesito.</b>
+
+964
+00:51:03,250 --> 00:51:04,000
+<b>¿Te refieres a V-Max?</b>
+
+965
+00:51:07,208 --> 00:51:08,791
+<b>Estaba planeando usar Scorpion para conseguirlo,</b>
+
+966
+00:51:08,875 --> 00:51:10,291
+<b>pero sigues interponiéndote en mi camino.</b>
+
+967
+00:51:10,916 --> 00:51:13,125
+<b>Siempre estaré en tu camino.</b>
+
+968
+00:51:13,458 --> 00:51:15,750
+<b>¿Estás seguro de eso, Peter Parker?</b>
+
+969
+00:51:21,166 --> 00:51:21,875
+<b>Ya sabes, tu apartamento</b>
+
+970
+00:51:21,958 --> 00:51:24,208
+<b>es como una parodia</b>
+
+971
+00:51:24,291 --> 00:51:25,500
+<b>de donde piensas una triste</b>
+
+972
+00:51:25,583 --> 00:51:27,250
+<b>un chico soltero de unos 20 años podría vivir.</b>
+
+973
+00:51:27,916 --> 00:51:30,083
+<b>Envases para llevar, gratis</b>
+
+974
+00:51:30,166 --> 00:51:32,166
+<b>pesas, proteína en polvo.</b>
+
+975
+00:51:37,291 --> 00:51:37,791
+<b>Estás mintiendo.</b>
+
+976
+00:51:38,500 --> 00:51:39,000
+<b>Sabes, no es todo</b>
+
+977
+00:51:39,083 --> 00:51:40,166
+<b>Es difícil localizarlo, Peter.</b>
+
+978
+00:51:41,000 --> 00:51:43,791
+<b>Bueno, eso no es mejor para alguien como yo.</b>
+
+979
+00:51:45,041 --> 00:51:47,166
+<b>Sin embargo, encontré una cosa interesante.</b>
+
+980
+00:51:48,375 --> 00:51:52,916
+<b>Y de todos los lugares, taza de café.</b>
+
+981
+00:51:55,333 --> 00:51:56,625
+<b>Estación de trabajo doméstica con pantalla EV.</b>
+
+982
+00:51:59,250 --> 00:52:00,875
+<b>Pasaste cuatro años borrando</b>
+
+983
+00:52:00,958 --> 00:52:02,291
+<b>¿Peter Parker de la existencia?</b>
+
+984
+00:52:03,666 --> 00:52:04,583
+<b>No es de extrañar que la Araña</b>
+
+985
+00:52:04,666 --> 00:52:05,750
+<b>tratando de tragarse al hombre.</b>
+
+986
+00:52:06,625 --> 00:52:09,125
+<b>Me pregunto si MJ te reconocería.</b>
+
+987
+00:52:09,500 --> 00:52:14,125
+<b>Creo que podría ir a ver cómo está.</b>
+
+988
+00:52:14,208 --> 00:52:15,291
+<b>No voy a permitir que eso suceda.</b>
+
+989
+00:52:15,416 --> 00:52:17,541
+<b>No, su compañera de cuarto fue bastante amable</b>
+
+990
+00:52:17,625 --> 00:52:19,291
+<b>para publicar una nueva dirección en línea.</b>
+
+991
+00:52:19,875 --> 00:52:21,333
+<b>¿Qué tal esto?</b>
+
+992
+00:52:21,750 --> 00:52:22,541
+<b>Haré una carrera contigo allí.</b>
+
+993
+00:52:23,208 --> 00:52:25,750
+<b>Si la tocas, déjala empezar a balancearse.</b>
+
+994
+00:52:26,833 --> 00:52:27,541
+<b>Soy rápido.</b>
+
+995
+00:52:52,208 --> 00:52:54,916
+<b>Oye, hay un largo camino hasta casa de MJ.</b>
+
+996
+00:52:56,333 --> 00:52:57,500
+<b>Será mejor que aceleres el ritmo.</b>
+
+997
+00:53:04,916 --> 00:53:06,500
+<b>E.V., seguimiento de anomalías físicas.</b>
+
+998
+00:53:08,041 --> 00:53:09,166
+<b>Buscando físico</b>
+
+999
+00:53:09,250 --> 00:53:10,833
+<b>anomalías entre sujetos.</b>
+
+1000
+00:53:11,375 --> 00:53:12,208
+<b>Por favor, esperen.</b>
+
+1001
+00:53:16,750 --> 00:53:19,541
+<b>Muchas gracias a todos por venir hoy.</b>
+
+1002
+00:53:26,875 --> 00:53:27,625
+<b>Lo siento.</b>
+
+1003
+00:53:28,125 --> 00:53:29,750
+<b>Déjalo por Spider-Man.</b>
+
+1004
+00:53:30,375 --> 00:53:31,791
+<b>En una carrera por el amor de su vida,</b>
+
+1005
+00:53:31,875 --> 00:53:33,083
+<b>entonces no se ve bien.</b>
+
+1006
+00:53:34,500 --> 00:53:36,875
+<b>Vamos, Spidey.</b>
+
+1007
+00:53:37,416 --> 00:53:37,875
+<b>Sigue el ritmo.</b>
+
+1008
+00:53:39,416 --> 00:53:40,083
+<b>Disculpe, lo siento.</b>
+
+1009
+00:53:53,916 --> 00:53:55,541
+<b>E.V., compara estos números con los demás.</b>
+
+1010
+00:53:58,916 --> 00:54:01,083
+<b>Analizar distancias de salto para patrones.</b>
+
+1011
+00:54:03,583 --> 00:54:04,583
+<b>¡Dame ese cubo, Dana!</b>
+
+1012
+00:54:05,333 --> 00:54:05,916
+<b>Calculando.</b>
+
+1013
+00:54:10,375 --> 00:54:11,375
+<b>¡Vamos, necesito una respuesta!</b>
+
+1014
+00:54:13,250 --> 00:54:14,541
+<b>Cálculos completos.</b>
+
+1015
+00:54:30,000 --> 00:54:30,625
+<b>Tienes un límite para</b>
+
+1016
+00:54:30,708 --> 00:54:31,791
+<b>tu radio de salto, ¿no?</b>
+
+1017
+00:54:32,666 --> 00:54:33,375
+<b>33 pies.</b>
+
+1018
+00:54:34,625 --> 00:54:35,541
+<b>No veo a nadie arriba</b>
+
+1019
+00:54:35,625 --> 00:54:36,541
+<b>aquí para que puedas ingresar.</b>
+
+1020
+00:54:38,208 --> 00:54:38,708
+<b>Muy inteligente.</b>
+
+1021
+00:54:39,791 --> 00:54:43,375
+<b>Como dije, no te acercarás a ella.</b>
+
+1022
+00:54:56,458 --> 00:54:58,833
+<b>¡Oye, oye, oye, oye!</b>
+
+1023
+00:54:58,916 --> 00:54:59,708
+<b>Lo siento, pero estás en peligro.</b>
+
+1024
+00:54:59,791 --> 00:55:00,250
+<b>¿Dónde está tu compañero de cuarto?</b>
+
+1025
+00:55:00,333 --> 00:55:00,583
+<b>¿Qué?</b>
+
+1026
+00:55:00,666 --> 00:55:01,208
+<b>¿Dónde está Nick?</b>
+
+1027
+00:55:01,458 --> 00:55:02,833
+<b>Lo mandoneé con mis amigos, ¿por qué?</b>
+
+1028
+00:55:03,041 --> 00:55:03,500
+<b>Vale, bien.</b>
+
+1029
+00:55:03,750 --> 00:55:04,416
+<b>Tienes un par de mí.</b>
+
+1030
+00:55:04,500 --> 00:55:05,125
+<b>Pero no sé si</b>
+
+1031
+00:55:05,208 --> 00:55:05,833
+<b>eres el verdadero Spider-Man</b>
+
+1032
+00:55:05,916 --> 00:55:06,583
+<b>o no ir contigo.</b>
+
+1033
+00:55:06,666 --> 00:55:07,375
+<b>No tenemos tiempo para</b>
+
+1034
+00:55:07,458 --> 00:55:08,291
+<b>Esto, por favor, vamos.</b>
+
+1035
+00:55:08,375 --> 00:55:09,541
+<b>¡Tienes que salir de mi apartamento!</b>
+
+1036
+00:55:09,791 --> 00:55:11,083
+<b>Mira, esto va a parecer una locura,</b>
+
+1037
+00:55:11,166 --> 00:55:12,333
+<b>pero hay alguien que te persigue</b>
+
+1038
+00:55:12,416 --> 00:55:13,541
+<b>quién es realmente peligroso, ¿de acuerdo?</b>
+
+1039
+00:55:13,625 --> 00:55:14,416
+<b>Y te lo prometí</b>
+
+1040
+00:55:14,500 --> 00:55:15,250
+<b>Te mantendría a salvo.</b>
+
+1041
+00:55:16,541 --> 00:55:17,208
+<b>Por favor, sólo tienes</b>
+
+1042
+00:55:17,291 --> 00:55:18,416
+<b>Para confiar en mí, vamos.</b>
+
+1043
+00:55:21,833 --> 00:55:22,000
+<b>Bien.</b>
+
+1044
+00:55:29,750 --> 00:55:30,458
+<b>¿Dónde pararías?</b>
+
+1045
+00:55:34,708 --> 00:55:35,291
+<b>¿Dónde pararías?</b>
+
+1046
+00:55:44,250 --> 00:55:47,083
+<b>¿Estás bien?</b>
+
+1047
+00:55:47,250 --> 00:55:47,750
+<b>Sí, sí, estoy bien.</b>
+
+1048
+00:55:48,000 --> 00:55:50,208
+<b>Está bien, deberíamos estar a salvo aquí arriba.</b>
+
+1049
+00:55:50,750 --> 00:55:51,583
+<b>Está bien, ¿veremos de qué?</b>
+
+1050
+00:55:52,041 --> 00:55:54,125
+<b>No estoy del todo seguro.</b>
+
+1051
+00:55:54,875 --> 00:55:56,041
+<b>Vale, bueno, ¿qué quieren de mí?</b>
+
+1052
+00:55:56,500 --> 00:55:57,250
+<b>No lo sé.</b>
+
+1053
+00:55:57,791 --> 00:55:58,375
+<b>¿No lo sabes?</b>
+
+1054
+00:55:59,416 --> 00:56:00,791
+<b>No tiene ningún sentido</b>
+
+1055
+00:56:00,875 --> 00:56:01,583
+<b>¿Por qué me elegirían?</b>
+
+1056
+00:56:02,250 --> 00:56:03,208
+<b>Um, ojalá pudiera</b>
+
+1057
+00:56:03,291 --> 00:56:05,083
+<b>Te digo que yo sólo...</b>
+
+1058
+00:56:07,458 --> 00:56:08,708
+<b>Nos conocíamos, ¿no?</b>
+
+1059
+00:56:13,000 --> 00:56:13,166
+<b>¿Qué?</b>
+
+1060
+00:56:14,916 --> 00:56:15,916
+<b>Es la única explicación.</b>
+
+1061
+00:56:17,666 --> 00:56:19,083
+<b>Me ha estado volviendo loco durante años</b>
+
+1062
+00:56:19,166 --> 00:56:19,791
+<b>todas las veces que</b>
+
+1063
+00:56:19,875 --> 00:56:21,458
+<b>Spider-Man nos salvó a mí o a Ned.</b>
+
+1064
+00:56:22,250 --> 00:56:23,208
+<b>Era el Monumento a Washington,</b>
+
+1065
+00:56:23,500 --> 00:56:24,458
+<b>y luego fue Londres, y</b>
+
+1066
+00:56:24,541 --> 00:56:25,791
+<b>Praga y el Mono Nocturno.</b>
+
+1067
+00:56:27,083 --> 00:56:27,791
+<b>Quiero decir, dos veces más</b>
+
+1068
+00:56:27,875 --> 00:56:29,375
+<b>coincidencia, pero una y otra vez.</b>
+
+1069
+00:56:32,125 --> 00:56:33,625
+<b>Nos conocíamos, dime que me equivoco.</b>
+
+1070
+00:56:36,208 --> 00:56:36,875
+<b>Estás equivocado.</b>
+
+1071
+00:56:37,166 --> 00:56:38,916
+<b>¿Qué éramos, éramos compañeros de clase o?</b>
+
+1072
+00:56:39,000 --> 00:56:39,875
+<b>¿amigos o algo así?</b>
+
+1073
+00:56:40,625 --> 00:56:41,666
+<b>No lo sé</b>
+
+1074
+00:56:41,750 --> 00:56:42,750
+<b>de qué estás hablando.</b>
+
+1075
+00:56:43,166 --> 00:56:43,958
+<b>¿Éramos algo más?</b>
+
+1076
+00:56:46,541 --> 00:56:49,083
+<b>Es que no puedo, no lo recuerdo,</b>
+
+1077
+00:56:49,166 --> 00:56:49,833
+<b>y siento que</b>
+
+1078
+00:56:49,916 --> 00:56:51,250
+<b>Alguien me revolvió el cerebro,</b>
+
+1079
+00:56:51,333 --> 00:56:51,875
+<b>y eres el único</b>
+
+1080
+00:56:51,958 --> 00:56:53,000
+<b>uno que sabría por qué.</b>
+
+1081
+00:56:54,250 --> 00:56:55,708
+<b>Esto es una locura y no puedo...</b>
+
+1082
+00:56:55,791 --> 00:56:57,416
+<b>Sé que no puedes decirme la verdad,</b>
+
+1083
+00:57:00,708 --> 00:57:01,458
+<b>pero necesito saberlo.</b>
+
+1084
+00:57:07,333 --> 00:57:08,000
+<b>Tal vez haya una parte de</b>
+
+1085
+00:57:08,083 --> 00:57:08,791
+<b>yo que todavía lo recuerdo.</b>
+
+1086
+00:57:49,500 --> 00:57:52,642
+<b>¿Pedro?
+-¿MJ?</b>
+
+1087
+00:57:53,541 --> 00:57:53,750
+<b>Hola.</b>
+
+1088
+00:58:00,013 --> 00:58:02,156
+<b>Te he echado mucho de menos.</b>
+
+1089
+00:58:06,458 --> 00:58:09,041
+<b>No puedo creer que lo hayas descubierto.</b>
+
+1090
+00:58:09,541 --> 00:58:10,041
+<b>Lo hice.</b>
+
+1091
+00:58:16,375 --> 00:58:17,041
+<b>Adelante, Pedro.</b>
+
+1092
+00:58:18,000 --> 00:58:18,916
+<b>Tócala.</b>
+
+1093
+00:58:19,958 --> 00:58:20,375
+<b>Abrázala.</b>
+
+1094
+00:58:22,500 --> 00:58:23,333
+<b>Llevas mucho tiempo queriendo hacerlo.</b>
+
+1095
+00:58:32,708 --> 00:58:34,083
+<b>El beso del verdadero amor rompe el hechizo,</b>
+
+1096
+00:58:35,208 --> 00:58:36,666
+<b>y reúne a los amantes desamparados.</b>
+
+1097
+00:58:39,208 --> 00:58:39,958
+<b>MJ vomitaría.</b>
+
+1098
+00:58:42,916 --> 00:58:43,500
+<b>Realmente eres un</b>
+
+1099
+00:58:43,583 --> 00:58:44,458
+<b>una simple araña, ¿no?</b>
+
+1100
+00:58:47,166 --> 00:58:48,958
+<b>Ya veo por qué te gusta.</b>
+
+1101
+00:58:49,791 --> 00:58:52,416
+<b>Ella es inteligente.</b>
+
+1102
+00:58:53,875 --> 00:58:54,166
+<b>Gracioso.</b>
+
+1103
+00:58:55,750 --> 00:58:56,666
+<b>Un poco oscuro y retorcido.</b>
+
+1104
+00:58:59,333 --> 00:59:01,833
+<b>Quiero decir, es triste.</b>
+
+1105
+00:59:03,208 --> 00:59:05,125
+<b>No hay nada</b>
+
+1106
+00:59:05,208 --> 00:59:06,750
+<b>pensamientos sobre ti aquí,</b>
+
+1107
+00:59:07,833 --> 00:59:08,166
+<b>lo que sea.</b>
+
+1108
+00:59:10,583 --> 00:59:11,500
+<b>Pero eso lo sabías, ¿no?</b>
+
+1109
+00:59:13,333 --> 00:59:13,833
+<b>Eres un monstruo.</b>
+
+1110
+00:59:15,625 --> 00:59:16,416
+<b>Si amaste a alguien</b>
+
+1111
+00:59:16,500 --> 00:59:17,458
+<b>la forma en que la amo,</b>
+
+1112
+00:59:17,541 --> 00:59:18,000
+<b>entonces lo sabrías</b>
+
+1113
+00:59:18,083 --> 00:59:19,000
+<b>qué estás haciendo ahora</b>
+
+1114
+00:59:19,083 --> 00:59:19,875
+<b>es imperdonable.</b>
+
+1115
+00:59:20,291 --> 00:59:21,000
+<b>¿Es así?</b>
+
+1116
+00:59:28,708 --> 00:59:29,791
+<b>Sabes, algunas personas matarían</b>
+
+1117
+00:59:29,875 --> 00:59:30,458
+<b>sostener a la persona</b>
+
+1118
+00:59:30,541 --> 00:59:31,625
+<b>se amaron la última vez.</b>
+
+1119
+00:59:33,750 --> 00:59:34,916
+<b>Detente ahora.</b>
+
+1120
+00:59:45,125 --> 00:59:46,250
+<b>Se te está acabando el tiempo, Peter.</b>
+
+1121
+00:59:47,625 --> 00:59:48,583
+<b>Muy pronto, no lo hará</b>
+
+1122
+00:59:48,666 --> 00:59:49,583
+<b>solo se tus amigos</b>
+
+1123
+00:59:49,666 --> 00:59:50,791
+<b>que no recuerdan a Peter Parker.</b>
+
+1124
+00:59:52,750 --> 00:59:53,291
+<b>Quizás deberías escribir</b>
+
+1125
+00:59:53,375 --> 00:59:54,541
+<b>una carta para ti mismo.</b>
+
+1126
+00:59:58,625 --> 00:59:59,958
+<b>Sal de ella.</b>
+
+1127
+01:00:01,875 --> 01:00:02,958
+<b>¿Quién es el monstruo ahora, Peter?</b>
+
+1128
+01:00:26,625 --> 01:00:29,291
+<b>Está bien, está bien, no, no, no.</b>
+
+1129
+01:00:29,416 --> 01:00:31,458
+<b>Dios, Dios, por favor, no, vamos.</b>
+
+1130
+01:00:31,875 --> 01:00:33,000
+<b>Vamos, vamos, vamos.</b>
+
+1131
+01:00:33,750 --> 01:00:35,708
+<b>Gracias a Dios, gracias a Dios.</b>
+
+1132
+01:00:36,208 --> 01:00:38,375
+<b>Estás bien, estás bien.</b>
+
+1133
+01:00:39,375 --> 01:00:40,083
+<b>Lo siento mucho.</b>
+
+1134
+01:00:42,791 --> 01:00:44,583
+<b>Para, ¿podemos parar, parar, por favor?</b>
+
+1135
+01:00:44,666 --> 01:00:45,875
+<b>Renuncia, ganas, ganas,</b>
+
+1136
+01:00:45,958 --> 01:00:47,625
+<b>tú ganas, pero no la lastimes.</b>
+
+1137
+01:00:50,166 --> 01:00:51,375
+<b>Eres un desastre, Spider-Man.</b>
+
+1138
+01:00:54,208 --> 01:00:55,041
+<b>Cuando quiera.</b>
+
+1139
+01:00:55,625 --> 01:00:56,875
+<b>Puedo ser quien quiera.</b>
+
+1140
+01:00:58,375 --> 01:00:59,208
+<b>Entonces no puedes proteger</b>
+
+1141
+01:00:59,291 --> 01:01:02,250
+<b>MJ, incluso de ella misma.</b>
+
+1142
+01:01:10,291 --> 01:01:11,000
+<b>Es realmente bonito</b>
+
+1143
+01:01:11,083 --> 01:01:13,250
+<b>carta, un poco dura.</b>
+
+1144
+01:01:13,875 --> 01:01:16,333
+<b>No está mal.</b>
+
+1145
+01:01:33,416 --> 01:01:34,666
+<b>Estás bien, voy a</b>
+
+1146
+01:01:34,750 --> 01:01:35,833
+<b>llevarte a un lugar seguro.</b>
+
+1147
+01:01:36,208 --> 01:01:39,208
+<b>Llévame al 3165.</b>
+
+1148
+01:01:39,500 --> 01:01:40,208
+<b>Calle Lafayette.</b>
+
+1149
+01:01:40,958 --> 01:01:43,208
+<b>Navegando hacia la Universidad Empire State.</b>
+
+1150
+01:01:44,958 --> 01:01:52,500
+<b>Te tengo, te tengo.</b>
+
+1151
+01:01:52,583 --> 01:01:52,791
+<b>¿Estás seguro?</b>
+
+1152
+01:01:53,000 --> 01:01:53,208
+<b>Sí.</b>
+
+1153
+01:01:53,541 --> 01:01:53,958
+<b>Está bien, porque tengo ganas</b>
+
+1154
+01:01:54,041 --> 01:01:54,791
+<b>Me estoy resbalando un poco.</b>
+
+1155
+01:01:54,875 --> 01:01:55,458
+<b>No te estás resbalando.</b>
+
+1156
+01:01:55,541 --> 01:01:55,791
+<b>Está bien.</b>
+
+1157
+01:01:58,291 --> 01:01:59,333
+<b>Estás bien, estás bien,</b>
+
+1158
+01:01:59,416 --> 01:02:00,041
+<b>estás bien, estás bien.</b>
+
+1159
+01:02:00,166 --> 01:02:01,041
+<b>Estoy bien, estoy bien.</b>
+
+1160
+01:02:05,083 --> 01:02:06,833
+<b>Está bien, ¿podemos reducir la velocidad?</b>
+
+1161
+01:02:06,916 --> 01:02:08,208
+<b>¿Por unos dos segundos, por favor?</b>
+
+1162
+01:02:08,291 --> 01:02:08,666
+<b>Ya casi llegamos.</b>
+
+1163
+01:02:08,916 --> 01:02:09,750
+<b>Sí, pero lo acabas de decir</b>
+
+1164
+01:02:09,833 --> 01:02:10,750
+<b>yo estaba controlado mentalmente.</b>
+
+1165
+01:02:11,083 --> 01:02:11,666
+<b>Bueno, técnicamente no.</b>
+
+1166
+01:02:11,750 --> 01:02:12,208
+<b>Y tienes suerte de que yo</b>
+
+1167
+01:02:12,291 --> 01:02:13,250
+<b>Cree en esas cosas, ¿de acuerdo?</b>
+
+1168
+01:02:13,333 --> 01:02:13,833
+<b>Porque los gobiernos</b>
+
+1169
+01:02:13,916 --> 01:02:14,583
+<b>llevo años haciéndolo,</b>
+
+1170
+01:02:14,666 --> 01:02:15,250
+<b>especialmente los franceses.</b>
+
+1171
+01:02:16,041 --> 01:02:16,583
+<b>¿Estás bien?</b>
+
+1172
+01:02:17,166 --> 01:02:17,958
+<b>Sí, mira, lo siento,</b>
+
+1173
+01:02:18,041 --> 01:02:18,625
+<b>Solo estoy tratando de tomar</b>
+
+1174
+01:02:18,708 --> 01:02:19,916
+<b>Estás en un lugar seguro, ¿de acuerdo?</b>
+
+1175
+01:02:24,250 --> 01:02:25,833
+<b>No me siento seguro.</b>
+
+1176
+01:02:27,954 --> 01:02:28,356
+<b>Mierda.</b>
+
+1177
+01:02:32,250 --> 01:02:32,791
+<b>Lo siento.</b>
+
+1178
+01:02:34,192 --> 01:02:36,192
+<b>¡Cuidado!</b>
+
+1179
+01:02:45,000 --> 01:02:46,083
+<b>Estás perdiendo el control, chico.</b>
+
+1180
+01:02:46,583 --> 01:02:47,416
+<b>Pensé que serías capaz</b>
+
+1181
+01:02:47,500 --> 01:02:49,041
+<b>Lo veo venir a una milla de distancia.</b>
+
+1182
+01:02:49,125 --> 01:02:50,208
+<b>¿Qué te pasa?</b>
+
+1183
+01:02:50,291 --> 01:02:51,250
+<b>Podrías habernos matado.</b>
+
+1184
+01:02:51,333 --> 01:02:51,708
+<b>¿Disculpe?</b>
+
+1185
+01:02:52,166 --> 01:02:53,166
+<b>Te presentas en mi casa,</b>
+
+1186
+01:02:53,250 --> 01:02:53,833
+<b>y luego preguntar qué hacer</b>
+
+1187
+01:02:53,916 --> 01:02:54,875
+<b>¿Crees que va a pasar?</b>
+
+1188
+01:02:54,958 --> 01:02:55,833
+<b>Espera, ¿esta es tu casa?</b>
+
+1189
+01:02:55,916 --> 01:02:56,166
+<b>No, no, no lo hagas.</b>
+
+1190
+01:02:56,250 --> 01:02:57,041
+<b>¿Quién diablos es ese?</b>
+
+1191
+01:02:57,416 --> 01:02:58,208
+<b>¿Qué diablos eres?</b>
+
+1192
+01:02:59,250 --> 01:03:01,958
+<b>Ella es... ya sabes.</b>
+
+1193
+01:03:02,333 --> 01:03:03,041
+<b>No, no lo sé</b>
+
+1194
+01:03:03,125 --> 01:03:04,125
+<b>Por eso te lo pregunté.</b>
+
+1195
+01:03:04,541 --> 01:03:05,666
+<b>Está en peligro, Frank.</b>
+
+1196
+01:03:05,750 --> 01:03:06,875
+<b>Mira, necesito tu ayuda, ¿de acuerdo?</b>
+
+1197
+01:03:07,125 --> 01:03:08,041
+<b>Sí, lo parece.</b>
+
+1198
+01:03:08,125 --> 01:03:09,291
+<b>Vamos, me debes una.</b>
+
+1199
+01:03:09,541 --> 01:03:09,833
+<b>Joder.</b>
+
+1200
+01:03:10,166 --> 01:03:11,333
+<b>¿No estás harto de esta historia?</b>
+
+1201
+01:03:11,666 --> 01:03:12,000
+<b>Isla de los Estados.</b>
+
+1202
+01:03:12,250 --> 01:03:13,458
+<b>No, Staten Island.</b>
+
+1203
+01:03:13,541 --> 01:03:14,666
+<b>¿Qué más quieres que haga?</b>
+
+1204
+01:03:14,750 --> 01:03:16,041
+<b>Literalmente te salvé la vida.</b>
+
+1205
+01:03:16,124 --> 01:03:17,082
+<b>¡Estás loco, chico!</b>
+
+1206
+01:03:17,166 --> 01:03:18,416
+<b>¿Tengo que guardarlo dos veces para recibir un favor?</b>
+
+1207
+01:03:18,500 --> 01:03:19,375
+<b>Ese tipo no pudo golpearme</b>
+
+1208
+01:03:19,458 --> 01:03:20,500
+<b>con un puñado de arroz.</b>
+
+1209
+01:03:20,583 --> 01:03:21,458
+<b>¿Qué te parece eso?
+-Un narco iba a dispararle a un tipo...</b>
+
+1210
+01:03:21,541 --> 01:03:22,708
+<b>Lo tenía exactamente donde lo quiero.
+-Un narco iba a dispararle a un tipo...</b>
+
+1211
+01:03:23,208 --> 01:03:24,208
+<b>Lo estoy viendo ahí mismo.
+- ...entonces ataqué el arma...</b>
+
+1212
+01:03:24,500 --> 01:03:25,416
+<b>...fuera de la mano del narcotraficante...
+-Sé exactamente lo que soy...</b>
+
+1213
+01:03:25,500 --> 01:03:26,407
+<b>...completamente preparado.
+-...y luego pateó a ese narcotraficante...</b>
+
+1214
+01:03:26,875 --> 01:03:27,833
+<b>-Está bien, está bien, adelante.
+-...de nuevo en un contenedor de almacenamiento.</b>
+
+1215
+01:03:28,291 --> 01:03:28,875
+<b>¿Qué te parece eso?</b>
+
+1216
+01:03:30,666 --> 01:03:31,708
+<b>No me importa, sólo quiero irme a casa.</b>
+
+1217
+01:03:32,708 --> 01:03:33,791
+<b>Es una idea excelente.</b>
+
+1218
+01:03:34,166 --> 01:03:34,750
+<b>Patea piedras y vete a casa.</b>
+
+1219
+01:03:34,875 --> 01:03:35,666
+<b>No, no, espera, espera, espera, espera,</b>
+
+1220
+01:03:35,750 --> 01:03:37,250
+<b>Frank, Frank, Frank, Frank, espera, por favor.</b>
+
+1221
+01:03:38,666 --> 01:03:40,333
+<b>Oye, tengo que mantenerla a salvo, ¿de acuerdo?</b>
+
+1222
+01:03:40,416 --> 01:03:41,833
+<b>Y no tengo ningún otro lugar a donde ir.</b>
+
+1223
+01:03:46,250 --> 01:03:46,750
+<b>¿Te gusta el chile?</b>
+
+1224
+01:03:48,625 --> 01:03:49,166
+<b>Hice chile.</b>
+
+1225
+01:03:51,166 --> 01:03:53,000
+<b>Está bien, sólo mira</b>
+
+1226
+01:03:53,083 --> 01:03:53,958
+<b>a por las Claymores.</b>
+
+1227
+01:03:54,416 --> 01:03:55,416
+<b>Quiero recoger piezas en</b>
+
+1228
+01:03:55,500 --> 01:03:56,458
+<b>usted durante las próximas dos semanas.</b>
+
+1229
+01:03:58,208 --> 01:03:58,708
+<b>Oye, definitivamente</b>
+
+1230
+01:03:58,791 --> 01:03:59,958
+<b>No comería ese chile.</b>
+
+1231
+01:04:02,125 --> 01:04:03,500
+<b>Entonces me estás diciendo que maníaco</b>
+
+1232
+01:04:03,791 --> 01:04:05,208
+<b>¿Detrás de todas esas tonterías sobre los tanques?</b>
+
+1233
+01:04:05,458 --> 01:04:06,833
+<b>Nada más que un maldito adolescente.</b>
+
+1234
+01:04:07,208 --> 01:04:07,875
+<b>Y no es sólo un</b>
+
+1235
+01:04:07,958 --> 01:04:08,958
+<b>tanque, es cada ataque</b>
+
+1236
+01:04:09,041 --> 01:04:10,541
+<b>sobre el control de daños el mes pasado.</b>
+
+1237
+01:04:10,916 --> 01:04:12,916
+<b>¿Cómo aprende un niño a conducir un tanque?</b>
+
+1238
+01:04:13,000 --> 01:04:13,916
+<b>No lo sé, Frank.</b>
+
+1239
+01:04:14,166 --> 01:04:14,958
+<b>Golpea tu trasero por todos lados</b>
+
+1240
+01:04:15,041 --> 01:04:15,625
+<b>la calle así.</b>
+
+1241
+01:04:15,708 --> 01:04:16,791
+<b>Ella no me golpeó el trasero.</b>
+
+1242
+01:04:17,500 --> 01:04:18,541
+<b>¿Es esta tu familia?</b>
+
+1243
+01:04:22,166 --> 01:04:23,333
+<b>Ella se librará de eso.</b>
+
+1244
+01:04:24,583 --> 01:04:26,166
+<b>Mira, tengo una regla en esta casa.</b>
+
+1245
+01:04:26,708 --> 01:04:27,916
+<b>No tocas nada,</b>
+
+1246
+01:04:28,458 --> 01:04:29,583
+<b>no mueves nada,</b>
+
+1247
+01:04:29,666 --> 01:04:30,375
+<b>seguro que no</b>
+
+1248
+01:04:30,458 --> 01:04:31,750
+<b>hazme cualquier maldita pregunta</b>
+
+1249
+01:04:31,875 --> 01:04:32,541
+<b>sobre cualquier cosa.</b>
+
+1250
+01:04:34,375 --> 01:04:35,208
+<b>Así que tres reglas.</b>
+
+1251
+01:04:37,333 --> 01:04:40,375
+<b>Ya veo por qué te gusta.</b>
+
+1252
+01:04:41,166 --> 01:04:42,333
+<b>Ve a ponerte unos pantalones.</b>
+
+1253
+01:04:44,250 --> 01:04:45,083
+<b>No toques el chile.</b>
+
+1254
+01:04:47,500 --> 01:04:48,000
+<b>Me gusta.</b>
+
+1255
+01:04:49,541 --> 01:04:50,208
+<b>Por supuesto que sí.</b>
+
+1256
+01:04:52,000 --> 01:04:52,958
+<b>Así que logré sacar</b>
+
+1257
+01:04:53,041 --> 01:04:54,166
+<b>esta imagen de mi HUD</b>
+
+1258
+01:04:54,291 --> 01:04:55,500
+<b>y ejecutarlo a través del sistema.</b>
+
+1259
+01:04:59,166 --> 01:04:59,625
+<b>¿Quién es ella?</b>
+
+1260
+01:05:00,000 --> 01:05:02,000
+<b>Hasta hace un par de meses, nadie.</b>
+
+1261
+01:05:03,500 --> 01:05:04,166
+<b>Ella entraba y salía</b>
+
+1262
+01:05:04,250 --> 01:05:05,916
+<b>cuidados de crianza, hospitales psiquiátricos,</b>
+
+1263
+01:05:06,208 --> 01:05:07,333
+<b>y finalmente ella se escapó y</b>
+
+1264
+01:05:07,416 --> 01:05:08,083
+<b>salió de la red.</b>
+
+1265
+01:05:08,625 --> 01:05:09,791
+<b>Apenas hay información sobre ella</b>
+
+1266
+01:05:09,875 --> 01:05:10,708
+<b>que no ha sido fregado,</b>
+
+1267
+01:05:10,791 --> 01:05:12,750
+<b>pero está clasificada como telépata,</b>
+
+1268
+01:05:12,833 --> 01:05:14,500
+<b>y ahora tenemos un nombre.</b>
+
+1269
+01:05:18,875 --> 01:05:19,375
+<b>Jean Grey.</b>
+
+1270
+01:05:21,625 --> 01:05:23,791
+<b>Sí, estos son los sitios de control de daños</b>
+
+1271
+01:05:23,875 --> 01:05:24,958
+<b>que aún no ha acertado.</b>
+
+1272
+01:05:25,416 --> 01:05:26,791
+<b>Entonces, si ella sale a la superficie, entonces</b>
+
+1273
+01:05:26,875 --> 01:05:27,958
+<b>mi programa de seguimiento facial</b>
+
+1274
+01:05:28,041 --> 01:05:28,625
+<b>la recogerá.</b>
+
+1275
+01:05:29,875 --> 01:05:30,125
+<b>Correcto.</b>
+
+1276
+01:05:30,750 --> 01:05:31,916
+<b>Sí, más entonces.</b>
+
+1277
+01:05:33,500 --> 01:05:35,916
+<b>Bueno, entonces no te preocupes por qué.</b>
+
+1278
+01:05:36,166 --> 01:05:36,875
+<b>Solo cuídala.</b>
+
+1279
+01:05:37,208 --> 01:05:38,208
+<b>¿No te preocupas por eso?</b>
+
+1280
+01:05:38,708 --> 01:05:39,666
+<b>Se supone que debo sentarme aquí</b>
+
+1281
+01:05:39,750 --> 01:05:40,708
+<b>y cuidar a tu novia.</b>
+
+1282
+01:05:40,916 --> 01:05:42,166
+<b>Ella no es mi novia.</b>
+
+1283
+01:05:42,708 --> 01:05:44,208
+<b>Muy bien, mira, ¿cuál es el plan?</b>
+
+1284
+01:05:44,666 --> 01:05:45,583
+<b>Solo tengo que esperar que tu</b>
+
+1285
+01:05:45,666 --> 01:05:47,750
+<b>El programa de seguimiento facial funciona.</b>
+
+1286
+01:05:48,208 --> 01:05:49,208
+<b>Te haces matar,</b>
+
+1287
+01:05:49,291 --> 01:05:50,500
+<b>Tengo que cuidarla el resto de mi vida.</b>
+
+1288
+01:05:50,583 --> 01:05:51,875
+<b>No me van a matar, Frank.</b>
+
+1289
+01:05:51,958 --> 01:05:52,916
+<b>Puedo atraparla, ¿de acuerdo?</b>
+
+1290
+01:05:53,000 --> 01:05:54,458
+<b>Solo tengo que arreglar mi</b>
+
+1291
+01:05:54,541 --> 01:05:55,791
+<b>inhibidor y luego estaré listo.</b>
+
+1292
+01:05:56,750 --> 01:05:57,791
+<b>¿Qué necesitas para hacer eso?</b>
+
+1293
+01:05:59,291 --> 01:06:01,208
+<b>Frank, no tienes</b>
+
+1294
+01:06:01,291 --> 01:06:01,916
+<b>Qué necesito para hacer eso, ¿vale?</b>
+
+1295
+01:06:02,916 --> 01:06:05,833
+<b>Tienes algo de boca.</b>
+
+1296
+01:06:05,916 --> 01:06:06,291
+<b>Qué, ¿crees que</b>
+
+1297
+01:06:06,375 --> 01:06:07,708
+<b>tener una alfombra antiestática,</b>
+
+1298
+01:06:07,791 --> 01:06:09,250
+<b>¿una sonda tonal y microherramientas?</b>
+
+1299
+01:06:09,875 --> 01:06:10,916
+<b>Tengo toda esa mierda.</b>
+
+1300
+01:06:12,083 --> 01:06:12,625
+<b>¿Para qué?</b>
+
+1301
+01:06:13,250 --> 01:06:13,416
+<b>Bombas.</b>
+
+1302
+01:06:13,791 --> 01:06:14,416
+<b>Bingo.</b>
+
+1303
+01:06:16,916 --> 01:06:17,708
+<b>Increíble.</b>
+
+1304
+01:06:20,750 --> 01:06:23,833
+<b>Oye, ¿crees que es seguro llamar a alguien?</b>
+
+1305
+01:06:30,208 --> 01:06:32,541
+<b>¿y hacerles saber que estoy bien?</b>
+
+1306
+01:06:35,541 --> 01:06:37,916
+<b>¿Te gusta tu novio?</b>
+
+1307
+01:06:39,125 --> 01:06:41,333
+<b>No, como mi compañero de cuarto.</b>
+
+1308
+01:06:42,458 --> 01:06:46,541
+<b>Um, no creo que sea</b>
+
+1309
+01:06:46,625 --> 01:06:47,833
+<b>Qué buena idea, ¿sabes?</b>
+
+1310
+01:06:47,916 --> 01:06:50,916
+<b>porque ella ya sabe quién es</b>
+
+1311
+01:06:51,000 --> 01:06:52,708
+<b>y puede habitar a quien quiera.</b>
+
+1312
+01:06:53,125 --> 01:06:53,541
+<b>Correcto, sí.</b>
+
+1313
+01:06:54,375 --> 01:06:55,625
+<b>Sí, sí, sí, sí, tienes razón.</b>
+
+1314
+01:06:56,041 --> 01:06:56,291
+<b>Lo siento.</b>
+
+1315
+01:06:56,708 --> 01:06:57,041
+<b>No, está bien, lo entiendo totalmente.</b>
+
+1316
+01:06:57,500 --> 01:07:01,666
+<b>Si llamo a mi novio,</b>
+
+1317
+01:07:03,000 --> 01:07:04,166
+<b>solo me hacía un montón de preguntas</b>
+
+1318
+01:07:04,250 --> 01:07:07,250
+<b>que no podía responder y él me decía</b>
+
+1319
+01:07:07,333 --> 01:07:08,708
+<b>Me estaban reteniendo otra vez.</b>
+
+1320
+01:07:09,083 --> 01:07:09,458
+<b>¿Retención?</b>
+
+1321
+01:07:09,958 --> 01:07:10,291
+<b>Sí.</b>
+
+1322
+01:07:11,000 --> 01:07:11,583
+<b>Suena como tu</b>
+
+1323
+01:07:11,666 --> 01:07:12,750
+<b>El novio es una especie de idiota.</b>
+
+1324
+01:07:15,750 --> 01:07:16,750
+<b>¿Por qué crees que estás reteniendo?</b>
+
+1325
+01:07:17,875 --> 01:07:19,541
+<b>No lo sé, él me lo diría</b>
+
+1326
+01:07:19,625 --> 01:07:21,583
+<b>justicieros masivos detrás de la cortina.</b>
+
+1327
+01:07:21,833 --> 01:07:25,541
+<b>Está bien, entiendo tu punto. Um, está bien, entiendo tu punto.</b>
+
+1328
+01:07:28,041 --> 01:07:28,666
+<b>¿Y qué hay de ti?</b>
+
+1329
+01:07:29,666 --> 01:07:30,250
+<b>¿Y yo?</b>
+
+1330
+01:07:31,791 --> 01:07:34,833
+<b>Bueno, ¿tienes a la Sra. Spider-Man?</b>
+
+1331
+01:07:37,375 --> 01:07:38,750
+<b>¿Tengo a la Sra. Spider-Man?</b>
+
+1332
+01:07:39,166 --> 01:07:39,333
+<b>Eh,</b>
+
+1333
+01:07:43,375 --> 01:07:44,666
+<b>No, no.</b>
+
+1334
+01:07:46,333 --> 01:07:46,791
+<b>¿Por qué no?</b>
+
+1335
+01:07:47,166 --> 01:07:47,833
+<b>¿Por qué no?</b>
+
+1336
+01:07:48,083 --> 01:07:52,375
+<b>Porque soy demasiado reservado, obviamente.</b>
+
+1337
+01:07:53,541 --> 01:07:54,458
+<b>Bienvenido al club.</b>
+
+1338
+01:07:57,375 --> 01:08:02,791
+<b>Había alguien.</b>
+
+1339
+01:08:04,291 --> 01:08:04,625
+<b>¿En serio?</b>
+
+1340
+01:08:05,000 --> 01:08:05,666
+<b>Sí, sí, sí.</b>
+
+1341
+01:08:07,083 --> 01:08:09,416
+<b>¿Qué pasó?</b>
+
+1342
+01:08:10,791 --> 01:08:12,583
+<b>Yo, </b>
+
+1343
+01:08:12,666 --> 01:08:14,666
+<b>Tuve que dejarla ir.</b>
+
+1344
+01:08:16,458 --> 01:08:17,541
+<b>Para mantenerla a salvo.</b>
+
+1345
+01:08:22,083 --> 01:08:22,666
+<b>Lo siento, eso debe haber sido</b>
+
+1346
+01:08:22,750 --> 01:08:23,666
+<b>Ha sido muy difícil para ti.</b>
+
+1347
+01:08:25,541 --> 01:08:26,208
+<b>Sí, lo fue, sí.</b>
+
+1348
+01:08:26,833 --> 01:08:27,166
+<b>Lo es.</b>
+
+1349
+01:08:28,791 --> 01:08:29,416
+<b>Es realmente difícil.</b>
+
+1350
+01:08:34,125 --> 01:08:34,541
+<b>¿Estás bien?</b>
+
+1351
+01:08:35,250 --> 01:08:36,250
+<b>Sí, sí, sí, estoy bien.</b>
+
+1352
+01:08:36,333 --> 01:08:36,500
+<b>Yo, adelante.</b>
+
+1353
+01:08:36,583 --> 01:08:37,708
+<b>¿Sabes qué? Va a pasar--</b>
+
+1354
+01:08:37,791 --> 01:08:38,708
+<b>Espera, espera, espera</b>
+
+1355
+01:08:38,791 --> 01:08:39,250
+<b>Espera, espera, espera.</b>
+
+1356
+01:08:41,416 --> 01:08:42,125
+<b>¿Qué está pasando?</b>
+
+1357
+01:08:42,250 --> 01:08:44,208
+<b>Um, sigue sobrecalentándome.</b>
+
+1358
+01:08:45,125 --> 01:08:46,583
+<b>Me ha estado desconcertando durante días.</b>
+
+1359
+01:08:47,750 --> 01:08:48,541
+<b>Antes de pasarme al sector aeroespacial,</b>
+
+1360
+01:08:48,750 --> 01:08:49,416
+<b>Iba a especializarme</b>
+
+1361
+01:08:49,500 --> 01:08:50,666
+<b>Ingeniería bioquímica, entonces.</b>
+
+1362
+01:08:51,750 --> 01:08:52,583
+<b>¿Te importa si yo--</b>
+
+1363
+01:08:52,666 --> 01:08:54,208
+<b>Sí, seguro, aquí.</b>
+
+1364
+01:08:54,875 --> 01:08:55,291
+<b>Ahí tienes.</b>
+
+1365
+01:08:59,375 --> 01:08:59,583
+<b>Guau.</b>
+
+1366
+01:09:03,000 --> 01:09:04,333
+<b>Y el dispositivo en sí,</b>
+
+1367
+01:09:05,000 --> 01:09:05,416
+<b>Quiero decir, ¿lo hace?</b>
+
+1368
+01:09:05,500 --> 01:09:06,791
+<b>generar cualquier tipo de radiación</b>
+
+1369
+01:09:07,166 --> 01:09:08,833
+<b>¿o un campo magnético?</b>
+
+1370
+01:09:08,916 --> 01:09:09,750
+<b>Porque eso definitivamente interferiría.</b>
+
+1371
+01:09:10,041 --> 01:09:12,041
+<b>Sí, tiene un campo micromagnético,</b>
+
+1372
+01:09:12,125 --> 01:09:13,416
+<b>pero eso lo tuve en cuenta en el diseño.</b>
+
+1373
+01:09:14,166 --> 01:09:15,416
+<b>Vale, bueno, ¿qué pasa con tu traje?</b>
+
+1374
+01:09:16,000 --> 01:09:16,416
+<b>En realidad</b>
+
+1375
+01:09:16,500 --> 01:09:17,708
+<b>se disipa en la tela,</b>
+
+1376
+01:09:17,791 --> 01:09:18,916
+<b>lo cual es genial.</b>
+
+1377
+01:09:20,250 --> 01:09:20,416
+<b>Está bien.</b>
+
+1378
+01:09:24,166 --> 01:09:24,708
+<b>¿Qué pasa con esos?</b>
+
+1379
+01:09:26,166 --> 01:09:26,791
+<b>¿Qué pasa con qué?</b>
+
+1380
+01:09:29,916 --> 01:09:32,500
+<b>Tus gafas, o como las llames.</b>
+
+1381
+01:09:32,916 --> 01:09:33,708
+<b>Crearían un</b>
+
+1382
+01:09:33,791 --> 01:09:35,875
+<b>campo, sería pequeño, pero--</b>
+
+1383
+01:09:37,541 --> 01:09:38,375
+<b>Pero está en tu cabeza,</b>
+
+1384
+01:09:38,458 --> 01:09:39,791
+<b>que está muy cerca del inhibidor.</b>
+
+1385
+01:09:40,125 --> 01:09:41,916
+<b>Por eso probablemente se está sobrecalentando.</b>
+
+1386
+01:09:42,000 --> 01:09:43,416
+<b>MJ, eso es genial.</b>
+
+1387
+01:09:45,791 --> 01:09:46,875
+<b>Está bien, esto tiene que funcionar.</b>
+
+1388
+01:09:50,833 --> 01:09:52,166
+<b>Inhibidor activado.</b>
+
+1389
+01:09:53,958 --> 01:09:56,041
+<b>Suprime hormonas arácnidas seleccionadas.</b>
+
+1390
+01:09:57,625 --> 01:09:58,833
+<b>Está bien, eso se siente mejor.</b>
+
+1391
+01:09:59,500 --> 01:10:00,625
+<b>Eso se siente totalmente mejor.</b>
+
+1392
+01:10:01,291 --> 01:10:02,791
+<b>Siento la cabeza muy clara.</b>
+
+1393
+01:10:03,833 --> 01:10:07,208
+<b>Y no estoy fotografiando webs orgánicas.</b>
+
+1394
+01:10:07,458 --> 01:10:09,250
+<b>Dios mío, MJ, eso funcionó totalmente.</b>
+
+1395
+01:10:10,625 --> 01:10:11,083
+<b>Sabes, esto es</b>
+
+1396
+01:10:11,166 --> 01:10:11,916
+<b>algunas cosas realmente intensas</b>
+
+1397
+01:10:12,000 --> 01:10:13,083
+<b>estás trabajando aquí.</b>
+
+1398
+01:10:15,833 --> 01:10:17,041
+<b>Bueno, sí, es realmente importante.</b>
+
+1399
+01:10:19,833 --> 01:10:21,041
+<b>Sí, pero esto es como,</b>
+
+1400
+01:10:21,625 --> 01:10:23,125
+<b>Quiero decir, esto es como alterar tu ADN.</b>
+
+1401
+01:10:24,541 --> 01:10:25,125
+<b>Quiero decir, este es el</b>
+
+1402
+01:10:25,208 --> 01:10:26,166
+<b>el tipo de cosas que te pones,</b>
+
+1403
+01:10:26,250 --> 01:10:27,750
+<b>como, no sé, como un monstruo.</b>
+
+1404
+01:10:30,333 --> 01:10:30,791
+<b>Bueno, si ves</b>
+
+1405
+01:10:30,875 --> 01:10:31,708
+<b>qué me ha estado pasando</b>
+
+1406
+01:10:31,791 --> 01:10:32,666
+<b>en los últimos días</b>
+
+1407
+01:10:32,875 --> 01:10:34,333
+<b>Entonces quizás lo entiendas.</b>
+
+1408
+01:10:35,291 --> 01:10:35,916
+<b>Sí, bueno, he estado con</b>
+
+1409
+01:10:36,000 --> 01:10:36,750
+<b>tú durante las últimas horas,</b>
+
+1410
+01:10:36,833 --> 01:10:37,625
+<b>y eso no es lo que he visto.</b>
+
+1411
+01:10:38,583 --> 01:10:39,333
+<b>¿Y tú qué has visto?</b>
+
+1412
+01:10:40,916 --> 01:10:41,833
+<b>¿Desde mi lado del telón?</b>
+
+1413
+01:10:44,250 --> 01:10:44,875
+<b>Un tipo realmente bueno.</b>
+
+1414
+01:10:46,250 --> 01:10:47,208
+<b>Puede que esté cambiando.</b>
+
+1415
+01:10:50,666 --> 01:10:53,833
+<b>No es mi intención excederme.</b>
+
+1416
+01:10:54,083 --> 01:10:56,416
+<b>Te dejaré volver a ello.</b>
+
+1417
+01:11:17,833 --> 01:11:18,916
+<b>¿Tampoco puedes dormir?</b>
+
+1418
+01:11:19,750 --> 01:11:20,416
+<b>¿Quieres café?</b>
+
+1419
+01:11:21,875 --> 01:11:22,125
+<b>Claro.</b>
+
+1420
+01:11:24,208 --> 01:11:25,083
+<b>Te arreglas la mierda.</b>
+
+1421
+01:11:26,375 --> 01:11:28,125
+<b>Sí, lo he estado usando toda la noche.</b>
+
+1422
+01:11:28,791 --> 01:11:29,625
+<b>Hasta ahora, todo bien.</b>
+
+1423
+01:11:31,166 --> 01:11:32,458
+<b>Este otro lo hice universal.</b>
+
+1424
+01:11:33,166 --> 01:11:34,750
+<b>Entonces, si pudiera ponérselo a Jean,</b>
+
+1425
+01:11:35,250 --> 01:11:36,166
+<b>debería completamente</b>
+
+1426
+01:11:36,250 --> 01:11:37,333
+<b>apaga sus poderes.</b>
+
+1427
+01:11:37,791 --> 01:11:39,625
+<b>¿Sabes qué más funcionaría?</b>
+
+1428
+01:11:40,458 --> 01:11:41,416
+<b>Simplemente dispárale.</b>
+
+1429
+01:11:42,041 --> 01:11:42,291
+<b>Bien.</b>
+
+1430
+01:11:46,166 --> 01:11:46,625
+<b>Jesucristo.</b>
+
+1431
+01:11:48,375 --> 01:11:49,833
+<b>Esa debe ser la mierda más tonta</b>
+
+1432
+01:11:49,916 --> 01:11:51,000
+<b>Lo que he visto en mi vida.</b>
+
+1433
+01:11:51,083 --> 01:11:52,708
+<b>Pero ni siquiera puedes quitarte la máscara.</b>
+
+1434
+01:11:53,083 --> 01:11:53,916
+<b>Bebe una taza de café.</b>
+
+1435
+01:11:55,166 --> 01:11:56,833
+<b>No te lo tomes como algo personal, Frank.</b>
+
+1436
+01:11:56,916 --> 01:11:58,250
+<b>Permanece activado para todos.</b>
+
+1437
+01:11:59,625 --> 01:12:00,166
+<b>¿Incluso ella?</b>
+
+1438
+01:12:03,125 --> 01:12:04,000
+<b>¿Quién es ella, niño?</b>
+
+1439
+01:12:04,666 --> 01:12:05,250
+<b>No lo sé.</b>
+
+1440
+01:12:05,625 --> 01:12:06,958
+<b>Eso es una tontería.</b>
+
+1441
+01:12:07,041 --> 01:12:07,541
+<b>¿Quién es ella?</b>
+
+1442
+01:12:07,666 --> 01:12:08,916
+<b>Te lo digo, no sé quién es ella.</b>
+
+1443
+01:12:09,333 --> 01:12:10,166
+<b>Te preocupas por ella.</b>
+
+1444
+01:12:10,250 --> 01:12:10,375
+<b>Estás fingiendo no mentir.</b>
+
+1445
+01:12:10,458 --> 01:12:11,416
+<b>No me importa ella.</b>
+
+1446
+01:12:11,500 --> 01:12:12,083
+<b>Mira, no lo sé</b>
+
+1447
+01:12:12,166 --> 01:12:13,416
+<b>quién es ella, Frank, ¿de acuerdo?</b>
+
+1448
+01:12:13,500 --> 01:12:14,458
+<b>No tengo a nadie.</b>
+
+1449
+01:12:14,541 --> 01:12:14,958
+<b>Soy como tú.</b>
+
+1450
+01:12:15,041 --> 01:12:15,916
+<b>Me mantengo en secreto.</b>
+
+1451
+01:12:16,333 --> 01:12:16,875
+<b>Eres como yo.</b>
+
+1452
+01:12:18,583 --> 01:12:20,000
+<b>¿Qué sabes de mí, chico?</b>
+
+1453
+01:12:21,000 --> 01:12:22,458
+<b>¿Crees que esto es una elección?</b>
+
+1454
+01:12:22,541 --> 01:12:23,208
+<b>¿Vivir así?</b>
+
+1455
+01:12:23,291 --> 01:12:24,000
+<b>¿Es un estilo de vida?</b>
+
+1456
+01:12:24,208 --> 01:12:24,958
+<b>¿Es eso lo que piensas?</b>
+
+1457
+01:12:25,833 --> 01:12:27,041
+<b>Niño, esta es una frase.</b>
+
+1458
+01:12:29,166 --> 01:12:31,666
+<b>Si tuviera un segundo,</b>
+
+1459
+01:12:32,958 --> 01:12:34,333
+<b>Las personas que amo todavía respiran.</b>
+
+1460
+01:12:34,416 --> 01:12:35,875
+<b>¿Crees que me escondería detrás de una máscara?</b>
+
+1461
+01:12:36,791 --> 01:12:37,500
+<b>Crees que fingiría</b>
+
+1462
+01:12:37,583 --> 01:12:38,583
+<b>¿ser algo que no soy?</b>
+
+1463
+01:12:39,291 --> 01:12:40,541
+<b>¿Actuando como un maldito cobarde?</b>
+
+1464
+01:12:46,333 --> 01:12:47,291
+<b>Tengo una coincidencia facial.</b>
+
+1465
+01:12:51,625 --> 01:12:52,291
+<b>Ella está en el daño</b>
+
+1466
+01:12:52,375 --> 01:12:53,541
+<b>Cuartel general de control en Manhattan.</b>
+
+1467
+01:12:53,750 --> 01:12:54,375
+<b>Me tengo que ir.</b>
+
+1468
+01:12:54,458 --> 01:12:54,791
+<b>Estoy bien.</b>
+
+1469
+01:12:59,375 --> 01:13:00,250
+<b>Ella estará bien.</b>
+
+1470
+01:13:01,291 --> 01:13:02,291
+<b>Me encargaré de ello.</b>
+
+1471
+01:13:05,541 --> 01:13:06,041
+<b>Gracias, Frank.</b>
+
+1472
+01:13:13,000 --> 01:13:13,208
+<b>Hola.</b>
+
+1473
+01:13:14,583 --> 01:13:14,750
+<b>Hola.</b>
+
+1474
+01:13:17,166 --> 01:13:18,375
+<b>¿Vas a dejarlo ir solo?</b>
+
+1475
+01:13:20,000 --> 01:13:21,666
+<b>Sabes, creo que podría necesitarte.</b>
+
+1476
+01:13:22,000 --> 01:13:22,333
+<b>Hola.</b>
+
+1477
+01:13:24,333 --> 01:13:24,875
+<b>Más o menos como lo necesitabas</b>
+
+1478
+01:13:24,958 --> 01:13:25,583
+<b>él en Staten Island.</b>
+
+1479
+01:14:07,166 --> 01:14:08,666
+<b>No puedes esconderte de mí para siempre, Bill.</b>
+
+1480
+01:14:09,750 --> 01:14:10,708
+<b>Tienes una puerta fuerte,</b>
+
+1481
+01:14:11,333 --> 01:14:12,000
+<b>pero es la pared que tú</b>
+
+1482
+01:14:12,083 --> 01:14:12,750
+<b>Tengo que preocuparme.</b>
+
+1483
+01:14:13,875 --> 01:14:15,250
+<b>¿Quién eres y qué quieres?</b>
+
+1484
+01:14:20,791 --> 01:14:21,541
+<b>Soy Jean Grey.</b>
+
+1485
+01:14:23,083 --> 01:14:23,958
+<b>Y sabes lo que quiero.</b>
+
+1486
+01:15:26,375 --> 01:15:26,541
+<b>¿Jean?</b>
+
+1487
+01:15:28,166 --> 01:15:28,875
+<b>Me buscaste.</b>
+
+1488
+01:15:29,625 --> 01:15:30,083
+<b>Me estoy sonrojando.</b>
+
+1489
+01:15:32,166 --> 01:15:33,625
+<b>Te dije lo que le pasaría a tu chica</b>
+
+1490
+01:15:33,708 --> 01:15:34,583
+<b>si te interpones en mi camino.</b>
+
+1491
+01:15:35,500 --> 01:15:36,875
+<b>No volverás a acercarte a ella.</b>
+
+1492
+01:15:37,750 --> 01:15:38,458
+<b>Y definitivamente no</b>
+
+1493
+01:15:38,541 --> 01:15:39,500
+<b>entrar en esa bóveda.</b>
+
+1494
+01:15:40,583 --> 01:15:41,250
+<b>Tal vez no.</b>
+
+1495
+01:15:49,083 --> 01:15:50,083
+<b>Pero este tipo podría hacerlo.</b>
+
+1496
+01:15:53,333 --> 01:15:54,458
+<b>Jean, no lo sabes</b>
+
+1497
+01:15:54,541 --> 01:15:55,250
+<b>Con qué estás lidiando.</b>
+
+1498
+01:15:55,916 --> 01:15:56,791
+<b>Ya sabes, tú y</b>
+
+1499
+01:15:56,875 --> 01:15:58,250
+<b>El banner tiene mucho en común.</b>
+
+1500
+01:15:58,708 --> 01:16:00,666
+<b>Ambos peleando la batalla perdida</b>
+
+1501
+01:16:00,750 --> 01:16:01,833
+<b>contra el monstruo</b>
+
+1502
+01:16:01,916 --> 01:16:03,375
+<b>que vive dentro de ti.</b>
+
+1503
+01:16:03,458 --> 01:16:05,041
+<b>Jean, este es Hulk al que no puedes destruir.</b>
+
+1504
+01:16:06,791 --> 01:16:14,041
+<b>¿Qué diablos?</b>
+
+1505
+01:16:16,083 --> 01:16:17,125
+<b>Ya veo.</b>
+
+1506
+01:16:19,625 --> 01:16:20,583
+<b>Tratando de amordazarme</b>
+
+1507
+01:16:20,666 --> 01:16:21,875
+<b>¿Te gusta ponerte bozal?</b>
+
+1508
+01:16:22,500 --> 01:16:23,750
+<b>No puedo dejarte entrar allí.</b>
+
+1509
+01:16:24,458 --> 01:16:26,375
+<b>Sea lo que sea V-Max, no lo obtendrás.</b>
+
+1510
+01:16:26,916 --> 01:16:28,083
+<b>Diablos, no lo soy.</b>
+
+1511
+01:16:41,875 --> 01:16:43,458
+<b>Jean, no hagas esto.</b>
+
+1512
+01:16:44,250 --> 01:16:44,750
+<b>Guarda el aliento.</b>
+
+1513
+01:17:09,833 --> 01:17:11,500
+<b>Frank, ¿qué haces aquí?</b>
+
+1514
+01:17:11,750 --> 01:17:12,458
+<b>Creo que lo estoy haciendo</b>
+
+1515
+01:17:12,541 --> 01:17:13,208
+<b>Te estoy salvando el culo.</b>
+
+1516
+01:17:13,541 --> 01:17:14,958
+<b>Esto está muy por encima de su nivel salarial.</b>
+
+1517
+01:17:15,250 --> 01:17:16,166
+<b>Estás luchando contra Hulk.</b>
+
+1518
+01:17:16,250 --> 01:17:16,708
+<b>Mierda.</b>
+
+1519
+01:17:39,958 --> 01:17:40,208
+<b>¿En serio?</b>
+
+1520
+01:17:44,166 --> 01:17:53,875
+<b>¡Fuera!</b>
+
+1521
+01:18:01,041 --> 01:18:02,000
+<b>¡Deja de dispararle!</b>
+
+1522
+01:18:02,083 --> 01:18:03,333
+<b>¿Estás loco?</b>
+
+1523
+01:18:03,625 --> 01:18:06,041
+<b>¡El banner no es el problema! Ella lo es.</b>
+
+1524
+01:18:14,791 --> 01:18:20,583
+<b>Pensé que te lo había dicho</b>
+
+1525
+01:18:20,666 --> 01:18:21,500
+<b>Quédate en casa y mira a MJ.</b>
+
+1526
+01:18:21,750 --> 01:18:22,416
+<b>Sí, lo hiciste.</b>
+
+1527
+01:18:22,791 --> 01:18:23,625
+<b>Y luego me dice</b>
+
+1528
+01:18:23,708 --> 01:18:24,583
+<b>Tengo que ir a verte.</b>
+
+1529
+01:18:26,333 --> 01:18:27,583
+<b>Espera, ¿realmente te dijo eso?</b>
+
+1530
+01:18:28,958 --> 01:18:30,125
+<b>¿Te estás sonrojando, narciso?</b>
+
+1531
+01:18:31,333 --> 01:18:31,625
+<b>¿Sonrojado?</b>
+
+1532
+01:18:34,125 --> 01:18:35,416
+<b>Maldita sea, lo sabía</b>
+
+1533
+01:18:35,500 --> 01:18:36,375
+<b>Debería haber traído un arma más grande.</b>
+
+1534
+01:18:36,833 --> 01:18:38,041
+<b>Es una buena idea, trae un arma más grande.</b>
+
+1535
+01:18:38,125 --> 01:18:39,125
+<b>¿Qué vas a</b>
+<b>¿Hacerle cosquillas hasta matarlo?</b>
+
+1536
+01:18:39,333 --> 01:18:40,458
+<b>No, mira, cambia de plan.</b>
+
+1537
+01:18:40,833 --> 01:18:41,625
+<b>Primero ponemos esto en el</b>
+
+1538
+01:18:41,708 --> 01:18:42,916
+<b>Hulk, luego iremos tras Jean.</b>
+
+1539
+01:18:43,375 --> 01:18:44,125
+<b>Tengo uno mejor.</b>
+
+1540
+01:18:44,750 --> 01:18:45,208
+<b>Ese es el más alto</b>
+
+1541
+01:18:45,291 --> 01:18:46,375
+<b>amenaza que produce bajas.</b>
+
+1542
+01:18:46,666 --> 01:18:48,000
+<b>Tú lo contienes, yo voy a buscar</b>
+
+1543
+01:18:48,083 --> 01:18:49,125
+<b>la fuente, la borro.</b>
+
+1544
+01:18:49,333 --> 01:18:49,750
+<b>¿Lo tienes?</b>
+
+1545
+01:18:50,333 --> 01:18:51,083
+<b>¿Estás simplemente tratando de conseguir</b>
+
+1546
+01:18:51,166 --> 01:18:51,916
+<b>¿fuera de luchar contra Hulk?</b>
+
+1547
+01:18:53,916 --> 01:18:54,333
+<b>Supongo que sí.</b>
+
+1548
+01:18:54,583 --> 01:18:56,125
+<b>Está bien, lo que sea amigo, tengo esto.</b>
+
+1549
+01:18:57,000 --> 01:18:57,708
+<b>¡No, Frank, Frank, Frank, Frank!</b>
+
+1550
+01:18:57,791 --> 01:18:57,958
+<b>¿Qué?</b>
+
+1551
+01:18:58,666 --> 01:18:59,666
+<b>¡No la mates!</b>
+
+1552
+01:19:00,041 --> 01:19:01,958
+<b>No empieces con eso</b>
+<b>Mierda de servicio suave.</b>
+
+1553
+01:19:02,291 --> 01:19:03,291
+<b>Sabes algo, voy a hacer esto</b>
+
+1554
+01:19:03,375 --> 01:19:06,541
+<b>Voy a hacerlo a mi manera, solo ve, solo ve.</b>
+
+1555
+01:19:06,791 --> 01:19:08,083
+<b>¡No te acerques a menos de 33 pies!</b>
+
+1556
+01:19:08,666 --> 01:19:08,833
+<b>Sí.</b>
+
+1557
+01:19:09,250 --> 01:19:09,875
+<b>Muy frustrante.</b>
+
+1558
+01:19:24,625 --> 01:19:24,750
+<b>Hola.</b>
+
+1559
+01:19:30,125 --> 01:19:30,750
+<b>Vaya.</b>
+
+1560
+01:19:31,458 --> 01:19:33,041
+<b>Este tipo tiene problemas.</b>
+
+1561
+01:19:34,750 --> 01:19:38,541
+<b>No, no, otra vez no.</b>
+
+1562
+01:19:39,500 --> 01:19:40,250
+<b>No.</b>
+
+1563
+01:19:41,208 --> 01:19:43,333
+<b>Dra. Banner, ¿eres tú?</b>
+
+1564
+01:19:44,250 --> 01:19:45,875
+<b>Spider-Man, ¿qué pasó?</b>
+
+1565
+01:19:46,750 --> 01:19:47,208
+<b>¿Dónde estoy?</b>
+
+1566
+01:19:47,750 --> 01:19:48,333
+<b>Oye, oye, oye.</b>
+
+1567
+01:19:48,416 --> 01:19:49,250
+<b>¿Hice todo esto?</b>
+
+1568
+01:19:49,625 --> 01:19:50,791
+<b>¿Hice daño a alguien?</b>
+
+1569
+01:19:51,208 --> 01:19:52,625
+<b>No es tu culpa,</b>
+<b>ella estaba en tu mente,</b>
+
+1570
+01:19:52,708 --> 01:19:53,375
+<b>No tenías el control.</b>
+
+1571
+01:19:53,625 --> 01:19:54,750
+<b>Perdí mi inhibición.</b>
+
+1572
+01:19:54,833 --> 01:19:55,500
+<b>Mira, aquí, aquí.</b>
+
+1573
+01:19:55,583 --> 01:19:56,041
+<b>Es lo único</b>
+
+1574
+01:19:56,125 --> 01:19:57,500
+<b>manteniendo al monstruo dentro.</b>
+
+1575
+01:19:57,583 --> 01:19:58,541
+<b>Está bien, tengo otro.</b>
+
+1576
+01:19:58,625 --> 01:19:59,666
+<b>Solo necesito que te pongas esto.</b>
+
+1577
+01:19:59,750 --> 01:20:00,166
+<b>¿Qué es?</b>
+
+1578
+01:20:00,750 --> 01:20:02,750
+<b>Es universal, debería funcionar contigo.</b>
+
+1579
+01:20:12,500 --> 01:20:13,166
+<b>Por favor señor, hay</b>
+
+1580
+01:20:13,250 --> 01:20:14,041
+<b>personas en el edificio,</b>
+
+1581
+01:20:14,125 --> 01:20:14,750
+<b>Solo póntelo.</b>
+
+1582
+01:20:18,750 --> 01:20:19,041
+<b>¿Estás bien?</b>
+
+1583
+01:20:19,625 --> 01:20:20,291
+<b>Es mi cabeza.</b>
+
+1584
+01:20:21,250 --> 01:20:22,500
+<b>Creo que rompió algo.</b>
+
+1585
+01:20:23,208 --> 01:20:24,041
+<b>¿Todavía está ahí?</b>
+
+1586
+01:20:24,750 --> 01:20:26,791
+<b>No, es el otro chico.</b>
+
+1587
+01:20:27,625 --> 01:20:27,791
+<b>¿Bruce?</b>
+
+1588
+01:20:29,041 --> 01:20:30,250
+<b>Mira, podría sacarte de aquí, ¿vale?</b>
+
+1589
+01:20:30,500 --> 01:20:32,000
+<b>Solo necesito que te pongas ese inhibidor.</b>
+
+1590
+01:20:32,083 --> 01:20:32,791
+<b>¡Aléjate de mí!</b>
+
+1591
+01:20:35,291 --> 01:20:35,583
+<b>No puedo controlarlo.</b>
+
+1592
+01:20:36,833 --> 01:20:38,166
+<b>No puedo controlarlo.</b>
+
+1593
+01:20:39,375 --> 01:20:40,125
+<b>Sí, puedes, Bruce.</b>
+
+1594
+01:20:40,291 --> 01:20:41,125
+<b>Sí, puedes.</b>
+
+1595
+01:20:41,208 --> 01:20:42,000
+<b>Sal del edificio.</b>
+
+1596
+01:20:42,833 --> 01:20:43,833
+<b>Sal del edificio.</b>
+
+1597
+01:20:44,791 --> 01:20:45,500
+<b>Saca a todos del suelo.</b>
+
+1598
+01:20:52,583 --> 01:20:54,000
+<b>Banner, por favor, mírame.</b>
+
+1599
+01:20:56,583 --> 01:20:58,875
+<b>Sin pancarta, sin chica.</b>
+
+1600
+01:21:11,708 --> 01:21:13,333
+<b>No sabía que se podía llegar a ser tan grande.</b>
+
+1601
+01:21:18,083 --> 01:21:18,541
+<b>Vaya.</b>
+
+1602
+01:21:20,083 --> 01:21:21,166
+<b>Buena suerte con eso, Peter.</b>
+
+1603
+01:21:30,958 --> 01:21:32,291
+<b>Ahí estás.</b>
+
+1604
+01:21:33,333 --> 01:21:44,375
+<b>Quédate quieto, quédate quieto.</b>
+
+1605
+01:21:48,208 --> 01:21:48,458
+<b>Está bien.</b>
+
+1606
+01:22:03,041 --> 01:22:03,833
+<b>Sin balas letales.</b>
+
+1607
+01:22:16,791 --> 01:22:17,958
+<b>Seguimiento del tiempo hasta la detonación.</b>
+
+1608
+01:22:47,916 --> 01:22:49,541
+<b>90 segundos para la detonación.</b>
+
+1609
+01:22:49,625 --> 01:22:50,458
+<b>Lo sé, lo sé.</b>
+
+1610
+01:22:53,250 --> 01:22:59,416
+<b>¿Por qué tienes la piel tan gruesa?</b>
+
+1611
+01:22:59,541 --> 01:23:00,958
+<b>El inhibidor no se puede adherir.</b>
+
+1612
+01:23:01,041 --> 01:23:01,833
+<b>No, vamos.</b>
+
+1613
+01:23:42,166 --> 01:23:42,791
+<b>Dra. Pancarta.</b>
+
+1614
+01:23:44,416 --> 01:23:44,625
+<b>Por favor.</b>
+
+1615
+01:23:47,625 --> 01:23:50,125
+<b>Bruce, soy Peter.</b>
+
+1616
+01:23:52,333 --> 01:23:53,291
+<b>Soy tu amigo.</b>
+
+1617
+01:24:23,583 --> 01:24:23,708
+<b>¡Bruce!</b>
+
+1618
+01:24:43,041 --> 01:24:44,500
+<b>Tiren sus armas o obtendrán el</b>
+
+1619
+01:24:44,583 --> 01:24:45,250
+<b>el siguiente en la cabeza.</b>
+
+1620
+01:24:56,666 --> 01:24:57,208
+<b>¿Dónde está ella?</b>
+
+1621
+01:25:11,166 --> 01:25:11,583
+<b>¿Por qué lo hizo?</b>
+
+1622
+01:25:12,125 --> 01:25:12,958
+<b>Se acabó, Jean.</b>
+
+1623
+01:25:28,166 --> 01:25:28,416
+<b>Sara.</b>
+
+1624
+01:25:32,166 --> 01:25:41,291
+<b>Vender mi arma.</b>
+
+1625
+01:25:50,916 --> 01:25:51,708
+<b>¿Hay alguien herido?</b>
+
+1626
+01:25:52,833 --> 01:25:53,583
+<b>¿Soy solo yo?</b>
+
+1627
+01:25:54,833 --> 01:25:55,500
+<b>¿Hay alguien herido?</b>
+
+1628
+01:25:57,833 --> 01:25:58,416
+<b>El Hombre Araña.</b>
+
+1629
+01:26:01,208 --> 01:26:02,291
+<b>Me salvaste la vida.</b>
+
+1630
+01:26:03,500 --> 01:26:05,041
+<b>Y salvaste Dios sabe cuántas vidas</b>
+
+1631
+01:26:05,125 --> 01:26:06,416
+<b>asegurándose de que no encontró</b>
+
+1632
+01:26:06,500 --> 01:26:07,625
+<b>lo que estaba buscando allí.</b>
+
+1633
+01:26:10,625 --> 01:26:11,416
+<b>Antes de desmayarse,</b>
+
+1634
+01:26:11,500 --> 01:26:12,375
+<b>Intentó decir algo.</b>
+
+1635
+01:26:13,541 --> 01:26:14,500
+<b>Un nombre, Sara.</b>
+
+1636
+01:26:15,125 --> 01:26:16,208
+<b>¿Eso significa algo para ti?</b>
+
+1637
+01:26:17,708 --> 01:26:19,208
+<b>Antes de que le pusieras el inhibidor,</b>
+
+1638
+01:26:20,541 --> 01:26:21,291
+<b>ella logró entrar</b>
+
+1639
+01:26:21,375 --> 01:26:22,250
+<b>mi mente por un momento.</b>
+
+1640
+01:26:24,125 --> 01:26:25,125
+<b>Sara era el nombre de</b>
+
+1641
+01:26:25,208 --> 01:26:26,583
+<b>alguien con quien trabajé estrechamente</b>
+
+1642
+01:26:26,666 --> 01:26:27,583
+<b>eso pasó recientemente.</b>
+
+1643
+01:26:28,291 --> 01:26:29,250
+<b>Lamento oír eso.</b>
+
+1644
+01:26:30,916 --> 01:26:31,958
+<b>De alguna manera el recuerdo de</b>
+
+1645
+01:26:32,041 --> 01:26:34,625
+<b>Sarah debe haberla afectado.</b>
+
+1646
+01:26:37,875 --> 01:26:38,541
+<b>Bueno, me encantaría hablar</b>
+
+1647
+01:26:38,625 --> 01:26:39,625
+<b>a ella cuando despierte,</b>
+
+1648
+01:26:39,958 --> 01:26:42,000
+<b>pero por supuesto, ella será</b>
+
+1649
+01:26:42,083 --> 01:26:43,083
+<b>trasladado a nuestras instalaciones</b>
+
+1650
+01:26:43,333 --> 01:26:44,166
+<b>en la isla Roosevelt.</b>
+
+1651
+01:26:44,833 --> 01:26:45,916
+<b>Ahora tengo las mismas ganas de</b>
+
+1652
+01:26:46,000 --> 01:26:47,291
+<b>Hazla hablar como tú,</b>
+
+1653
+01:26:47,541 --> 01:26:48,333
+<b>pero no nos esforcemos</b>
+
+1654
+01:26:48,416 --> 01:26:49,291
+<b>ella demasiado en un día.</b>
+
+1655
+01:26:50,166 --> 01:26:50,666
+<b>Sí, por supuesto.</b>
+
+1656
+01:26:52,083 --> 01:26:52,833
+<b>Gracias, Spider-Man.</b>
+
+1657
+01:26:53,375 --> 01:26:53,833
+<b>Un placer.</b>
+
+1658
+01:27:04,750 --> 01:27:07,833
+<b>Vale, funcionó.</b>
+
+1659
+01:27:08,291 --> 01:27:09,041
+<b>Está bajo custodia.</b>
+
+1660
+01:27:09,791 --> 01:27:10,500
+<b>Ahora estás a salvo.</b>
+
+1661
+01:27:12,125 --> 01:27:14,583
+<b>¿Dejaste esto?</b>
+
+1662
+01:27:24,875 --> 01:27:30,625
+<b>No, no, um, mira, puedo explicarte, ¿vale?</b>
+
+1663
+01:27:30,708 --> 01:27:31,625
+<b>¿Puedes quitártelo, por favor?</b>
+
+1664
+01:27:33,583 --> 01:27:33,958
+<b>¿Qué?</b>
+
+1665
+01:27:35,333 --> 01:27:36,166
+<b>La máscara.</b>
+
+1666
+01:27:37,708 --> 01:27:39,500
+<b>Creo que lo merezco</b>
+
+1667
+01:27:39,583 --> 01:27:40,333
+<b>tener esta conversación</b>
+
+1668
+01:27:40,416 --> 01:27:42,916
+<b>con Peter Parker.</b>
+
+1669
+01:28:08,583 --> 01:28:09,458
+<b>Vino a la fiesta en nuestro</b>
+
+1670
+01:28:09,541 --> 01:28:10,583
+<b>apartamento la otra noche.</b>
+
+1671
+01:28:17,166 --> 01:28:18,000
+<b>En la tienda de donuts.</b>
+
+1672
+01:28:20,500 --> 01:28:21,666
+<b>El año que fui a la escuela.</b>
+
+1673
+01:28:24,875 --> 01:28:25,791
+<b>¿Por qué no me lo dijiste entonces?</b>
+
+1674
+01:28:26,875 --> 01:28:28,416
+<b>Estaba tratando de protegerte.</b>
+
+1675
+01:28:29,083 --> 01:28:29,750
+<b>Casi he estado</b>
+
+1676
+01:28:29,833 --> 01:28:30,750
+<b>asesinado como cinco veces</b>
+
+1677
+01:28:30,833 --> 01:28:32,083
+<b>las últimas 24 horas, así que</b>
+
+1678
+01:28:32,166 --> 01:28:33,208
+<b>Realmente no funciona tan bien.</b>
+
+1679
+01:28:34,333 --> 01:28:35,208
+<b>Lo sé, lo siento.</b>
+
+1680
+01:28:37,208 --> 01:28:38,583
+<b>¿Alguna vez me lo ibas a decir?</b>
+
+1681
+01:28:45,583 --> 01:28:45,750
+<b>¿Verdad?</b>
+
+1682
+01:28:48,250 --> 01:28:49,166
+<b>Entonces ibas a</b>
+
+1683
+01:28:49,250 --> 01:28:50,416
+<b>Toma esa decisión por mí.</b>
+
+1684
+01:28:51,166 --> 01:28:52,125
+<b>Lo sé, lo siento.</b>
+
+1685
+01:28:52,500 --> 01:28:53,416
+<b>Realmente no necesito que lo hagas</b>
+
+1686
+01:28:53,500 --> 01:28:54,458
+<b>sigue diciendo eso, lo sientes.</b>
+
+1687
+01:28:54,541 --> 01:28:55,083
+<b>No sé lo que</b>
+
+1688
+01:28:55,166 --> 01:28:55,583
+<b>quiero que te lo diga.</b>
+
+1689
+01:28:55,666 --> 01:28:56,541
+<b>Quiero que me digas por qué</b>
+
+1690
+01:28:56,625 --> 01:28:57,916
+<b>Me harías esto.</b>
+
+1691
+01:29:04,041 --> 01:29:04,958
+<b>Perdí a alguien.</b>
+
+1692
+01:29:09,375 --> 01:29:10,000
+<b>Y todavía lo estarían</b>
+
+1693
+01:29:10,083 --> 01:29:11,333
+<b>aquí si no fuera por mí.</b>
+
+1694
+01:29:14,416 --> 01:29:17,708
+<b>No te leí esa carta porque</b>
+
+1695
+01:29:19,333 --> 01:29:20,000
+<b>No quería nada</b>
+
+1696
+01:29:20,083 --> 01:29:21,333
+<b>Me gustaría que te pasara eso.</b>
+
+1697
+01:29:21,750 --> 01:29:22,708
+<b>Esa no es realmente tu decisión.</b>
+
+1698
+01:29:22,791 --> 01:29:23,958
+<b>Sé que no lo es, pero</b>
+
+1699
+01:29:26,833 --> 01:29:28,541
+<b>Lo significas todo para mí.</b>
+
+1700
+01:29:31,583 --> 01:29:32,500
+<b>Y he estado tratando de vivir</b>
+
+1701
+01:29:32,583 --> 01:29:33,916
+<b>mi vida sin ti, pero yo,</b>
+
+1702
+01:29:35,916 --> 01:29:36,541
+<b>No puedo.</b>
+
+1703
+01:29:43,291 --> 01:29:43,750
+<b>Te amo.</b>
+
+1704
+01:29:56,250 --> 01:29:57,791
+<b>Este hechizo, o</b>
+
+1705
+01:29:57,875 --> 01:29:59,333
+<b>sea lo que sea que hayas hecho,</b>
+
+1706
+01:30:02,750 --> 01:30:03,083
+<b>funcionó.</b>
+
+1707
+01:30:06,666 --> 01:30:08,000
+<b>Todos estos recuerdos que estás diciendo</b>
+
+1708
+01:30:08,083 --> 01:30:09,125
+<b>que tenemos juntos,</b>
+
+1709
+01:30:09,208 --> 01:30:10,416
+<b>No lo hago</b>
+
+1710
+01:30:12,000 --> 01:30:12,750
+<b>No los tengo.</b>
+
+1711
+01:30:16,916 --> 01:30:18,166
+<b>Y ya veo por qué, tú</b>
+
+1712
+01:30:18,250 --> 01:30:19,083
+<b>sé, ella te amaría,</b>
+
+1713
+01:30:19,166 --> 01:30:21,250
+<b>la chica a la que le escribiste esa carta,</b>
+
+1714
+01:30:21,333 --> 01:30:21,541
+<b>pero</b>
+
+1715
+01:30:26,291 --> 01:30:29,000
+<b>Entiendo que hiciste lo</b>
+
+1716
+01:30:29,083 --> 01:30:31,250
+<b>tenías que hacer para protegerla.</b>
+
+1717
+01:30:33,500 --> 01:30:36,041
+<b>Y por eso, estoy muy agradecido.</b>
+
+1718
+01:30:39,666 --> 01:30:40,250
+<b>Pero yo,</b>
+
+1719
+01:30:40,333 --> 01:30:45,291
+<b>No te amo.</b>
+
+1720
+01:30:50,333 --> 01:30:52,666
+<b>Dijiste que no, ni siquiera te conozco.</b>
+
+1721
+01:31:01,833 --> 01:31:04,125
+<b>Probablemente debería irme ahora.</b>
+
+1722
+01:31:08,250 --> 01:31:11,750
+<b>Lo siento mucho, Peter.</b>
+
+1723
+01:31:30,125 --> 01:31:31,041
+<b>No tengo teléfono.</b>
+
+1724
+01:31:32,333 --> 01:31:32,583
+<b>Ven.</b>
+
+1725
+01:31:34,583 --> 01:31:35,625
+<b>¿Te importaría llevarme a casa?</b>
+
+1726
+01:31:38,791 --> 01:31:39,250
+<b>Sí, por supuesto.</b>
+
+1727
+01:31:39,833 --> 01:31:40,333
+<b>Gracias.</b>
+
+1728
+01:32:24,708 --> 01:32:24,916
+<b>Gracias.</b>
+
+1729
+01:32:25,250 --> 01:32:25,750
+<b>Sí, claro.</b>
+
+1730
+01:32:27,458 --> 01:32:28,250
+<b>Voy a hacerlo.</b>
+
+1731
+01:32:28,541 --> 01:32:29,750
+<b>Sí, sí, sí, por supuesto.</b>
+
+1732
+01:32:33,083 --> 01:32:40,666
+<b>¿Quieres subir?</b>
+
+1733
+01:32:43,333 --> 01:32:44,833
+<b>¿Sólo para saludar a Ned, tal vez?</b>
+
+1734
+01:32:49,208 --> 01:32:49,750
+<b>Me encantaría.</b>
+
+1735
+01:32:52,041 --> 01:32:53,708
+<b>Hulk, también conocido como Dr. Bruce</b>
+
+1736
+01:32:53,791 --> 01:32:54,916
+<b>Banner, está detenido,</b>
+
+1737
+01:32:55,166 --> 01:32:55,666
+<b>actualmente</b>
+
+1738
+01:32:55,750 --> 01:32:57,541
+<b>transferido a un pabellón psiquiátrico.</b>
+
+1739
+01:32:57,750 --> 01:32:58,333
+<b>Qué triste.</b>
+
+1740
+01:32:58,625 --> 01:33:00,291
+<b>Después de años como académico pacífico,</b>
+
+1741
+01:33:00,791 --> 01:33:03,750
+<b>la pregunta que se hace el mundo hoy es:</b>
+
+1742
+01:33:04,250 --> 01:33:05,375
+<b>¿Qué se rompió finalmente?</b>
+
+1743
+01:33:12,511 --> 01:33:13,833
+<b>Oye, estoy cerca.</b>
+
+1744
+01:33:16,208 --> 01:33:17,000
+<b>¿MJ? Sí.</b>
+
+1745
+01:33:17,291 --> 01:33:18,125
+<b>Oye, estoy cerca.</b>
+
+1746
+01:33:19,208 --> 01:33:21,833
+<b>No vas a creer esto</b>
+
+1747
+01:33:22,250 --> 01:33:23,125
+<b>pero el rastreador de Spidey</b>
+
+1748
+01:33:23,208 --> 01:33:24,916
+<b>la aplicación dice que Spider-Man</b>
+
+1749
+01:33:25,000 --> 01:33:26,541
+<b>está en las inmediaciones.</b>
+
+1750
+01:33:27,250 --> 01:33:28,666
+<b>Sí, de ninguna manera, eso es una locura.</b>
+
+1751
+01:33:29,750 --> 01:33:30,583
+<b>Oye, estoy cerca.</b>
+
+1752
+01:33:31,833 --> 01:33:34,375
+<b>Ned, Hombre Araña, Hombre Araña, Ned.</b>
+
+1753
+01:33:34,916 --> 01:33:35,750
+<b>Encantado de conocerte, Ned.</b>
+
+1754
+01:33:36,333 --> 01:33:36,541
+<b>Hola.</b>
+
+1755
+01:33:37,916 --> 01:33:39,416
+<b>No soy un bicho raro ni nada parecido.</b>
+
+1756
+01:33:39,500 --> 01:33:39,958
+<b>Es un poco raro.</b>
+
+1757
+01:33:40,541 --> 01:33:42,500
+<b>¿Por qué, por qué estás aquí?</b>
+
+1758
+01:33:43,333 --> 01:33:43,958
+<b>Yo--</b>
+
+1759
+01:33:44,208 --> 01:33:46,125
+<b>Estaba en el metro.</b>
+
+1760
+01:33:46,458 --> 01:33:47,458
+<b>Plataforma, derecha y</b>
+
+1761
+01:33:47,541 --> 01:33:48,375
+<b>ella estaba hablando por teléfono.</b>
+
+1762
+01:33:48,458 --> 01:33:49,083
+<b>Sí, me distraje un poco</b>
+
+1763
+01:33:49,250 --> 01:33:50,333
+<b>y el tren venía.</b>
+
+1764
+01:33:50,625 --> 01:33:52,166
+<b>Y simplemente la lancé hacia arriba.</b>
+
+1765
+01:33:52,250 --> 01:33:53,000
+<b>Sí, lo salvé, hombre.</b>
+
+1766
+01:33:54,875 --> 01:33:56,083
+<b>Dios mío.</b>
+
+1767
+01:33:57,250 --> 01:33:58,541
+<b>¿Por qué nunca me ha pasado eso a mí?</b>
+
+1768
+01:33:59,333 --> 01:34:00,750
+<b>¿Y qué pasa si estás en medio del swing?</b>
+
+1769
+01:34:01,333 --> 01:34:02,625
+<b>¿y decides que necesitas orinar?</b>
+
+1770
+01:34:02,791 --> 01:34:04,166
+<b>¿Aterrizas simplemente en lo alto de un edificio?</b>
+
+1771
+01:34:04,500 --> 01:34:04,708
+<b>¿Qué?</b>
+
+1772
+01:34:05,125 --> 01:34:06,375
+<b>¿Te bajas del nivel del suelo?</b>
+
+1773
+01:34:06,458 --> 01:34:07,083
+<b>y correr hacia un café</b>
+
+1774
+01:34:07,166 --> 01:34:07,666
+<b>compras y dices:</b>
+
+1775
+01:34:07,750 --> 01:34:08,916
+<b>"Oye, Spider-Man, necesito orinar".</b>
+
+1776
+01:34:09,000 --> 01:34:10,541
+<b>¿O encuentras una azotea en alguna parte?</b>
+
+1777
+01:34:10,791 --> 01:34:11,750
+<b>No, no encuentro</b>
+
+1778
+01:34:11,833 --> 01:34:12,666
+<b>En alguna azotea, Ned.</b>
+
+1779
+01:34:12,750 --> 01:34:13,333
+<b>¿Es esto realmente lo que quieres?</b>
+
+1780
+01:34:13,416 --> 01:34:14,541
+<b>¿Preguntarle ahora mismo?</b>
+
+1781
+01:34:14,750 --> 01:34:15,416
+<b>Sí, amigo, vamos.</b>
+
+1782
+01:34:15,500 --> 01:34:16,291
+<b>Puedes preguntarme cualquier cosa.</b>
+
+1783
+01:34:16,375 --> 01:34:16,708
+<b>Quieres saber cómo</b>
+
+1784
+01:34:16,791 --> 01:34:17,583
+<b>¿Mis lanzadores web funcionan?</b>
+
+1785
+01:34:17,791 --> 01:34:18,541
+<b>Quiero decir, ya lo sé</b>
+
+1786
+01:34:18,625 --> 01:34:19,458
+<b>cómo funcionan los lanzadores de telarañas.</b>
+
+1787
+01:34:19,666 --> 01:34:20,291
+<b>¿Es así?</b>
+
+1788
+01:34:20,625 --> 01:34:22,416
+<b>Bueno, obviamente hay algún tipo de</b>
+
+1789
+01:34:22,500 --> 01:34:23,458
+<b>fluido diluyente puro</b>
+
+1790
+01:34:23,708 --> 01:34:26,000
+<b>Eso es circular dentro de una cámara, ¿verdad?</b>
+
+1791
+01:34:26,083 --> 01:34:27,083
+<b>Para que pueda mantener su forma líquida.</b>
+
+1792
+01:34:27,250 --> 01:34:28,375
+<b>Y luego cuando lo activas</b>
+
+1793
+01:34:28,458 --> 01:34:29,416
+<b>presionando todos los gatillos,</b>
+
+1794
+01:34:29,666 --> 01:34:30,833
+<b>funciona a través de una turbina de teflón,</b>
+
+1795
+01:34:31,208 --> 01:34:33,166
+<b>y luego se endurece cuando interactúa</b>
+
+1796
+01:34:33,250 --> 01:34:34,583
+<b>con el aire, ¿verdad?</b>
+
+1797
+01:34:36,833 --> 01:34:39,666
+<b>Quiero decir, no exactamente, pero...</b>
+
+1798
+01:34:40,041 --> 01:34:40,708
+<b>Está bien, está bien, entonces díselo</b>
+
+1799
+01:34:40,791 --> 01:34:41,583
+<b>me dice lo que hay en el fluido web.</b>
+
+1800
+01:34:42,125 --> 01:34:43,375
+<b>Supongo que algo como</b>
+
+1801
+01:34:43,458 --> 01:34:44,458
+<b>un polímero de cadena larga.</b>
+
+1802
+01:34:45,708 --> 01:34:45,916
+<b>¿Nailon?</b>
+
+1803
+01:34:46,375 --> 01:34:47,041
+<b>Eso está bastante cerca.</b>
+
+1804
+01:34:47,375 --> 01:34:47,833
+<b>Está bien, está bien.</b>
+
+1805
+01:34:48,208 --> 01:34:49,541
+<b>¿Qué pasa con Nomex o...?</b>
+
+1806
+01:34:49,750 --> 01:34:50,416
+<b>¡Kevlar!</b>
+
+1807
+01:34:52,833 --> 01:34:54,541
+<b>Muy bien, entonces guarda tus secretos.</b>
+
+1808
+01:34:55,166 --> 01:34:56,041
+<b>Si te referías a</b>
+
+1809
+01:34:56,125 --> 01:34:57,166
+<b>el incidente con el dragón,</b>
+
+1810
+01:34:57,625 --> 01:34:58,791
+<b>Apenas estuve involucrado.</b>
+
+1811
+01:34:59,416 --> 01:35:01,500
+<b>Todo lo que hice fue simplemente darle a tu tío</b>
+
+1812
+01:35:01,583 --> 01:35:02,958
+<b>un pequeño empujón hacia la puerta.</b>
+
+1813
+01:35:05,583 --> 01:35:06,208
+<b>Referencia sólida.</b>
+
+1814
+01:35:07,791 --> 01:35:08,916
+<b>¡Ooh, banh mi time!</b>
+
+1815
+01:35:09,333 --> 01:35:10,166
+<b>¿Pediste Banh mi?</b>
+
+1816
+01:35:10,750 --> 01:35:11,958
+<b>Pedí cinco Banh mis.</b>
+
+1817
+01:35:12,008 --> 01:35:13,708
+<b>Tengo a Spider-Man en el apartamento, lo van a alimentar.</b>
+
+1818
+01:35:15,541 --> 01:35:18,208
+<b>Lo siento por él.</b>
+
+1819
+01:35:18,291 --> 01:35:19,000
+<b>Es como muy</b>
+
+1820
+01:35:19,083 --> 01:35:20,208
+<b>Estoy emocionado de que estés aquí.</b>
+
+1821
+01:35:20,291 --> 01:35:20,875
+<b>¿Estás bromeando?</b>
+
+1822
+01:35:20,958 --> 01:35:21,375
+<b>Esto es lo más</b>
+
+1823
+01:35:21,458 --> 01:35:22,375
+<b>Me lo he pasado genial desde hace años.</b>
+
+1824
+01:35:22,916 --> 01:35:24,208
+<b>Realmente los extraño chicos.</b>
+
+1825
+01:35:26,041 --> 01:35:27,333
+<b>Ustedes realmente lo hacen</b>
+
+1826
+01:35:27,416 --> 01:35:28,166
+<b>parecen mejores amigos.</b>
+
+1827
+01:35:28,625 --> 01:35:29,250
+<b>¿Qué quieres decir?</b>
+
+1828
+01:35:39,285 --> 01:35:40,029
+<b>Deberías decírselo.</b>
+
+1829
+01:35:40,953 --> 01:35:42,059
+<b>Él puede manejarlo.</b>
+
+1830
+01:35:43,799 --> 01:35:44,416
+<b>Sí, lo sé.</b>
+
+1831
+01:35:47,666 --> 01:35:47,875
+<b>Eh...</b>
+
+1832
+01:35:52,083 --> 01:35:52,541
+<b>Cuando ella estaba</b>
+
+1833
+01:35:52,625 --> 01:35:55,208
+<b>habitándote en la azotea,</b>
+
+1834
+01:35:57,041 --> 01:35:57,958
+<b>ella me besó,</b>
+
+1835
+01:35:59,208 --> 01:36:00,666
+<b>y yo le devolví el beso.</b>
+
+1836
+01:36:01,000 --> 01:36:02,375
+<b>Porque pensé que era</b>
+
+1837
+01:36:02,458 --> 01:36:03,500
+<b>tú, pero yo no lo sabía.</b>
+
+1838
+01:36:04,416 --> 01:36:06,041
+<b>Y lo siento mucho.</b>
+
+1839
+01:36:07,789 --> 01:36:08,897
+<b>Pensé que deberías saberlo.</b>
+
+1840
+01:36:11,393 --> 01:36:12,916
+<b>Gracias por decírmelo.</b>
+
+1841
+01:36:16,541 --> 01:36:17,375
+<b>Quiero decir, no es como si yo</b>
+
+1842
+01:36:17,458 --> 01:36:19,166
+<b>Recuerda cualquier cosa de todos modos, así que...</b>
+
+1843
+01:36:21,083 --> 01:36:21,250
+<b>¿En serio?</b>
+
+1844
+01:36:22,041 --> 01:36:23,583
+<b>Sí, fue extraño. Era como uno</b>
+
+1845
+01:36:23,666 --> 01:36:24,750
+<b>segundo en que estaba sentado en mi escritorio,</b>
+
+1846
+01:36:24,833 --> 01:36:25,458
+<b>y al segundo siguiente yo</b>
+
+1847
+01:36:25,541 --> 01:36:26,708
+<b>estaba tirado en la calle.</b>
+
+1848
+01:36:27,458 --> 01:36:27,958
+<b>No lo sé, como un</b>
+
+1849
+01:36:28,041 --> 01:36:28,875
+<b>El interruptor de la luz se apagó.</b>
+
+1850
+01:36:31,916 --> 01:36:32,125
+<b>¿Qué?</b>
+
+1851
+01:36:32,750 --> 01:36:34,000
+<b>¿Entonces no recuerdas nada?</b>
+
+1852
+01:36:36,583 --> 01:36:37,083
+<b>No, ¿por qué?</b>
+
+1853
+01:36:38,083 --> 01:36:39,250
+<b>Metzger dijo que recordaba haber pensado en</b>
+
+1854
+01:36:39,333 --> 01:36:40,541
+<b>Alguien llamado Sara,</b>
+
+1855
+01:36:40,625 --> 01:36:42,291
+<b>pero lo que estás diciendo es que no</b>
+
+1856
+01:36:42,375 --> 01:36:43,958
+<b>recuerda cualquier cosa.</b>
+
+1857
+01:36:46,333 --> 01:36:48,375
+<b>Quiero decir, sí, fue instantáneo.</b>
+
+1858
+01:36:48,750 --> 01:36:49,833
+<b>Eso es lo que lo hizo tan aterrador.</b>
+
+1859
+01:36:52,208 --> 01:36:53,416
+<b>Me mintió.</b>
+
+1860
+01:36:56,416 --> 01:36:57,916
+<b>Escuché que llamaste a Leshy.</b>
+
+1861
+01:36:58,291 --> 01:37:00,041
+<b>Sí, su nombre es Jean Grey. necesito algunos</b>
+
+1862
+01:37:00,125 --> 01:37:00,875
+<b>ayuda para determinar</b>
+
+1863
+01:37:00,958 --> 01:37:01,916
+<b>Tamaño de unas patatas.</b>
+
+1864
+01:37:02,333 --> 01:37:02,583
+<b>¿Patatas?</b>
+
+1865
+01:37:02,875 --> 01:37:03,791
+<b>Creo que eso volvió con Al.</b>
+
+1866
+01:37:04,041 --> 01:37:05,125
+<b>Creo que Metzger mintió</b>
+
+1867
+01:37:05,208 --> 01:37:06,125
+<b>a mí sobre su nombre.</b>
+
+1868
+01:37:06,333 --> 01:37:07,416
+<b>¿Puedes ver si hay una conexión?</b>
+
+1869
+01:37:07,500 --> 01:37:09,708
+<b>¿entre Jean y alguien llamado Sarah?</b>
+
+1870
+01:37:10,500 --> 01:37:12,333
+<b>Estas patatas suenan escasas.</b>
+
+1871
+01:37:14,583 --> 01:37:15,916
+<b>Bueno, esa realmente es tu oficina.</b>
+
+1872
+01:37:16,666 --> 01:37:17,583
+<b>Bueno, bueno, bueno.</b>
+
+1873
+01:37:18,000 --> 01:37:20,250
+<b>Internet, registros gubernamentales,</b>
+
+1874
+01:37:20,583 --> 01:37:22,541
+<b>y muchos datos relacionados con Jean Grey</b>
+
+1875
+01:37:22,625 --> 01:37:25,083
+<b>ha sido eliminado por control de daños.</b>
+
+1876
+01:37:25,666 --> 01:37:26,250
+<b>¿Datos sobre qué?</b>
+
+1877
+01:37:27,333 --> 01:37:27,916
+<b>Su hermana.</b>
+
+1878
+01:37:29,041 --> 01:37:30,125
+<b>Espera, ¿Jean tiene una hermana?</b>
+
+1879
+01:37:32,375 --> 01:37:34,166
+<b>Sarah Grey.</b>
+
+1880
+01:37:34,916 --> 01:37:35,875
+<b>¿También telépata?</b>
+
+1881
+01:37:36,458 --> 01:37:38,250
+<b>Control de daños a la custodia actual de</b>
+
+1882
+01:37:38,333 --> 01:37:39,708
+<b>estudio y observación.</b>
+
+1883
+01:37:40,125 --> 01:37:41,166
+<b>Vaya, quiero decir, probablemente puedas</b>
+
+1884
+01:37:41,250 --> 01:37:42,541
+<b>Adivina qué quieren decir con eso.</b>
+
+1885
+01:37:42,750 --> 01:37:43,416
+<b>Experimentación y otros</b>
+
+1886
+01:37:43,500 --> 01:37:44,291
+<b>¿violaciones de derechos humanos?</b>
+
+1887
+01:37:44,750 --> 01:37:46,250
+<b>Sí, exactamente. Espera, ¿quién eres?</b>
+
+1888
+01:37:46,625 --> 01:37:47,875
+<b>Hola, Ned Leeds, gran admirador.</b>
+
+1889
+01:37:48,541 --> 01:37:49,041
+<b>Hola.</b>
+
+1890
+01:37:49,666 --> 01:37:50,333
+<b>Lo siento.</b>
+
+1891
+01:37:51,041 --> 01:37:52,583
+<b>Estoy muy feliz de que</b>
+
+1892
+01:37:52,666 --> 01:37:54,000
+<b>Este hombre triste tiene amigos.</b>
+
+1893
+01:37:55,250 --> 01:37:58,000
+<b>Gracias. Te debo una.</b>
+
+1894
+01:37:58,083 --> 01:38:00,625
+<b>Buena suerte, Spider-Man.</b>
+
+1895
+01:38:01,041 --> 01:38:03,416
+<b>Adiós. Ella sólo estaba buscando a su hermana,</b>
+
+1896
+01:38:03,625 --> 01:38:04,375
+<b>y se la entregué</b>
+
+1897
+01:38:04,458 --> 01:38:05,291
+<b>las personas que se la llevaron.</b>
+
+1898
+01:38:05,791 --> 01:38:06,333
+<b>Me tengo que ir.</b>
+
+1899
+01:38:06,625 --> 01:38:07,250
+<b>¿Oye, Pedro?</b>
+
+1900
+01:38:07,458 --> 01:38:07,791
+<b>Sí.</b>
+
+1901
+01:38:09,333 --> 01:38:10,166
+<b>Deberías tener cuidado, ¿verdad?</b>
+
+1902
+01:38:12,333 --> 01:38:13,041
+<b>Sí, lo haré.</b>
+
+1903
+01:38:17,041 --> 01:38:19,208
+<b>¿El nombre de Spider-Man es Peter?</b>
+
+1904
+01:38:28,083 --> 01:38:35,250
+<b>Jean, ¿quién quieres ser?</b>
+
+1905
+01:38:37,916 --> 01:38:39,208
+<b>Ella. Chaqueta rosa.</b>
+
+1906
+01:38:40,791 --> 01:38:41,791
+<b>Está demasiado lejos.</b>
+
+1907
+01:38:43,083 --> 01:38:43,875
+<b>Tendrás que saltar.</b>
+
+1908
+01:38:44,500 --> 01:38:44,750
+<b>¿Saltar?</b>
+
+1909
+01:38:45,666 --> 01:38:47,166
+<b>Primero, elige a alguien cercano.</b>
+
+1910
+01:38:48,333 --> 01:38:48,750
+<b>Y luego...</b>
+
+1911
+01:39:03,250 --> 01:39:06,000
+<b>El salto tiene un límite, pero puedes encadenar</b>
+
+1912
+01:39:06,083 --> 01:39:07,541
+<b>Júntalos y llega tan lejos como quieras.</b>
+
+1913
+01:39:08,458 --> 01:39:09,250
+<b>Y cuando te sueltas...</b>
+
+1914
+01:39:11,000 --> 01:39:11,833
+<b>Estás de vuelta donde empezaste.</b>
+
+1915
+01:39:13,458 --> 01:39:14,083
+<b>¿Podrías hacer eso para</b>
+
+1916
+01:39:14,166 --> 01:39:15,250
+<b>¿Todos en este parque a la vez?</b>
+
+1917
+01:39:16,666 --> 01:39:17,625
+<b>Sí, tal vez algún día.</b>
+
+1918
+01:39:18,500 --> 01:39:19,375
+<b>Si te vuelves realmente bueno.</b>
+
+1919
+01:39:28,083 --> 01:39:33,958
+<b>Ahora podría simplemente...</b>
+
+1920
+01:39:35,583 --> 01:39:36,083
+<b>¿despedirnos?</b>
+
+1921
+01:39:38,000 --> 01:39:39,125
+<b>Ella no era realmente mamá.</b>
+
+1922
+01:39:41,125 --> 01:39:42,458
+<b>No es así de todos modos.</b>
+
+1923
+01:39:42,666 --> 01:39:44,416
+<b>Ella lo era. Antes de que cambiáramos.</b>
+
+1924
+01:39:45,041 --> 01:39:45,916
+<b>Sí, bueno, si eso es todo lo que hace falta</b>
+
+1925
+01:39:46,000 --> 01:39:46,916
+<b>que dejes de ser mamá,</b>
+
+1926
+01:39:56,166 --> 01:39:56,500
+<b>vas a tener que ser pelirrojo.</b>
+
+1927
+01:39:56,625 --> 01:39:57,333
+<b>Cállate.</b>
+
+1928
+01:40:00,041 --> 01:40:00,791
+<b>Nos tenemos el uno al otro.</b>
+
+1929
+01:40:02,791 --> 01:40:05,958
+<b>Ya sabes, tenemos helado.</b>
+
+1930
+01:40:08,708 --> 01:40:09,500
+<b>¿Un chip de menta, un chocolate?</b>
+
+1931
+01:40:09,708 --> 01:40:09,916
+<b>Sí.</b>
+
+1932
+01:40:17,291 --> 01:40:17,625
+<b>Está bien.</b>
+
+1933
+01:40:21,375 --> 01:40:22,750
+<b>No te caigas.</b>
+
+1934
+01:40:39,364 --> 01:40:41,958
+<b>¡Agáchate! ¡Bajar! ¡Abajo!</b>
+
+1935
+01:40:46,033 --> 01:40:46,718
+<b>¡Sara!</b>
+
+1936
+01:40:52,833 --> 01:40:53,500
+<b>Lo siento, Jean.</b>
+
+1937
+01:40:55,125 --> 01:40:58,166
+<b>Tengo que mantenerte a salvo.</b>
+
+1938
+01:41:40,500 --> 01:41:43,291
+<b>El sujeto está despierto. La frecuencia cardíaca es de 94 BPM.</b>
+
+1939
+01:41:46,375 --> 01:41:47,875
+<b>Jean, eso ya no funcionará.</b>
+
+1940
+01:41:48,250 --> 01:41:49,250
+<b>Gracias a Spider-Man.</b>
+
+1941
+01:41:53,666 --> 01:41:53,875
+<b>¿Jean?</b>
+
+1942
+01:41:59,666 --> 01:42:04,375
+<b>Necesito que respires.</b>
+
+1943
+01:42:04,916 --> 01:42:06,333
+<b>Necesito que me mires y respires.</b>
+
+1944
+01:42:07,083 --> 01:42:08,750
+<b>¿Está bien? Estás a salvo.</b>
+
+1945
+01:42:09,500 --> 01:42:09,833
+<b>Respira.</b>
+
+1946
+01:42:12,375 --> 01:42:12,875
+<b>¿Dónde está ella?</b>
+
+1947
+01:42:14,791 --> 01:42:15,958
+<b>Al igual que tu hermana, has sido bendecida</b>
+
+1948
+01:42:16,041 --> 01:42:17,791
+<b>con un poder que tiene el potencial de hacer</b>
+
+1949
+01:42:17,875 --> 01:42:19,208
+<b>tremendo bien en el mundo,</b>
+
+1950
+01:42:19,291 --> 01:42:21,125
+<b>o un daño tremendo.</b>
+
+1951
+01:42:22,208 --> 01:42:23,791
+<b>Un poder como el tuyo en manos de un</b>
+
+1952
+01:42:23,875 --> 01:42:25,916
+<b>Un niño es una carga imposible.</b>
+
+1953
+01:42:26,833 --> 01:42:27,541
+<b>Pero imagina</b>
+
+1954
+01:42:28,250 --> 01:42:30,791
+<b>si ese poder estuviera en manos de</b>
+
+1955
+01:42:30,875 --> 01:42:31,541
+<b>personas que realmente</b>
+
+1956
+01:42:31,625 --> 01:42:32,791
+<b>sepa qué hacer con él.</b>
+
+1957
+01:42:41,875 --> 01:42:42,958
+<b>¿Dónde está mi hermana?</b>
+
+1958
+01:42:46,291 --> 01:42:48,000
+<b>Vas a cambiar el mundo, Jean.</b>
+
+1959
+01:43:11,833 --> 01:43:14,333
+<b>¡Oye! ¡Ey! ¡No! ¿Franco? Sé dónde estás</b>
+
+1960
+01:43:14,416 --> 01:43:15,333
+<b>son, lo que estás haciendo.</b>
+
+1961
+01:43:15,791 --> 01:43:16,750
+<b>Sí, ¿y cómo es eso?</b>
+
+1962
+01:43:17,250 --> 01:43:18,916
+<b>Tengo ojos por todas partes, chico.</b>
+
+1963
+01:43:20,250 --> 01:43:22,041
+<b>Mira, Frank, control de daños secuestrado</b>
+
+1964
+01:43:22,125 --> 01:43:23,708
+<b>La hermana de Jean. Jean sólo estaba intentando</b>
+
+1965
+01:43:23,791 --> 01:43:25,416
+<b>encontrarla. Nos equivocamos en todo.</b>
+
+1966
+01:43:26,000 --> 01:43:27,250
+<b>Mierda de caballo sentimental.</b>
+
+1967
+01:43:28,250 --> 01:43:29,500
+<b>Has visto lo que ella puede hacer y lo que</b>
+
+1968
+01:43:29,583 --> 01:43:31,125
+<b>ella es capaz de hacerlo. ¿Qué? ¿La vas a dejar?</b>
+
+1969
+01:43:31,208 --> 01:43:32,708
+<b>¿suelto? ¿Es eso lo que vas a hacer?</b>
+
+1970
+01:43:34,500 --> 01:43:35,791
+<b>Te lo diré ahora mismo, hazlo.</b>
+
+1971
+01:43:36,875 --> 01:43:38,000
+<b>Lo manejo a mi manera.</b>
+
+1972
+01:43:38,458 --> 01:43:40,666
+<b>Frank, por favor, lo estás haciendo. ¡Franco!</b>
+
+1973
+01:43:54,750 --> 01:43:55,458
+<b>El control de la distancia.</b>
+
+1974
+01:43:56,416 --> 01:43:57,208
+<b>espacio libre de 40 pies.</b>
+
+1975
+01:43:57,583 --> 01:43:58,250
+<b>Cerrar la habitación.</b>
+
+1976
+01:43:59,000 --> 01:43:59,416
+<b>Bloqueo.</b>
+
+1977
+01:44:05,375 --> 01:44:06,208
+<b>Inhibidor de desconexión.</b>
+
+1978
+01:44:09,708 --> 01:44:11,541
+<b>Jean, tus poderes son</b>
+
+1979
+01:44:11,625 --> 01:44:12,458
+<b>ahora en pleno funcionamiento.</b>
+
+1980
+01:44:22,250 --> 01:44:24,166
+<b>Como puedes ver, somos</b>
+
+1981
+01:44:24,250 --> 01:44:25,250
+<b>más allá de tu radio de salto.</b>
+
+1982
+01:44:27,083 --> 01:44:28,416
+<b>Dime qué es VMAX.</b>
+
+1983
+01:44:29,375 --> 01:44:30,916
+<b>Eres la segunda persona que me pregunta sobre</b>
+
+1984
+01:44:31,000 --> 01:44:33,583
+<b>eso. No tengo idea de lo que eso significa.</b>
+
+1985
+01:44:33,833 --> 01:44:36,208
+<b>Ella me envió un mensaje. ella</b>
+
+1986
+01:44:36,291 --> 01:44:37,375
+<b>estaba intentando ayudarme a encontrarla.</b>
+
+1987
+01:44:39,000 --> 01:44:40,875
+<b>Ella se comunicó contigo telepáticamente</b>
+
+1988
+01:44:40,958 --> 01:44:42,125
+<b>a lo largo de toda esa distancia.</b>
+
+1989
+01:44:42,875 --> 01:44:44,208
+<b>Registramos un enorme</b>
+
+1990
+01:44:44,291 --> 01:44:45,583
+<b>aumento en esa sesión.</b>
+
+1991
+01:44:48,250 --> 01:44:48,625
+<b>Fascinante.</b>
+
+1992
+01:44:49,083 --> 01:44:50,833
+<b>¿Qué significa, imbécil?</b>
+
+1993
+01:44:52,791 --> 01:44:55,458
+<b>No lo sé. Empecemos.</b>
+
+1994
+01:44:58,791 --> 01:45:06,000
+<b>Trabajo con Sarah centrado en dos áreas.</b>
+
+1995
+01:45:06,708 --> 01:45:08,625
+<b>Identificar la fuente de su poder y</b>
+
+1996
+01:45:08,708 --> 01:45:10,833
+<b>identificar un camino para copiarlo.</b>
+
+1997
+01:45:11,250 --> 01:45:13,708
+<b>Si pudiéramos encontrar una manera de grabar un</b>
+
+1998
+01:45:13,791 --> 01:45:15,958
+<b>cerebro telepático durante un salto, entonces</b>
+
+1999
+01:45:16,041 --> 01:45:18,416
+<b>quizás podríamos replicar esas vías</b>
+
+2000
+01:45:18,500 --> 01:45:20,166
+<b>en la mente que elijamos.</b>
+
+2001
+01:45:21,666 --> 01:45:24,250
+<b>Este instrumento es el legado de tu hermana.</b>
+
+2002
+01:45:25,750 --> 01:45:26,750
+<b>Construimos esto juntos</b>
+
+2003
+01:45:26,833 --> 01:45:28,250
+<b>muchos meses de prueba y error.</b>
+
+2004
+01:45:29,666 --> 01:45:31,291
+<b>Espero que tú y yo podamos honrar su sacrificio.</b>
+
+2005
+01:45:35,000 --> 01:45:35,750
+<b>¿De qué estás hablando?</b>
+
+2006
+01:45:37,791 --> 01:45:38,541
+<b>Activa el primer salto.</b>
+
+2007
+01:45:43,500 --> 01:45:46,375
+<b>Dígame qué es VMAX. lo sé</b>
+
+2008
+01:45:46,458 --> 01:45:51,416
+<b>Ahí es donde la escondes.</b>
+
+2009
+01:46:02,250 --> 01:46:03,000
+<b>Está saltando.</b>
+
+2010
+01:46:05,916 --> 01:46:07,583
+<b>Copiar. Estamos a tope</b>
+
+2011
+01:46:07,666 --> 01:46:09,250
+<b>bloqueo. El proceso ha comenzado.</b>
+
+2012
+01:46:10,250 --> 01:46:10,666
+<b>¿Qué proceso?</b>
+
+2013
+01:46:12,416 --> 01:46:13,291
+<b>Oye, vaya, eso es bonito</b>
+
+2014
+01:46:13,375 --> 01:46:14,416
+<b>Mira en serio, amigo.</b>
+
+2015
+01:46:15,666 --> 01:46:17,208
+<b>Oye, vaya, ¿qué diablos, hombre? Vamos.</b>
+
+2016
+01:46:17,291 --> 01:46:17,958
+<b>Soy amigo de Damage</b>
+
+2017
+01:46:18,041 --> 01:46:19,083
+<b>Controlar. ¿Qué estás haciendo?</b>
+
+2018
+01:46:23,000 --> 01:46:24,166
+<b>Va a ser</b>
+
+2019
+01:46:24,250 --> 01:46:25,166
+<b>así. Quieres ir.</b>
+
+2020
+01:46:25,958 --> 01:46:27,625
+<b>Está bien. Está bien. Sólo</b>
+
+2021
+01:46:27,708 --> 01:46:29,750
+<b>Dame un segundo. Dame un segundo.</b>
+
+2022
+01:46:30,791 --> 01:46:32,166
+<b>Ya no estoy en la escuela secundaria.</b>
+
+2023
+01:46:33,583 --> 01:46:36,458
+<b>¿Estiraste tu camilla grande? yo</b>
+
+2024
+01:46:36,541 --> 01:46:37,708
+<b>quiere decir lo que deberías hacer en tu línea de trabajo.</b>
+
+2025
+01:46:38,583 --> 01:46:39,291
+<b>¿Y tú? Ustedes</b>
+
+2026
+01:46:39,375 --> 01:46:41,833
+<b>¿estirarse? Es muy bueno para ti.</b>
+
+2027
+01:46:43,250 --> 01:46:43,791
+<b>¿Estás listo?</b>
+
+2028
+01:46:47,375 --> 01:46:54,625
+<b>Cuida tu cabeza.</b>
+
+2029
+01:47:09,250 --> 01:47:16,416
+<b>¿Dónde está Jean Grey?</b>
+
+2030
+01:47:18,708 --> 01:47:21,000
+<b>Saltemos al 26. Las grabaciones se ven bien.</b>
+
+2031
+01:47:21,625 --> 01:47:24,250
+<b>Disculpe, señor. Tenemos un intruso.</b>
+
+2032
+01:47:29,250 --> 01:47:31,708
+<b>Tenías razón. ella es</b>
+
+2033
+01:47:31,791 --> 01:47:32,833
+<b>mucho más fuerte que su hermana.</b>
+
+2034
+01:47:34,333 --> 01:47:35,208
+<b>Aumentar la frecuencia.</b>
+
+2035
+01:47:35,291 --> 01:47:38,500
+<b>Lo estás haciendo muy bien, Jean.</b>
+
+2036
+01:48:25,125 --> 01:48:25,375
+<b>¿Jean?</b>
+
+2037
+01:48:28,791 --> 01:48:30,958
+<b>¿Jean?</b>
+
+2038
+01:48:31,041 --> 01:48:31,541
+<b>Jean, ¿puedes oírme?</b>
+
+2039
+01:48:38,666 --> 01:48:38,958
+<b>¿Jean?</b>
+
+2040
+01:48:44,208 --> 01:48:44,916
+<b>Eres un asesino.</b>
+
+2041
+01:48:47,833 --> 01:48:48,750
+<b>Sus frecuencias son</b>
+
+2042
+01:48:48,833 --> 01:48:51,916
+<b>evolucionando. Esto no tiene sentido.</b>
+
+2043
+01:48:52,791 --> 01:48:54,333
+<b>Lo último que hice</b>
+
+2044
+01:48:54,416 --> 01:48:56,500
+<b>La hermana vio esta habitación.</b>
+
+2045
+01:48:57,000 --> 01:48:58,125
+<b>Las ondas cerebrales son de alguna manera</b>
+
+2046
+01:48:58,208 --> 01:48:59,750
+<b>afectando los objetos que la rodean.</b>
+
+2047
+01:48:59,833 --> 01:49:00,333
+<b>Apágalo.</b>
+
+2048
+01:49:00,833 --> 01:49:01,625
+<b>Lo estoy intentando, señor.</b>
+
+2049
+01:49:01,833 --> 01:49:02,208
+<b>¿Qué quieres decir con que lo estás intentando?</b>
+
+2050
+01:49:02,291 --> 01:49:05,333
+<b>Lo último mi hermana</b>
+
+2051
+01:49:05,416 --> 01:49:07,791
+<b>Lo que vi fue esta maldita habitación.</b>
+
+2052
+01:49:08,250 --> 01:49:10,250
+<b>Apágalo. No puedo, señor.</b>
+
+2053
+01:49:11,750 --> 01:49:12,041
+<b>Mover.</b>
+
+2054
+01:49:14,250 --> 01:49:16,125
+<b>No puedo dejar que hagas eso, Bill.</b>
+
+2055
+01:49:20,250 --> 01:49:22,166
+<b>Las únicas manos que lo harán</b>
+
+2056
+01:49:22,250 --> 01:49:25,583
+<b>ejecutar este poder es mío.</b>
+
+2057
+01:51:39,500 --> 01:51:40,166
+<b>¿Qué quieres?</b>
+
+2058
+01:51:44,541 --> 01:51:46,875
+<b>Jean, estoy aquí para ayudarte.</b>
+
+2059
+01:51:48,666 --> 01:51:49,500
+<b>Tú me pusiste aquí.</b>
+
+2060
+01:51:50,666 --> 01:51:52,583
+<b>Lo sé, y lo siento por Sarah, y</b>
+
+2061
+01:51:52,666 --> 01:51:54,250
+<b>Lamento haberme equivocado tanto.</b>
+
+2062
+01:51:57,291 --> 01:51:58,666
+<b>Lo siento. Si viniste aquí para salvar a una niña indefensa</b>
+
+2063
+01:51:58,750 --> 01:52:00,750
+<b>desde el control de daños, llegas demasiado tarde.</b>
+
+2064
+01:52:02,416 --> 01:52:03,083
+<b>Ellos son los que necesitan ser salvados.</b>
+
+2065
+01:52:03,166 --> 01:52:07,083
+<b>Y ahora tú también.</b>
+
+2066
+01:52:08,375 --> 01:52:10,208
+<b>Allá vamos.</b>
+
+2067
+01:52:25,250 --> 01:52:26,833
+<b>Dios, eso es genial.</b>
+
+2068
+01:52:41,625 --> 01:52:41,916
+<b>¡Joder!</b>
+
+2069
+01:52:45,458 --> 01:52:46,708
+<b>¡Jean!</b>
+
+2070
+01:52:49,625 --> 01:52:50,625
+<b>¡Jean, por favor!</b>
+
+2071
+01:53:03,750 --> 01:53:07,166
+<b>¡Vamos! ¡Vamos, vamos!</b>
+
+2072
+01:53:15,625 --> 01:53:28,750
+<b>¿Qué...?</b>
+
+2073
+01:53:31,416 --> 01:53:33,625
+<b>¿No es gracioso cómo tus amigos de</b>
+
+2074
+01:53:33,708 --> 01:53:35,166
+<b>el control de daños desarrolló un</b>
+
+2075
+01:53:35,250 --> 01:53:36,875
+<b>¿Arma especial solo para ti?</b>
+
+2076
+01:53:38,583 --> 01:53:40,666
+<b>Tienen todo un grupo de trabajo listo</b>
+
+2077
+01:53:41,250 --> 01:53:43,125
+<b>en caso de que alguna vez te pases de la raya.</b>
+
+2078
+01:53:48,250 --> 01:53:48,958
+<b>Las personas son monstruos.</b>
+
+2079
+01:53:54,250 --> 01:53:55,166
+<b>No deberías confiar en ellos</b>
+
+2080
+01:53:55,250 --> 01:53:56,750
+<b>como tampoco confían en ti.</b>
+
+2081
+01:54:10,250 --> 01:54:11,208
+<b>Estoy un poco ocupado, Frank.</b>
+
+2082
+01:54:11,625 --> 01:54:12,750
+<b>Tenemos un problema, chico.</b>
+
+2083
+01:54:13,166 --> 01:54:14,500
+<b>Se comunicó con todos en un</b>
+
+2084
+01:54:14,583 --> 01:54:15,416
+<b>kilómetro de la isla.</b>
+
+2085
+01:54:16,500 --> 01:54:16,958
+<b>Espera, ¿qué?</b>
+
+2086
+01:54:23,333 --> 01:54:24,125
+<b>Mira, si lo vas a hacer</b>
+
+2087
+01:54:24,208 --> 01:54:25,500
+<b>algo, será mejor que lo hagas ahora.</b>
+
+2088
+01:54:25,583 --> 01:54:26,000
+<b>¡Lo estoy intentando!</b>
+
+2089
+01:54:51,250 --> 01:54:51,708
+<b>¡Niño!</b>
+
+2090
+01:54:53,250 --> 01:54:53,333
+<b>¡Mierda!</b>
+
+2091
+01:55:17,875 --> 01:55:29,166
+<b>Mi hermana murió en esto</b>
+
+2092
+01:55:29,250 --> 01:55:32,791
+<b>habitación, rodeada de estos hombres.</b>
+
+2093
+01:55:34,375 --> 01:55:36,416
+<b>Y su único crimen fue que ella era</b>
+
+2094
+01:55:36,500 --> 01:55:40,000
+<b>especial, como tú.</b>
+
+2095
+01:55:41,875 --> 01:55:42,708
+<b>Igual que yo.</b>
+
+2096
+01:55:45,958 --> 01:55:47,083
+<b>La gente como nosotros no</b>
+
+2097
+01:55:47,166 --> 01:55:48,625
+<b>llegar a vivir una vida normal.</b>
+
+2098
+01:55:51,583 --> 01:55:54,625
+<b>No podemos tener amigos ni familia.</b>
+
+2099
+01:55:57,208 --> 01:55:58,208
+<b>Esas personas se han ido.</b>
+
+2100
+01:55:58,291 --> 01:56:02,958
+<b>Esa vida se acabó.</b>
+
+2101
+01:56:30,958 --> 01:56:31,500
+<b>Entonces, ¿por qué no</b>
+
+2102
+01:56:31,583 --> 01:56:32,666
+<b>¿ser honesto contigo mismo?</b>
+
+2103
+01:56:36,083 --> 01:56:36,916
+<b>¿Eres Peter Parker?</b>
+
+2104
+01:56:38,958 --> 01:56:40,416
+<b>¿O eres Spider-Man?</b>
+
+2105
+01:57:14,250 --> 01:57:15,333
+<b>Soy ambas cosas.</b>
+
+2106
+01:57:46,250 --> 01:57:47,041
+<b>¡Oye, muévete!</b>
+
+2107
+01:57:59,250 --> 01:57:59,750
+<b>¡No!</b>
+
+2108
+01:58:49,458 --> 01:59:00,875
+<b>Jean, por favor.</b>
+
+2109
+01:59:03,000 --> 01:59:03,958
+<b>Esto no solucionará el problema.</b>
+
+2110
+01:59:06,583 --> 01:59:08,083
+<b>Vamos, no eres un asesino, Jean.</b>
+
+2111
+01:59:08,250 --> 01:59:09,333
+<b>No tienes idea de lo que soy.</b>
+
+2112
+01:59:11,375 --> 01:59:12,625
+<b>Sé que amabas a tu hermana.</b>
+
+2113
+01:59:16,500 --> 01:59:17,375
+<b>Y sé que perderla</b>
+
+2114
+01:59:17,458 --> 01:59:18,625
+<b>Sentía que lo había perdido todo.</b>
+
+2115
+01:59:19,166 --> 01:59:19,833
+<b>Si vienes alguno</b>
+
+2116
+01:59:19,916 --> 01:59:21,791
+<b>¡Más cerca, muere! ¡Todos lo hacen!</b>
+
+2117
+01:59:40,125 --> 01:59:40,583
+<b>Sabes que esto no</b>
+
+2118
+01:59:40,666 --> 01:59:41,708
+<b>tráela de vuelta, ¿verdad, Jean?</b>
+
+2119
+01:59:59,250 --> 02:00:01,041
+<b>No estés tan seguro</b>
+
+2120
+02:00:01,125 --> 02:00:02,000
+<b>No puedo entrar en tu mente.</b>
+
+2121
+02:00:04,458 --> 02:00:04,875
+<b>Soy mucho más</b>
+
+2122
+02:00:04,958 --> 02:00:06,541
+<b>poderoso desde la última vez que lo intenté.</b>
+
+2123
+02:00:16,250 --> 02:00:17,625
+<b>Adelante.</b>
+
+2124
+02:00:27,250 --> 02:00:28,041
+<b>Hola.</b>
+
+2125
+02:00:30,250 --> 02:00:30,583
+<b>Hola.</b>
+
+2126
+02:00:33,250 --> 02:00:35,833
+<b>Crees que no tienes que escucharme</b>
+
+2127
+02:00:35,916 --> 02:00:36,750
+<b>¿ahora que tengo poderes?</b>
+
+2128
+02:00:42,583 --> 02:00:45,416
+<b>Ya sabes, todo esto</b>
+
+2129
+02:00:45,500 --> 02:00:47,583
+<b>La cosa se pondría realmente aterradora.</b>
+
+2130
+02:00:48,583 --> 02:00:49,083
+<b>¿Lo sabías?</b>
+
+2131
+02:01:08,500 --> 02:01:09,666
+<b>Ya da bastante miedo.</b>
+
+2132
+02:01:11,500 --> 02:01:11,708
+<b>Sí.</b>
+
+2133
+02:01:12,875 --> 02:01:15,458
+<b>Y las cosas pueden cambiar muy rápidamente.</b>
+
+2134
+02:01:16,291 --> 02:01:17,166
+<b>Maneras que no podemos</b>
+
+2135
+02:01:17,250 --> 02:01:18,541
+<b>Imagínese ahora mismo.</b>
+
+2136
+02:01:19,250 --> 02:01:19,750
+<b>Lo sé.</b>
+
+2137
+02:01:20,541 --> 02:01:20,750
+<b>No.</b>
+
+2138
+02:01:22,083 --> 02:01:25,541
+<b>No creo que lo sepas.</b>
+
+2139
+02:01:27,958 --> 02:01:28,375
+<b>¿Qué quieres decir?</b>
+
+2140
+02:01:32,375 --> 02:01:33,583
+<b>Eres una persona realmente especial.</b>
+
+2141
+02:01:35,708 --> 02:01:36,875
+<b>Y espero que así sea siempre</b>
+
+2142
+02:01:36,958 --> 02:01:37,541
+<b>hacerte sentir realmente</b>
+
+2143
+02:01:37,625 --> 02:01:38,458
+<b>genial contigo mismo.</b>
+
+2144
+02:01:39,416 --> 02:01:41,458
+<b>Pero sé que a veces no es así.</b>
+
+2145
+02:01:42,333 --> 02:01:44,250
+<b>A veces te sentirás muy solo.</b>
+
+2146
+02:01:48,166 --> 02:01:51,208
+<b>Y a veces, porque eres especial,</b>
+
+2147
+02:01:51,291 --> 02:01:55,583
+<b>la gente puede hacer oscuridad</b>
+
+2148
+02:01:56,500 --> 02:01:59,666
+<b>cosas monstruosas para ti.</b>
+
+2149
+02:02:00,333 --> 02:02:03,791
+<b>Pero esto es lo que quiero que sepas.</b>
+
+2150
+02:02:06,166 --> 02:02:08,208
+<b>Eres hermosa y el</b>
+
+2151
+02:02:08,291 --> 02:02:10,083
+<b>gente que te ama, nosotros te amamos.</b>
+
+2152
+02:02:10,333 --> 02:02:11,333
+<b>No porque seas especial,</b>
+
+2153
+02:02:11,416 --> 02:02:12,833
+<b>te amamos porque eres tú.</b>
+
+2154
+02:02:15,416 --> 02:02:16,666
+<b>Quiero que recuerdes eso.</b>
+
+2155
+02:02:18,833 --> 02:02:19,541
+<b>Incluso cuando se siente</b>
+
+2156
+02:02:19,625 --> 02:02:20,625
+<b>como si estuvieras totalmente solo.</b>
+
+2157
+02:02:23,958 --> 02:02:25,333
+<b>Esa es su responsabilidad más profunda.</b>
+
+2158
+02:02:29,041 --> 02:02:30,250
+<b>Nunca olvides que no</b>
+
+2159
+02:02:30,333 --> 02:02:32,000
+<b>No importa lo poderoso que te vuelvas.</b>
+
+2160
+02:02:46,250 --> 02:02:47,708
+<b>Hola.</b>
+
+2161
+02:03:03,750 --> 02:03:04,875
+<b>Siento lo de tu hermana.</b>
+
+2162
+02:03:10,250 --> 02:03:11,333
+<b>Siento lo de tu tía.</b>
+
+2163
+02:03:15,666 --> 02:03:16,416
+<b>Sí, la habrías amado.</b>
+
+2164
+02:03:20,666 --> 02:03:22,041
+<b>Sólo porque hemos perdido a alguien,</b>
+
+2165
+02:03:24,250 --> 02:03:27,166
+<b>No significa que tengamos que hacer esto solos.</b>
+
+2166
+02:03:29,625 --> 02:03:32,250
+<b>Quiero decir, no podemos.</b>
+
+2167
+02:03:32,333 --> 02:03:33,625
+<b>Créame, lo he estado intentando.</b>
+
+2168
+02:03:37,416 --> 02:03:37,958
+<b>No funciona.</b>
+
+2169
+02:03:43,250 --> 02:03:44,166
+<b>Incluso si eso es cierto.</b>
+
+2170
+02:03:49,041 --> 02:03:50,458
+<b>No tengo a nadie.</b>
+
+2171
+02:03:55,000 --> 02:03:55,541
+<b>¿Me tienes?</b>
+
+2172
+02:04:40,250 --> 02:04:41,500
+<b>¿Te duele?</b>
+
+2173
+02:04:42,875 --> 02:04:42,916
+<b>Bien.</b>
+
+2174
+02:04:43,583 --> 02:04:43,750
+<b>Bien.</b>
+
+2175
+02:04:48,250 --> 02:04:50,291
+<b>Estoy bien.</b>
+
+2176
+02:04:51,916 --> 02:04:52,208
+<b>Pedro.</b>
+
+2177
+02:04:52,291 --> 02:04:53,458
+<b>Estoy bien, estoy bien, estoy bien.</b>
+
+2178
+02:04:53,541 --> 02:04:53,708
+<b>Pedro.</b>
+
+2179
+02:04:58,708 --> 02:04:59,458
+<b>Pedro, Pedro.</b>
+
+2180
+02:05:00,375 --> 02:05:02,041
+<b>No, no, no, no, no, no, Pedro.</b>
+
+2181
+02:05:03,750 --> 02:05:05,000
+<b>Tienes que salir de aquí.</b>
+
+2182
+02:05:05,416 --> 02:05:06,416
+<b>Te estarán buscando.</b>
+
+2183
+02:05:06,500 --> 02:05:07,541
+<b>No, no, no, no, no, no.</b>
+
+2184
+02:05:07,625 --> 02:05:08,333
+<b>Por favor, quédate conmigo.</b>
+
+2185
+02:05:08,416 --> 02:05:09,375
+<b>Vamos, espera, vamos, por favor.</b>
+
+2186
+02:05:09,625 --> 02:05:12,708
+<b>Estarás bien.</b>
+
+2187
+02:05:13,750 --> 02:05:14,250
+<b>Sólo vete.</b>
+
+2188
+02:05:14,583 --> 02:05:14,958
+<b>Sólo vete.</b>
+
+2189
+02:05:16,666 --> 02:05:17,125
+<b>Levántate.</b>
+
+2190
+02:05:17,708 --> 02:05:19,958
+<b>Mírame.</b>
+
+2191
+02:05:36,708 --> 02:05:37,291
+<b>Conmoción hoy.</b>
+
+2192
+02:05:38,208 --> 02:05:40,041
+<b>Un Spider-Man llegó al Hospital Bellevue</b>
+
+2193
+02:05:40,125 --> 02:05:41,250
+<b>con una herida de bala,</b>
+
+2194
+02:05:42,000 --> 02:05:43,250
+<b>aparentemente al borde de la muerte.</b>
+
+2195
+02:05:46,125 --> 02:05:46,875
+<b>El crimen solitario</b>
+
+2196
+02:05:46,958 --> 02:05:48,333
+<b>El luchador se encuentra en estado crítico</b>
+
+2197
+02:05:48,416 --> 02:05:49,875
+<b>como el mejor médico de la ciudad</b>
+
+2198
+02:05:49,958 --> 02:05:53,791
+<b>Los expertos trabajan para salvarlo.</b>
+
+2199
+02:05:55,458 --> 02:05:57,791
+<b>Esta noche, todas las miradas están puestas en Spider-Man.</b>
+
+2200
+02:05:59,958 --> 02:06:02,375
+<b>El héroe que tantas veces salvó Nueva York</b>
+
+2201
+02:06:02,458 --> 02:06:04,166
+<b>ahora está en manos de</b>
+
+2202
+02:06:04,250 --> 02:06:05,541
+<b>es lo mejor y más brillante.</b>
+
+2203
+02:06:08,500 --> 02:06:09,291
+<b>Y la gente de Nueva</b>
+
+2204
+02:06:09,375 --> 02:06:11,000
+<b>York contiene la respiración.</b>
+
+2205
+02:07:17,291 --> 02:07:17,500
+<b>¿Franco?</b>
+
+2206
+02:07:21,333 --> 02:07:21,916
+<b>¿Dónde estoy?</b>
+
+2207
+02:07:24,250 --> 02:07:25,500
+<b>No, no, no, no, no, no, no, oye.</b>
+
+2208
+02:07:25,666 --> 02:07:26,583
+<b>¿Dónde está mi máscara?</b>
+
+2209
+02:07:26,666 --> 02:07:27,958
+<b>No te preocupes por eso, lo tengo cubierto.</b>
+
+2210
+02:07:28,541 --> 02:07:28,875
+<b>¿Estás bien?</b>
+
+2211
+02:07:29,500 --> 02:07:30,541
+<b>¿Dónde está Jean? ¿Está bien?</b>
+
+2212
+02:07:30,750 --> 02:07:31,541
+<b>Sí, ella está bien.</b>
+
+2213
+02:07:32,125 --> 02:07:32,708
+<b>Ella está bien.</b>
+
+2214
+02:07:32,791 --> 02:07:33,375
+<b>¿Dónde está ella?</b>
+
+2215
+02:07:34,708 --> 02:07:36,250
+<b>Creo que tal vez simplemente se fue.</b>
+
+2216
+02:07:37,916 --> 02:07:40,583
+<b>Ella estaba usando su magia</b>
+
+2217
+02:07:40,666 --> 02:07:42,166
+<b>Mierda vudú para mantenerte con vida.</b>
+
+2218
+02:07:44,166 --> 02:07:45,875
+<b>Sí, ella está bien.</b>
+
+2219
+02:07:52,875 --> 02:07:53,291
+<b>Lo siento.</b>
+
+2220
+02:07:58,375 --> 02:07:58,583
+<b>Franco.</b>
+
+2221
+02:07:58,916 --> 02:08:01,375
+<b>Simplemente, realmente lamento lo que hice.</b>
+
+2222
+02:08:01,458 --> 02:08:02,208
+<b>No, Frank, está bien.</b>
+
+2223
+02:08:02,291 --> 02:08:03,208
+<b>Sé que son muchas cosas,</b>
+
+2224
+02:08:03,291 --> 02:08:04,791
+<b>Pero seguro que no está bien, ¿de acuerdo?</b>
+
+2225
+02:08:08,708 --> 02:08:12,541
+<b>He visto, he visto verdadera valentía.</b>
+
+2226
+02:08:12,625 --> 02:08:12,833
+<b>Lo siento.</b>
+
+2227
+02:08:13,708 --> 02:08:14,875
+<b>Niño, mi día.</b>
+
+2228
+02:08:17,000 --> 02:08:17,458
+<b>Deja eso.</b>
+
+2229
+02:08:19,583 --> 02:08:20,458
+<b>Eso fue otra cosa.</b>
+
+2230
+02:08:24,333 --> 02:08:24,750
+<b>¿Estás llorando?</b>
+
+2231
+02:08:25,750 --> 02:08:27,208
+<b>No, no estoy llorando.</b>
+
+2232
+02:08:34,291 --> 02:08:35,083
+<b>Sabes, te veías como</b>
+
+2233
+02:08:35,166 --> 02:08:36,458
+<b>exactamente como pensé que lo harías.</b>
+
+2234
+02:08:37,791 --> 02:08:39,750
+<b>Eres un buen chico.</b>
+
+2235
+02:08:42,791 --> 02:08:44,250
+<b>Nunca tuve un amigo así.</b>
+
+2236
+02:08:46,083 --> 02:08:47,041
+<b>¿Somos amigos ahora?</b>
+
+2237
+02:08:51,333 --> 02:08:56,500
+<b>No puedo creer que acabo de verte llorar.</b>
+
+2238
+02:08:57,583 --> 02:08:58,791
+<b>Llora, ¿de qué estás hablando?</b>
+
+2239
+02:08:59,291 --> 02:08:59,750
+<b>Tonterías.</b>
+
+2240
+02:09:02,250 --> 02:09:03,375
+<b>Sí, lo han</b>
+
+2241
+02:09:03,458 --> 02:09:05,208
+<b>He estado haciéndolo toda la noche.</b>
+
+2242
+02:09:06,000 --> 02:09:07,333
+<b>He estado aquí desde que entraste.</b>
+
+2243
+02:09:07,541 --> 02:09:08,250
+<b>Echemos un vistazo.</b>
+
+2244
+02:09:19,708 --> 02:09:21,791
+<b>Oye, chico, cuando entraste, tuvieron que</b>
+
+2245
+02:09:21,875 --> 02:09:22,708
+<b>corta el traje,</b>
+
+2246
+02:09:22,791 --> 02:09:24,083
+<b>pero cuando estés listo</b>
+
+2247
+02:09:24,166 --> 02:09:26,958
+<b>Para separarme, tengo un plan.</b>
+
+2248
+02:09:49,000 --> 02:09:50,583
+<b>¡Oye, es Spider-Man!</b>
+
+2249
+02:09:53,750 --> 02:09:54,291
+<b>¡El Hombre Araña!</b>
+
+2250
+02:09:59,041 --> 02:10:00,000
+<b>¡El Hombre Araña!</b>
+
+2251
+02:10:05,146 --> 02:10:06,499
+<b>¡Eres el mejor, Spider-Man!</b>
+
+2252
+02:10:10,497 --> 02:10:11,125
+<b>¡Por aquí!</b>
+
+2253
+02:10:12,583 --> 02:10:13,500
+<b>¡Te queremos!</b>
+
+2254
+02:12:25,249 --> 02:12:26,750
+<b>He estado pensando un</b>
+<b>Mucho de lo que dijiste,</b>
+
+2255
+02:12:29,708 --> 02:12:31,125
+<b>y te alegrará saberlo</b>
+
+2256
+02:12:31,208 --> 02:12:32,208
+<b>que he decidido que no lo soy,</b>
+
+2257
+02:12:34,208 --> 02:12:35,708
+<b>Ya no voy a hacer esto solo.</b>
+
+2258
+02:12:46,416 --> 02:12:47,166
+<b>Te extraño, May.</b>
+
+2259
+02:12:56,250 --> 02:12:56,833
+<b>Quiero decir, todavía tengo un</b>
+
+2260
+02:12:56,916 --> 02:12:57,833
+<b>un pequeño dolor en la espalda,</b>
+
+2261
+02:12:58,041 --> 02:13:00,083
+<b>pero probablemente podría volver a salir</b>
+
+2262
+02:13:00,166 --> 02:13:01,041
+<b>si me necesitas para algo.</b>
+
+2263
+02:13:01,625 --> 02:13:03,250
+<b>Lo que necesito que hagas es descansar.</b>
+
+2264
+02:13:03,875 --> 02:13:05,000
+<b>Lo sé, lo sé, pero vamos,</b>
+
+2265
+02:13:05,083 --> 02:13:05,875
+<b>tienes que darme algo.</b>
+
+2266
+02:13:06,166 --> 02:13:07,666
+<b>Quiero decir, ¿cómo va la investigación?</b>
+
+2267
+02:13:08,166 --> 02:13:10,333
+<b>Bueno, Metzger todavía está desaparecido.</b>
+
+2268
+02:13:11,041 --> 02:13:13,125
+<b>Qué, tu amiga, Viuda Negra,</b>
+
+2269
+02:13:13,583 --> 02:13:14,708
+<b>ella nos ha estado ayudando</b>
+
+2270
+02:13:14,791 --> 02:13:16,250
+<b>buscar en todos los registros</b>
+
+2271
+02:13:16,458 --> 02:13:18,500
+<b>Se intentó eliminar el control de daños.</b>
+
+2272
+02:13:19,083 --> 02:13:20,041
+<b>Me hizo pasar por ella</b>
+
+2273
+02:13:20,125 --> 02:13:21,291
+<b>¿la oficina el otro día?</b>
+
+2274
+02:13:21,666 --> 02:13:22,333
+<b>¿Y cómo fue eso?</b>
+
+2275
+02:13:23,291 --> 02:13:25,291
+<b>Bueno, mi piel se siente increíble.</b>
+
+2276
+02:13:27,500 --> 02:13:28,250
+<b>Atención a todas las unidades,</b>
+
+2277
+02:13:28,333 --> 02:13:28,958
+<b>tenemos un confirmado</b>
+
+2278
+02:13:29,041 --> 02:13:30,125
+<b>Atraco a un banco en curso.</b>
+
+2279
+02:13:30,708 --> 02:13:31,583
+<b>Oye, ¿entiendes esto?</b>
+
+2280
+02:13:33,750 --> 02:13:34,416
+<b>Sí, estoy en ello.</b>
+
+2281
+02:13:34,708 --> 02:13:35,666
+<b>Oye, no está tan lejos de mí.</b>
+
+2282
+02:13:35,750 --> 02:13:36,791
+<b>Probablemente podría encontrarnos allí abajo.</b>
+
+2283
+02:13:37,250 --> 02:13:39,125
+<b>No, podemos encargarnos de un robo.</b>
+
+2284
+02:13:40,416 --> 02:13:42,833
+<b>Intenta cuidar de ti mismo.</b>
+
+2285
+02:13:45,000 --> 02:13:45,208
+<b>Está bien.</b>
+
+2286
+02:13:47,458 --> 02:13:47,750
+<b>Tú también.</b>
+
+2287
+02:13:49,291 --> 02:13:50,875
+<b>Saluda a E.J. Marley para mí.</b>
+
+2288
+02:13:52,458 --> 02:13:52,708
+<b>Está bien.</b>
+
+2289
+02:13:55,500 --> 02:13:56,666
+<b>Spider-Man saluda.</b>
+
+2290
+02:14:32,875 --> 02:14:33,041
+<b>Hola.</b>
+
+2291
+02:14:34,750 --> 02:14:34,958
+<b>Hola.</b>
+
+2292
+02:14:37,333 --> 02:14:39,750
+<b>Chico de las flores, ¿verdad?</b>
+
+2293
+02:14:39,833 --> 02:14:40,416
+<b>¿De la fiesta?</b>
+
+2294
+02:14:42,375 --> 02:14:42,791
+<b>Soy Pedro.</b>
+
+2295
+02:14:44,791 --> 02:14:45,291
+<b>Está bien, hola.</b>
+
+2296
+02:15:05,000 --> 02:15:05,208
+<b>Pedro.</b>
+
+2297
+02:24:07,250 --> 02:24:10,083
+<b>Nuevo Hombre Araña</b>
+<b>avistamiento. Ubicación desconocida.</b>
+
+2298
+02:24:11,375 --> 02:24:15,541
+<b>Ubicación desconocida. Ubicación desconocida.</b>
+
+2299
+02:24:16,625 --> 02:24:20,375
+<b>Ubicación desconocida. Ubicación desconocida.</b>
+
+2300
+02:24:25,336 --> 02:24:27,336
+<b>Ubicación encontrada.</b>
+
+2301
+02:24:29,291 --> 02:24:35,708
+<b>SPIDER-MAN volverá.</b>
+
+
